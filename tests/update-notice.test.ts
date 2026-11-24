@@ -1,6 +1,6 @@
 // @vitest-environment happy-dom
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { shouldShowUpdateNotice, showUpdateNotice, UPDATE_TEXT } from '@/lib/update-notice';
+import { shouldShowUpdateNotice, showUpdateNotice } from '@/lib/update-notice';
 
 function setFullscreen(el: Element | null) {
   Object.defineProperty(document, 'fullscreenElement', { configurable: true, get: () => el });
@@ -39,7 +39,7 @@ describe('showUpdateNotice', () => {
     const notice = showUpdateNotice(reload);
     const below = document.querySelector('#below')!;
     expect(below.firstElementChild).toBe(notice);
-    expect(notice.textContent).toContain(UPDATE_TEXT);
+    expect(notice.textContent).toContain('Bullet Comments was updated.');
     const button = notice.querySelector('button')!;
     expect(button.textContent).toBe('Reload');
     button.click();

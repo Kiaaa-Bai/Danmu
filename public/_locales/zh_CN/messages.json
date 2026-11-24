@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments 弹幕"
+  },
+  "extDescription": {
+    "message": "在 YouTube 视频上发弹幕：每条评论都会在写下它的那一秒飞过画面。"
+  },
+  "send": {
+    "message": "发送"
+  },
+  "inputPlaceholder": {
+    "message": "发一条弹幕…"
+  },
+  "styleTitle": {
+    "message": "弹幕颜色和位置"
+  },
+  "settingsTitle": {
+    "message": "弹幕设置"
+  },
+  "modeRow": {
+    "message": "模式"
+  },
+  "colourRow": {
+    "message": "颜色"
+  },
+  "opacityRow": {
+    "message": "不透明度"
+  },
+  "areaRow": {
+    "message": "显示区域"
+  },
+  "speedRow": {
+    "message": "速度"
+  },
+  "fontSizeRow": {
+    "message": "字号"
+  },
+  "densityRow": {
+    "message": "密度"
+  },
+  "modeNormal": {
+    "message": "滚动"
+  },
+  "modeNormalTitle": {
+    "message": "从右往左飞过"
+  },
+  "modeTop": {
+    "message": "顶部"
+  },
+  "modeTopTitle": {
+    "message": "在顶部停留几秒"
+  },
+  "modeBottom": {
+    "message": "底部"
+  },
+  "modeBottomTitle": {
+    "message": "在底部停留几秒"
+  },
+  "areaQuarter": {
+    "message": "1/4 屏"
+  },
+  "areaHalf": {
+    "message": "半屏"
+  },
+  "areaThreeQuarters": {
+    "message": "3/4 屏"
+  },
+  "areaWhole": {
+    "message": "满屏"
+  },
+  "speedSlowest": {
+    "message": "极慢"
+  },
+  "speedSlow": {
+    "message": "较慢"
+  },
+  "speedNormal": {
+    "message": "适中"
+  },
+  "speedFast": {
+    "message": "较快"
+  },
+  "speedFastest": {
+    "message": "极快"
+  },
+  "densityFewer": {
+    "message": "较少"
+  },
+  "densityNormal": {
+    "message": "适中"
+  },
+  "densityMore": {
+    "message": "较多"
+  },
+  "youtubeSwitch": {
+    "message": "同时发到 YouTube 评论区"
+  },
+  "postingAs": {
+    "message": "以 $CHANNEL$ 的身份发布 · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "退出登录"
+  },
+  "toggleOff": {
+    "message": "关"
+  },
+  "toggleTitleOne": {
+    "message": "1 条弹幕 · 点击隐藏"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$ 条弹幕 · 点击隐藏",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "弹幕已关闭 · 点击显示"
+  },
+  "failCommentsDisabled": {
+    "message": "这个视频关闭了评论"
+  },
+  "failQuotaExceeded": {
+    "message": "今天发到 YouTube 的次数已达上限"
+  },
+  "failSignedOut": {
+    "message": "已退出登录。重新打开开关即可登录"
+  },
+  "failNoChannel": {
+    "message": "这个 Google 账号没有 YouTube 频道"
+  },
+  "failFailed": {
+    "message": "没能发到 YouTube"
+  },
+  "updateNotice": {
+    "message": "Bullet Comments 已更新。"
+  },
+  "reload": {
+    "message": "刷新"
+  }
+}

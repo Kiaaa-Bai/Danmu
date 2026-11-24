@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { FAILURE_TEXT, type PostResult } from '@/lib/messages';
+import { failureText, type PostResult } from '@/lib/messages';
 import { afterFailure, postDanmu, switchYouTube, YouTubeSwitch } from '@/lib/post-to-youtube';
 
 const d = { id: 'd1', videoId: 'vid12345678', t: 369.4, text: 'stuck here too' };
@@ -72,7 +72,7 @@ describe('switchYouTube', () => {
     await expect(switchYouTube(true, { channelTitle: null, signIn })).resolves.toEqual({
       on: false,
       channelTitle: null,
-      error: FAILURE_TEXT.noChannel,
+      error: failureText('noChannel'),
     });
   });
 
@@ -100,14 +100,14 @@ describe('afterFailure', () => {
     expect(afterFailure({ on: true, channelTitle: 'Kia Bai', error: null }, 'signedOut')).toEqual({
       on: false,
       channelTitle: null,
-      error: FAILURE_TEXT.signedOut,
+      error: failureText('signedOut'),
     }));
 
   it('other failures keep the switch on and show the reason', () =>
     expect(afterFailure({ on: true, channelTitle: 'Kia Bai', error: null }, 'commentsDisabled')).toEqual({
       on: true,
       channelTitle: 'Kia Bai',
-      error: FAILURE_TEXT.commentsDisabled,
+      error: failureText('commentsDisabled'),
     }));
 });
 

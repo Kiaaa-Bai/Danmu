@@ -1,4 +1,5 @@
 /** What the content script and the background script say to each other. Types and copy only. */
+import { t, type MessageKey } from './i18n';
 
 export type PostFailure = 'commentsDisabled' | 'quotaExceeded' | 'signedOut' | 'noChannel' | 'failed';
 
@@ -12,10 +13,15 @@ export type PostResult = { ok: true; commentId: string } | { ok: false; reason: 
 /** The gear panel's YouTube row: switch, signed-in channel, last problem. */
 export type YouTubeState = { on: boolean; channelTitle: string | null; error: string | null };
 
-export const FAILURE_TEXT: Record<PostFailure, string> = {
-  commentsDisabled: 'Comments are off on this video',
-  quotaExceeded: 'YouTube posting limit reached for today',
-  signedOut: 'Signed out. Turn on to sign in again',
-  noChannel: 'This Google account has no YouTube channel',
-  failed: "Couldn't post to YouTube",
-};
+const FAILURE_KEYS = {
+  commentsDisabled: 'failCommentsDisabled',
+  quotaExceeded: 'failQuotaExceeded',
+  signedOut: 'failSignedOut',
+  noChannel: 'failNoChannel',
+  failed: 'failFailed',
+} as const satisfies Record<PostFailure, MessageKey>;
+
+/** The line under the YouTube switch for a failed post or sign-in, in Chrome's language. */
+export function failureText(reason: PostFailure): string {
+  return t(FAILURE_KEYS[reason]);
+}

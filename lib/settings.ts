@@ -20,7 +20,6 @@ export const DEFAULT_DISPLAY: DisplaySettings = { opacity: 1, area: 0.5, speed: 
 
 /** Media seconds to cross the player at each speed step (Bilibili's 极慢 … 极快). */
 export const SPEED_DURATIONS = [12, 10, 8, 6, 4] as const;
-export const SPEED_LABELS = ['Slowest', 'Slow', 'Normal', 'Fast', 'Fastest'] as const;
 export const AREA_STEPS = [0.25, 0.5, 0.75, 1] as const;
 
 /** Most danmaku on screen at once per density; `high` also lets scrolling danmaku overlap instead of dropping. */

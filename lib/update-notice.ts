@@ -3,9 +3,19 @@
  * already open, cut off from the extension: settings can't be saved and posting to YouTube fails. The bar
  * and the danmaku are taken down, and this one line takes the bar's place until the page is reloaded.
  */
-export const UPDATE_TEXT = 'Bullet Comments was updated.';
+import { t } from './i18n';
 
 const NOTICE_CLASS = 'dm-update-notice';
+
+export type UpdateNoticeText = { text: string; reload: string };
+
+/**
+ * The notice's words in Chrome's language. Read them while the script starts: once the extension is gone,
+ * chrome.i18n stops answering and t() could only give English.
+ */
+export function updateNoticeText(): UpdateNoticeText {
+  return { text: t('updateNotice'), reload: t('reload') };
+}
 
 /**
  * Only when the extension itself is gone (`runtime.id` is undefined) and there was a bar to replace. If the
@@ -48,7 +58,7 @@ function place(notice: HTMLElement, button: HTMLButtonElement): void {
 }
 
 /** Shows the notice once (a second call returns the same one). `reload` runs when Reload is clicked. */
-export function showUpdateNotice(reload: () => void): HTMLElement {
+export function showUpdateNotice(reload: () => void, words: UpdateNoticeText = updateNoticeText()): HTMLElement {
   const existing = document.querySelector<HTMLElement>(`.${NOTICE_CLASS}`);
   if (existing) return existing;
 
@@ -56,10 +66,10 @@ export function showUpdateNotice(reload: () => void): HTMLElement {
   notice.className = NOTICE_CLASS;
   notice.setAttribute('role', 'status');
   const text = document.createElement('span');
-  text.textContent = UPDATE_TEXT;
+  text.textContent = words.text;
   const button = document.createElement('button');
   button.type = 'button';
-  button.textContent = 'Reload';
+  button.textContent = words.reload;
   button.addEventListener('click', () => reload());
   notice.append(text, button);
 

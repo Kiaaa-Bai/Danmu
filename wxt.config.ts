@@ -12,8 +12,11 @@ const STORE_KEY =
 export default defineConfig({
   manifest: {
     // Kia, 2026-11-23: simple and says what it is. YouTube's branding rules keep "YouTube" out of the name.
-    name: 'Bullet Comments',
-    description: 'Comments that fly across YouTube videos at the second they were written.',
+    // Name and description come from public/_locales (Kia, 2026-11-24: English + Simplified Chinese,
+    // following Chrome's language; Chinese name "Bullet Comments 弹幕").
+    name: '__MSG_extName__',
+    description: '__MSG_extDescription__',
+    default_locale: 'en',
     // identity: Google sign-in for posting bullet comments as YouTube comments.
     permissions: ['storage', 'identity'],
     ...(process.env.DANMU_STORE ? {} : { key: STORE_KEY }),

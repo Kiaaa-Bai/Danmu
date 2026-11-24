@@ -1,6 +1,6 @@
 import { browser } from 'wxt/browser';
 import {
-  FAILURE_TEXT,
+  failureText,
   type BgRequest,
   type PostFailure,
   type PostResult,
@@ -46,7 +46,7 @@ export async function switchYouTube(
   if (deps.channelTitle) return { on: true, channelTitle: deps.channelTitle, error: null };
   const r = await deps.signIn();
   if (r.ok) return { on: true, channelTitle: r.channelTitle, error: null };
-  return { on: false, channelTitle: null, error: r.reason === 'cancelled' ? null : FAILURE_TEXT[r.reason] };
+  return { on: false, channelTitle: null, error: r.reason === 'cancelled' ? null : failureText(r.reason) };
 }
 
 /**
@@ -55,8 +55,8 @@ export async function switchYouTube(
  */
 export function afterFailure(state: YouTubeState, reason: PostFailure | 'off'): YouTubeState {
   if (reason === 'off') return { on: false, channelTitle: state.channelTitle, error: null };
-  if (reason === 'signedOut') return { on: false, channelTitle: null, error: FAILURE_TEXT.signedOut };
-  return { ...state, error: FAILURE_TEXT[reason] };
+  if (reason === 'signedOut') return { on: false, channelTitle: null, error: failureText('signedOut') };
+  return { ...state, error: failureText(reason) };
 }
 
 export type SwitchDeps = {

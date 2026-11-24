@@ -1,12 +1,12 @@
 import {
   AREA_STEPS,
   PALETTE,
-  SPEED_LABELS,
   type Density,
   type DisplaySettings,
   type Mode,
   type SendStyle,
 } from './settings';
+import { t, type MessageKey } from './i18n';
 import type { YouTubeState } from './messages';
 
 const MAX_LENGTH = 100;
@@ -160,7 +160,8 @@ function modeIcon(mode: Mode): SVGSVGElement {
   return frameIcon(svgNode('rect', { x: 8, y, width: 12, height: 3, rx: 1.5, fill: 'currentColor' }));
 }
 
-const AREA_TITLES = ['Top quarter of the player', 'Top half of the player', 'Top three quarters of the player', 'Whole player'];
+const AREA_KEYS = ['areaQuarter', 'areaHalf', 'areaThreeQuarters', 'areaWhole'] as const satisfies readonly MessageKey[];
+const SPEED_KEYS = ['speedSlowest', 'speedSlow', 'speedNormal', 'speedFast', 'speedFastest'] as const satisfies readonly MessageKey[];
 
 /** 267 → "267", 1234 → "1.2k": keeps the toggle pill short. */
 function formatCount(n: number): string {
@@ -179,7 +180,7 @@ export class Bar {
   private toggle = el('button', 'dm-toggle');
   private styleButton = el('button', 'dm-icon-btn dm-style-btn', 'A');
   private input = el('input', 'dm-input');
-  private send = el('button', 'dm-send', 'Send');
+  private send = el('button', 'dm-send', t('send'));
   private settingsButton = el('button', 'dm-icon-btn');
   private count = el('span', 'dm-toggle-count');
   private stylePanel = el('div', 'dm-panel dm-panel-style');
@@ -193,25 +194,25 @@ export class Bar {
   // User testing (2026-10-27): "Scroll / Top / Bottom" and "1/4 … Full" read as jargon, so both are pictures now.
   private modeControl = segmented<Mode>(
     [
-      { value: 'scroll', label: 'Normal', title: 'Flies across, right to left', icon: () => modeIcon('scroll') },
-      { value: 'top', label: 'Top', title: 'Stays at the top for a few seconds', icon: () => modeIcon('top') },
-      { value: 'bottom', label: 'Bottom', title: 'Stays at the bottom for a few seconds', icon: () => modeIcon('bottom') },
+      { value: 'scroll', label: t('modeNormal'), title: t('modeNormalTitle'), icon: () => modeIcon('scroll') },
+      { value: 'top', label: t('modeTop'), title: t('modeTopTitle'), icon: () => modeIcon('top') },
+      { value: 'bottom', label: t('modeBottom'), title: t('modeBottomTitle'), icon: () => modeIcon('bottom') },
     ],
     (mode) => this.updateStyle({ ...this.style, mode }),
   );
   private swatches: HTMLButtonElement[] = [];
   private opacityControl = slider(10, 100, 5, (v) => `${v}%`, (v) => this.updateDisplay({ opacity: v / 100 }));
   private areaControl = segmented<number>(
-    AREA_STEPS.map((value, i) => ({ value, title: AREA_TITLES[i]!, icon: () => areaIcon(value) })),
+    AREA_STEPS.map((value, i) => ({ value, title: t(AREA_KEYS[i]!), icon: () => areaIcon(value) })),
     (area) => this.updateDisplay({ area }),
   );
-  private speedControl = slider(1, 5, 1, (v) => SPEED_LABELS[v - 1]!, (speed) => this.updateDisplay({ speed }));
+  private speedControl = slider(1, 5, 1, (v) => t(SPEED_KEYS[v - 1]!), (speed) => this.updateDisplay({ speed }));
   private sizeControl = slider(50, 200, 10, (v) => `${v}%`, (v) => this.updateDisplay({ fontScale: v / 100 }));
   private densityControl = segmented<Density>(
     [
-      { value: 'low', label: 'Fewer' },
-      { value: 'normal', label: 'Normal' },
-      { value: 'high', label: 'More' },
+      { value: 'low', label: t('densityFewer') },
+      { value: 'normal', label: t('densityNormal') },
+      { value: 'high', label: t('densityMore') },
     ],
     (density) => this.updateDisplay({ density }),
   );
@@ -219,16 +220,16 @@ export class Bar {
   private youtubeSwitch = el('button', 'dm-yt-switch');
   private youtubeOn = false;
   private youtubeStatus = el('div', 'dm-yt-status');
-  private signOutButton = el('button', 'dm-yt-signout', 'Sign out');
+  private signOutButton = el('button', 'dm-yt-signout', t('signOut'));
 
   constructor(private handlers: BarHandlers) {
     for (const b of [this.toggle, this.styleButton, this.send, this.settingsButton]) b.type = 'button';
-    this.styleButton.title = 'Bullet comment colour and position';
-    this.settingsButton.title = 'Bullet comment settings';
+    this.styleButton.title = t('styleTitle');
+    this.settingsButton.title = t('settingsTitle');
     this.settingsButton.append(icon(GEAR_PATH));
     this.toggle.append(danmuIcon(), this.count);
     this.input.maxLength = MAX_LENGTH;
-    this.input.placeholder = 'Add a bullet comment…';
+    this.input.placeholder = t('inputPlaceholder');
 
     // Send style: mode + Bilibili's palette.
     const palette = el('div', 'dm-palette');
@@ -241,15 +242,15 @@ export class Bar {
       palette.append(s);
       this.swatches.push(s);
     }
-    this.stylePanel.append(row('Mode', this.modeControl.root), row('Colour', palette));
+    this.stylePanel.append(row(t('modeRow'), this.modeControl.root), row(t('colourRow'), palette));
 
     // Display settings, as in Bilibili's 弹幕设置.
     this.displayPanel.append(
-      row('Opacity', this.opacityControl.root),
-      row('Area', this.areaControl.root),
-      row('Speed', this.speedControl.root),
-      row('Font size', this.sizeControl.root),
-      row('Density', this.densityControl.root),
+      row(t('opacityRow'), this.opacityControl.root),
+      row(t('areaRow'), this.areaControl.root),
+      row(t('speedRow'), this.speedControl.root),
+      row(t('fontSizeRow'), this.sizeControl.root),
+      row(t('densityRow'), this.densityControl.root),
       this.youtubeRow(),
     );
     this.stylePanel.hidden = true;
@@ -381,7 +382,7 @@ export class Bar {
     this.youtubeSwitch.setAttribute('role', 'switch');
     const track = el('span', 'dm-switch');
     track.append(el('span', 'dm-switch-knob'));
-    this.youtubeSwitch.append(el('span', 'dm-yt-label', 'Also post to YouTube comments'), track);
+    this.youtubeSwitch.append(el('span', 'dm-yt-label', t('youtubeSwitch')), track);
     this.youtubeSwitch.addEventListener('click', () => this.handlers.onYouTube(!this.youtubeOn));
     const r = el('div', 'dm-yt');
     r.append(this.youtubeSwitch, this.youtubeStatus);
@@ -395,7 +396,7 @@ export class Bar {
     this.youtubeStatus.replaceChildren();
     if (state.error) this.youtubeStatus.textContent = state.error;
     else if (state.on && state.channelTitle) {
-      this.youtubeStatus.append(`Posting as ${state.channelTitle} · `, this.signOutButton);
+      this.youtubeStatus.append(t('postingAs', state.channelTitle), this.signOutButton);
     }
   }
 
@@ -425,10 +426,12 @@ export class Bar {
     if (this.enabled) bubble?.removeAttribute('mask');
     else bubble?.setAttribute('mask', `url(#${OFF_MASK_ID})`);
     const n = this.total;
-    this.count.textContent = this.enabled ? formatCount(n) : 'Off';
+    this.count.textContent = this.enabled ? formatCount(n) : t('toggleOff');
     this.toggle.title = this.enabled
-      ? `${n} bullet comment${n === 1 ? '' : 's'} · click to hide`
-      : 'Bullet comments are off · click to show';
+      ? n === 1
+        ? t('toggleTitleOne')
+        : t('toggleTitleMany', String(n))
+      : t('toggleTitleOff');
   }
 
   destroy(): void {

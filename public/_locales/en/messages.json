@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Comments that fly across YouTube videos at the second they were written."
+  },
+  "send": {
+    "message": "Send"
+  },
+  "inputPlaceholder": {
+    "message": "Add a bullet comment…"
+  },
+  "styleTitle": {
+    "message": "Bullet comment colour and position"
+  },
+  "settingsTitle": {
+    "message": "Bullet comment settings"
+  },
+  "modeRow": {
+    "message": "Mode"
+  },
+  "colourRow": {
+    "message": "Colour"
+  },
+  "opacityRow": {
+    "message": "Opacity"
+  },
+  "areaRow": {
+    "message": "Area"
+  },
+  "speedRow": {
+    "message": "Speed"
+  },
+  "fontSizeRow": {
+    "message": "Font size"
+  },
+  "densityRow": {
+    "message": "Density"
+  },
+  "modeNormal": {
+    "message": "Normal"
+  },
+  "modeNormalTitle": {
+    "message": "Flies across, right to left"
+  },
+  "modeTop": {
+    "message": "Top"
+  },
+  "modeTopTitle": {
+    "message": "Stays at the top for a few seconds"
+  },
+  "modeBottom": {
+    "message": "Bottom"
+  },
+  "modeBottomTitle": {
+    "message": "Stays at the bottom for a few seconds"
+  },
+  "areaQuarter": {
+    "message": "Top quarter of the player"
+  },
+  "areaHalf": {
+    "message": "Top half of the player"
+  },
+  "areaThreeQuarters": {
+    "message": "Top three quarters of the player"
+  },
+  "areaWhole": {
+    "message": "Whole player"
+  },
+  "speedSlowest": {
+    "message": "Slowest"
+  },
+  "speedSlow": {
+    "message": "Slow"
+  },
+  "speedNormal": {
+    "message": "Normal"
+  },
+  "speedFast": {
+    "message": "Fast"
+  },
+  "speedFastest": {
+    "message": "Fastest"
+  },
+  "densityFewer": {
+    "message": "Fewer"
+  },
+  "densityNormal": {
+    "message": "Normal"
+  },
+  "densityMore": {
+    "message": "More"
+  },
+  "youtubeSwitch": {
+    "message": "Also post to YouTube comments"
+  },
+  "postingAs": {
+    "message": "Posting as $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Sign out"
+  },
+  "toggleOff": {
+    "message": "Off"
+  },
+  "toggleTitleOne": {
+    "message": "1 bullet comment · click to hide"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$ bullet comments · click to hide",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Bullet comments are off · click to show"
+  },
+  "failCommentsDisabled": {
+    "message": "Comments are off on this video"
+  },
+  "failQuotaExceeded": {
+    "message": "YouTube posting limit reached for today"
+  },
+  "failSignedOut": {
+    "message": "Signed out. Turn on to sign in again"
+  },
+  "failNoChannel": {
+    "message": "This Google account has no YouTube channel"
+  },
+  "failFailed": {
+    "message": "Couldn't post to YouTube"
+  },
+  "updateNotice": {
+    "message": "Bullet Comments was updated."
+  },
+  "reload": {
+    "message": "Reload"
+  }
+}
