@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Kommentarer som flyger över YouTube-videor i exakt den sekund de skrevs."
+  },
+  "send": {
+    "message": "Skicka"
+  },
+  "inputPlaceholder": {
+    "message": "Lägg till en flygande kommentar…"
+  },
+  "styleTitle": {
+    "message": "Färg och position för flygande kommentarer"
+  },
+  "settingsTitle": {
+    "message": "Inställningar för flygande kommentarer"
+  },
+  "modeRow": {
+    "message": "Läge"
+  },
+  "colourRow": {
+    "message": "Färg"
+  },
+  "opacityRow": {
+    "message": "Opacitet"
+  },
+  "areaRow": {
+    "message": "Område"
+  },
+  "speedRow": {
+    "message": "Hastighet"
+  },
+  "fontSizeRow": {
+    "message": "Teckenstorlek"
+  },
+  "densityRow": {
+    "message": "Täthet"
+  },
+  "modeNormal": {
+    "message": "Normal"
+  },
+  "modeNormalTitle": {
+    "message": "Flyger förbi från höger till vänster"
+  },
+  "modeTop": {
+    "message": "Överst"
+  },
+  "modeTopTitle": {
+    "message": "Stannar överst i några sekunder"
+  },
+  "modeBottom": {
+    "message": "Nederst"
+  },
+  "modeBottomTitle": {
+    "message": "Stannar nederst i några sekunder"
+  },
+  "areaQuarter": {
+    "message": "Översta fjärdedelen av spelaren"
+  },
+  "areaHalf": {
+    "message": "Övre halvan av spelaren"
+  },
+  "areaThreeQuarters": {
+    "message": "Översta tre fjärdedelarna av spelaren"
+  },
+  "areaWhole": {
+    "message": "Hela spelaren"
+  },
+  "speedSlowest": {
+    "message": "Långsammast"
+  },
+  "speedSlow": {
+    "message": "Långsam"
+  },
+  "speedNormal": {
+    "message": "Normal"
+  },
+  "speedFast": {
+    "message": "Snabb"
+  },
+  "speedFastest": {
+    "message": "Snabbast"
+  },
+  "densityFewer": {
+    "message": "Färre"
+  },
+  "densityNormal": {
+    "message": "Normal"
+  },
+  "densityMore": {
+    "message": "Fler"
+  },
+  "youtubeSwitch": {
+    "message": "Publicera även i YouTube-kommentarerna"
+  },
+  "postingAs": {
+    "message": "Publicerar som $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Logga ut"
+  },
+  "toggleOff": {
+    "message": "Av"
+  },
+  "toggleTitleOne": {
+    "message": "1 flygande kommentar · klicka för att dölja"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$ flygande kommentarer · klicka för att dölja",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Flygande kommentarer är avstängda · klicka för att visa"
+  },
+  "failCommentsDisabled": {
+    "message": "Kommentarer är avstängda för den här videon"
+  },
+  "failQuotaExceeded": {
+    "message": "Dagens gräns för inlägg på YouTube är nådd"
+  },
+  "failSignedOut": {
+    "message": "Utloggad. Slå på för att logga in igen"
+  },
+  "failNoChannel": {
+    "message": "Det här Google-kontot har ingen YouTube-kanal"
+  },
+  "failFailed": {
+    "message": "Det gick inte att publicera på YouTube"
+  },
+  "updateNotice": {
+    "message": "Bullet Comments har uppdaterats."
+  },
+  "reload": {
+    "message": "Ladda om"
+  }
+}

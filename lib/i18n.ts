@@ -16,6 +16,24 @@ function fill(entry: Entry, subs: string[]): string {
     .replace(/\$([1-9])/g, (whole, n: string) => subs[Number(n) - 1] ?? whole);
 }
 
+/** Chrome's UI language as a `lang` tag ("zh-CN", "ar"); "en" when Chrome can't answer. */
+export function uiLanguage(): string {
+  try {
+    return browser.i18n?.getUILanguage?.() || 'en';
+  } catch {
+    return 'en';
+  }
+}
+
+/** "rtl" when Chrome's language is written right to left (Arabic, Hebrew, Persian), else "ltr". */
+export function uiDirection(): 'ltr' | 'rtl' {
+  try {
+    return browser.i18n?.getMessage('@@bidi_dir') === 'rtl' ? 'rtl' : 'ltr';
+  } catch {
+    return 'ltr';
+  }
+}
+
 /**
  * The text for `key`. English when Chrome has no answer: in tests (no i18n API), and after the extension was
  * updated while this tab stayed open, when every chrome.* call throws "Extension context invalidated".

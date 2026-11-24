@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Ulasan yang terbang merentasi video YouTube pada saat tepat ulasan itu ditulis."
+  },
+  "send": {
+    "message": "Hantar"
+  },
+  "inputPlaceholder": {
+    "message": "Tambah ulasan terbang…"
+  },
+  "styleTitle": {
+    "message": "Warna dan kedudukan ulasan terbang"
+  },
+  "settingsTitle": {
+    "message": "Tetapan ulasan terbang"
+  },
+  "modeRow": {
+    "message": "Mod"
+  },
+  "colourRow": {
+    "message": "Warna"
+  },
+  "opacityRow": {
+    "message": "Kelegapan"
+  },
+  "areaRow": {
+    "message": "Kawasan"
+  },
+  "speedRow": {
+    "message": "Kelajuan"
+  },
+  "fontSizeRow": {
+    "message": "Saiz fon"
+  },
+  "densityRow": {
+    "message": "Kepadatan"
+  },
+  "modeNormal": {
+    "message": "Melintas"
+  },
+  "modeNormalTitle": {
+    "message": "Terbang melintas dari kanan ke kiri"
+  },
+  "modeTop": {
+    "message": "Atas"
+  },
+  "modeTopTitle": {
+    "message": "Kekal di atas selama beberapa saat"
+  },
+  "modeBottom": {
+    "message": "Bawah"
+  },
+  "modeBottomTitle": {
+    "message": "Kekal di bawah selama beberapa saat"
+  },
+  "areaQuarter": {
+    "message": "Suku atas pemain"
+  },
+  "areaHalf": {
+    "message": "Separuh atas pemain"
+  },
+  "areaThreeQuarters": {
+    "message": "Tiga suku atas pemain"
+  },
+  "areaWhole": {
+    "message": "Seluruh pemain"
+  },
+  "speedSlowest": {
+    "message": "Paling perlahan"
+  },
+  "speedSlow": {
+    "message": "Perlahan"
+  },
+  "speedNormal": {
+    "message": "Biasa"
+  },
+  "speedFast": {
+    "message": "Laju"
+  },
+  "speedFastest": {
+    "message": "Paling laju"
+  },
+  "densityFewer": {
+    "message": "Sedikit"
+  },
+  "densityNormal": {
+    "message": "Biasa"
+  },
+  "densityMore": {
+    "message": "Banyak"
+  },
+  "youtubeSwitch": {
+    "message": "Turut siarkan ke ulasan YouTube"
+  },
+  "postingAs": {
+    "message": "Menyiarkan sebagai $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Log keluar"
+  },
+  "toggleOff": {
+    "message": "Mati"
+  },
+  "toggleTitleOne": {
+    "message": "1 ulasan terbang · klik untuk sembunyikan"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$ ulasan terbang · klik untuk sembunyikan",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Ulasan terbang dimatikan · klik untuk tunjukkan"
+  },
+  "failCommentsDisabled": {
+    "message": "Ulasan dimatikan untuk video ini"
+  },
+  "failQuotaExceeded": {
+    "message": "Had siaran ke YouTube untuk hari ini telah dicapai"
+  },
+  "failSignedOut": {
+    "message": "Telah log keluar. Hidupkan untuk log masuk semula"
+  },
+  "failNoChannel": {
+    "message": "Akaun Google ini tiada saluran YouTube"
+  },
+  "failFailed": {
+    "message": "Tidak dapat menyiarkan ke YouTube"
+  },
+  "updateNotice": {
+    "message": "Bullet Comments telah dikemas kini."
+  },
+  "reload": {
+    "message": "Muat semula"
+  }
+}

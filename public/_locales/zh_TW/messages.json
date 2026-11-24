@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments 彈幕"
+  },
+  "extDescription": {
+    "message": "在 YouTube 影片上發彈幕：每則留言都會在寫下它的那一秒飛過畫面。"
+  },
+  "send": {
+    "message": "傳送"
+  },
+  "inputPlaceholder": {
+    "message": "發一則彈幕…"
+  },
+  "styleTitle": {
+    "message": "彈幕顏色和位置"
+  },
+  "settingsTitle": {
+    "message": "彈幕設定"
+  },
+  "modeRow": {
+    "message": "模式"
+  },
+  "colourRow": {
+    "message": "顏色"
+  },
+  "opacityRow": {
+    "message": "不透明度"
+  },
+  "areaRow": {
+    "message": "顯示區域"
+  },
+  "speedRow": {
+    "message": "速度"
+  },
+  "fontSizeRow": {
+    "message": "字型大小"
+  },
+  "densityRow": {
+    "message": "密度"
+  },
+  "modeNormal": {
+    "message": "滾動"
+  },
+  "modeNormalTitle": {
+    "message": "從右往左飛過"
+  },
+  "modeTop": {
+    "message": "頂部"
+  },
+  "modeTopTitle": {
+    "message": "在頂部停留幾秒"
+  },
+  "modeBottom": {
+    "message": "底部"
+  },
+  "modeBottomTitle": {
+    "message": "在底部停留幾秒"
+  },
+  "areaQuarter": {
+    "message": "播放器上方 1/4"
+  },
+  "areaHalf": {
+    "message": "播放器上半部"
+  },
+  "areaThreeQuarters": {
+    "message": "播放器上方 3/4"
+  },
+  "areaWhole": {
+    "message": "整個播放器"
+  },
+  "speedSlowest": {
+    "message": "極慢"
+  },
+  "speedSlow": {
+    "message": "較慢"
+  },
+  "speedNormal": {
+    "message": "適中"
+  },
+  "speedFast": {
+    "message": "較快"
+  },
+  "speedFastest": {
+    "message": "極快"
+  },
+  "densityFewer": {
+    "message": "較少"
+  },
+  "densityNormal": {
+    "message": "適中"
+  },
+  "densityMore": {
+    "message": "較多"
+  },
+  "youtubeSwitch": {
+    "message": "同時發到 YouTube 留言區"
+  },
+  "postingAs": {
+    "message": "以 $CHANNEL$ 的身分發布 · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "登出"
+  },
+  "toggleOff": {
+    "message": "關"
+  },
+  "toggleTitleOne": {
+    "message": "1 則彈幕 · 點擊隱藏"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$ 則彈幕 · 點擊隱藏",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "彈幕已關閉 · 點擊顯示"
+  },
+  "failCommentsDisabled": {
+    "message": "這部影片已關閉留言"
+  },
+  "failQuotaExceeded": {
+    "message": "今天發到 YouTube 的次數已達上限"
+  },
+  "failSignedOut": {
+    "message": "已登出。重新開啟開關即可登入"
+  },
+  "failNoChannel": {
+    "message": "這個 Google 帳戶沒有 YouTube 頻道"
+  },
+  "failFailed": {
+    "message": "無法發布到 YouTube"
+  },
+  "updateNotice": {
+    "message": "Bullet Comments 已更新。"
+  },
+  "reload": {
+    "message": "重新載入"
+  }
+}

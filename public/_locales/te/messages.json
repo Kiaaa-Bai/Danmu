@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "YouTube వీడియోలపై, రాసిన అదే సెకనులో స్క్రీన్ మీదుగా ఎగిరే కామెంట్‌లు."
+  },
+  "send": {
+    "message": "పంపండి"
+  },
+  "inputPlaceholder": {
+    "message": "ఎగిరే కామెంట్‌ను జోడించండి…"
+  },
+  "styleTitle": {
+    "message": "ఎగిరే కామెంట్ రంగు, స్థానం"
+  },
+  "settingsTitle": {
+    "message": "ఎగిరే కామెంట్ సెట్టింగ్‌లు"
+  },
+  "modeRow": {
+    "message": "మోడ్"
+  },
+  "colourRow": {
+    "message": "రంగు"
+  },
+  "opacityRow": {
+    "message": "అపారదర్శకత"
+  },
+  "areaRow": {
+    "message": "ప్రాంతం"
+  },
+  "speedRow": {
+    "message": "వేగం"
+  },
+  "fontSizeRow": {
+    "message": "ఫాంట్ సైజ్"
+  },
+  "densityRow": {
+    "message": "సాంద్రత"
+  },
+  "modeNormal": {
+    "message": "సాధారణం"
+  },
+  "modeNormalTitle": {
+    "message": "కుడి నుండి ఎడమకు ఎగురుతుంది"
+  },
+  "modeTop": {
+    "message": "పైన"
+  },
+  "modeTopTitle": {
+    "message": "కొన్ని సెకన్ల పాటు పైభాగంలో ఉంటుంది"
+  },
+  "modeBottom": {
+    "message": "కింద"
+  },
+  "modeBottomTitle": {
+    "message": "కొన్ని సెకన్ల పాటు కింది భాగంలో ఉంటుంది"
+  },
+  "areaQuarter": {
+    "message": "ప్లేయర్ పై పావు భాగం"
+  },
+  "areaHalf": {
+    "message": "ప్లేయర్ పై సగం భాగం"
+  },
+  "areaThreeQuarters": {
+    "message": "ప్లేయర్ పై ముప్పావు భాగం"
+  },
+  "areaWhole": {
+    "message": "మొత్తం ప్లేయర్"
+  },
+  "speedSlowest": {
+    "message": "అతి నెమ్మదిగా"
+  },
+  "speedSlow": {
+    "message": "నెమ్మదిగా"
+  },
+  "speedNormal": {
+    "message": "సాధారణం"
+  },
+  "speedFast": {
+    "message": "వేగంగా"
+  },
+  "speedFastest": {
+    "message": "అతి వేగంగా"
+  },
+  "densityFewer": {
+    "message": "తక్కువ"
+  },
+  "densityNormal": {
+    "message": "సాధారణం"
+  },
+  "densityMore": {
+    "message": "ఎక్కువ"
+  },
+  "youtubeSwitch": {
+    "message": "YouTube కామెంట్‌లలో కూడా పోస్ట్ చేయండి"
+  },
+  "postingAs": {
+    "message": "$CHANNEL$ పేరుతో పోస్ట్ చేస్తున్నారు · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "సైన్ అవుట్"
+  },
+  "toggleOff": {
+    "message": "ఆఫ్"
+  },
+  "toggleTitleOne": {
+    "message": "1 ఎగిరే కామెంట్ · దాచడానికి క్లిక్ చేయండి"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$ ఎగిరే కామెంట్‌లు · దాచడానికి క్లిక్ చేయండి",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "ఎగిరే కామెంట్‌లు ఆఫ్‌లో ఉన్నాయి · చూపడానికి క్లిక్ చేయండి"
+  },
+  "failCommentsDisabled": {
+    "message": "ఈ వీడియోలో కామెంట్‌లు ఆఫ్ చేయబడ్డాయి"
+  },
+  "failQuotaExceeded": {
+    "message": "ఈ రోజు YouTube పోస్టింగ్ పరిమితిని చేరుకున్నారు"
+  },
+  "failSignedOut": {
+    "message": "సైన్ అవుట్ అయ్యారు. మళ్లీ సైన్ ఇన్ చేయడానికి ఆన్ చేయండి"
+  },
+  "failNoChannel": {
+    "message": "ఈ Google ఖాతాకు YouTube ఛానెల్ లేదు"
+  },
+  "failFailed": {
+    "message": "YouTubeలో పోస్ట్ చేయడం సాధ్యం కాలేదు"
+  },
+  "updateNotice": {
+    "message": "Bullet Comments అప్‌డేట్ అయింది."
+  },
+  "reload": {
+    "message": "రీలోడ్"
+  }
+}

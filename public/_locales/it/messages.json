@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Commenti che volano sui video di YouTube nell'esatto secondo in cui sono stati scritti."
+  },
+  "send": {
+    "message": "Invia"
+  },
+  "inputPlaceholder": {
+    "message": "Aggiungi un commento volante…"
+  },
+  "styleTitle": {
+    "message": "Colore e posizione dei commenti volanti"
+  },
+  "settingsTitle": {
+    "message": "Impostazioni dei commenti volanti"
+  },
+  "modeRow": {
+    "message": "Modalità"
+  },
+  "colourRow": {
+    "message": "Colore"
+  },
+  "opacityRow": {
+    "message": "Opacità"
+  },
+  "areaRow": {
+    "message": "Area"
+  },
+  "speedRow": {
+    "message": "Velocità"
+  },
+  "fontSizeRow": {
+    "message": "Dimensioni testo"
+  },
+  "densityRow": {
+    "message": "Densità"
+  },
+  "modeNormal": {
+    "message": "Normale"
+  },
+  "modeNormalTitle": {
+    "message": "Attraversa lo schermo da destra a sinistra"
+  },
+  "modeTop": {
+    "message": "In alto"
+  },
+  "modeTopTitle": {
+    "message": "Resta in alto per qualche secondo"
+  },
+  "modeBottom": {
+    "message": "In basso"
+  },
+  "modeBottomTitle": {
+    "message": "Resta in basso per qualche secondo"
+  },
+  "areaQuarter": {
+    "message": "Quarto superiore del player"
+  },
+  "areaHalf": {
+    "message": "Metà superiore del player"
+  },
+  "areaThreeQuarters": {
+    "message": "Tre quarti superiori del player"
+  },
+  "areaWhole": {
+    "message": "Tutto il player"
+  },
+  "speedSlowest": {
+    "message": "Minima"
+  },
+  "speedSlow": {
+    "message": "Lenta"
+  },
+  "speedNormal": {
+    "message": "Normale"
+  },
+  "speedFast": {
+    "message": "Veloce"
+  },
+  "speedFastest": {
+    "message": "Massima"
+  },
+  "densityFewer": {
+    "message": "Meno"
+  },
+  "densityNormal": {
+    "message": "Normale"
+  },
+  "densityMore": {
+    "message": "Più"
+  },
+  "youtubeSwitch": {
+    "message": "Pubblica anche nei commenti di YouTube"
+  },
+  "postingAs": {
+    "message": "Stai pubblicando come $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Esci"
+  },
+  "toggleOff": {
+    "message": "Spento"
+  },
+  "toggleTitleOne": {
+    "message": "1 commento volante · fai clic per nascondere"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$ commenti volanti · fai clic per nascondere",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Commenti volanti disattivati · fai clic per mostrarli"
+  },
+  "failCommentsDisabled": {
+    "message": "I commenti sono disattivati per questo video"
+  },
+  "failQuotaExceeded": {
+    "message": "Limite giornaliero di pubblicazioni su YouTube raggiunto"
+  },
+  "failSignedOut": {
+    "message": "Disconnesso. Riattiva per accedere di nuovo"
+  },
+  "failNoChannel": {
+    "message": "Questo account Google non ha un canale YouTube"
+  },
+  "failFailed": {
+    "message": "Impossibile pubblicare su YouTube"
+  },
+  "updateNotice": {
+    "message": "Bullet Comments è stato aggiornato."
+  },
+  "reload": {
+    "message": "Ricarica"
+  }
+}

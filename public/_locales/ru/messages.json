@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Комментарии пролетают по видео на YouTube ровно в ту секунду, когда их написали."
+  },
+  "send": {
+    "message": "Отправить"
+  },
+  "inputPlaceholder": {
+    "message": "Добавьте летающий комментарий…"
+  },
+  "styleTitle": {
+    "message": "Цвет и положение летающих комментариев"
+  },
+  "settingsTitle": {
+    "message": "Настройки летающих комментариев"
+  },
+  "modeRow": {
+    "message": "Режим"
+  },
+  "colourRow": {
+    "message": "Цвет"
+  },
+  "opacityRow": {
+    "message": "Непрозрачность"
+  },
+  "areaRow": {
+    "message": "Область"
+  },
+  "speedRow": {
+    "message": "Скорость"
+  },
+  "fontSizeRow": {
+    "message": "Размер шрифта"
+  },
+  "densityRow": {
+    "message": "Плотность"
+  },
+  "modeNormal": {
+    "message": "Обычный"
+  },
+  "modeNormalTitle": {
+    "message": "Пролетает по экрану справа налево"
+  },
+  "modeTop": {
+    "message": "Сверху"
+  },
+  "modeTopTitle": {
+    "message": "Несколько секунд держится вверху"
+  },
+  "modeBottom": {
+    "message": "Снизу"
+  },
+  "modeBottomTitle": {
+    "message": "Несколько секунд держится внизу"
+  },
+  "areaQuarter": {
+    "message": "Верхняя четверть проигрывателя"
+  },
+  "areaHalf": {
+    "message": "Верхняя половина проигрывателя"
+  },
+  "areaThreeQuarters": {
+    "message": "Верхние три четверти проигрывателя"
+  },
+  "areaWhole": {
+    "message": "Весь проигрыватель"
+  },
+  "speedSlowest": {
+    "message": "Минимум"
+  },
+  "speedSlow": {
+    "message": "Медленно"
+  },
+  "speedNormal": {
+    "message": "Обычно"
+  },
+  "speedFast": {
+    "message": "Быстро"
+  },
+  "speedFastest": {
+    "message": "Максимум"
+  },
+  "densityFewer": {
+    "message": "Меньше"
+  },
+  "densityNormal": {
+    "message": "Обычно"
+  },
+  "densityMore": {
+    "message": "Больше"
+  },
+  "youtubeSwitch": {
+    "message": "Публиковать и в комментариях на YouTube"
+  },
+  "postingAs": {
+    "message": "Публикуется от имени $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Выйти"
+  },
+  "toggleOff": {
+    "message": "Выкл."
+  },
+  "toggleTitleOne": {
+    "message": "1 летающий комментарий · нажмите, чтобы скрыть"
+  },
+  "toggleTitleMany": {
+    "message": "Летающие комментарии: $COUNT$ · нажмите, чтобы скрыть",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Летающие комментарии выключены · нажмите, чтобы показать"
+  },
+  "failCommentsDisabled": {
+    "message": "Комментарии к этому видео отключены"
+  },
+  "failQuotaExceeded": {
+    "message": "Дневной лимит публикаций на YouTube исчерпан"
+  },
+  "failSignedOut": {
+    "message": "Вы вышли из аккаунта. Включите, чтобы войти снова"
+  },
+  "failNoChannel": {
+    "message": "У этого аккаунта Google нет канала на YouTube"
+  },
+  "failFailed": {
+    "message": "Не удалось опубликовать на YouTube"
+  },
+  "updateNotice": {
+    "message": "Расширение Bullet Comments обновлено."
+  },
+  "reload": {
+    "message": "Обновить"
+  }
+}

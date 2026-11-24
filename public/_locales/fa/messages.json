@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "نظرهایی که درست در همان ثانیه‌ای که نوشته شده‌اند، از روی ویدیوهای YouTube عبور می‌کنند."
+  },
+  "send": {
+    "message": "ارسال"
+  },
+  "inputPlaceholder": {
+    "message": "افزودن نظر شناور…"
+  },
+  "styleTitle": {
+    "message": "رنگ و جایگاه نظرهای شناور"
+  },
+  "settingsTitle": {
+    "message": "تنظیمات نظرهای شناور"
+  },
+  "modeRow": {
+    "message": "حالت"
+  },
+  "colourRow": {
+    "message": "رنگ"
+  },
+  "opacityRow": {
+    "message": "ماتی"
+  },
+  "areaRow": {
+    "message": "ناحیه"
+  },
+  "speedRow": {
+    "message": "سرعت"
+  },
+  "fontSizeRow": {
+    "message": "اندازه قلم"
+  },
+  "densityRow": {
+    "message": "تراکم"
+  },
+  "modeNormal": {
+    "message": "عادی"
+  },
+  "modeNormalTitle": {
+    "message": "از راست به چپ از عرض صفحه عبور می‌کند"
+  },
+  "modeTop": {
+    "message": "بالا"
+  },
+  "modeTopTitle": {
+    "message": "چند ثانیه در بالا می‌ماند"
+  },
+  "modeBottom": {
+    "message": "پایین"
+  },
+  "modeBottomTitle": {
+    "message": "چند ثانیه در پایین می‌ماند"
+  },
+  "areaQuarter": {
+    "message": "یک‌چهارم بالایی پخش‌کننده"
+  },
+  "areaHalf": {
+    "message": "نیمه بالایی پخش‌کننده"
+  },
+  "areaThreeQuarters": {
+    "message": "سه‌چهارم بالایی پخش‌کننده"
+  },
+  "areaWhole": {
+    "message": "کل پخش‌کننده"
+  },
+  "speedSlowest": {
+    "message": "کندترین"
+  },
+  "speedSlow": {
+    "message": "کند"
+  },
+  "speedNormal": {
+    "message": "عادی"
+  },
+  "speedFast": {
+    "message": "سریع"
+  },
+  "speedFastest": {
+    "message": "سریع‌ترین"
+  },
+  "densityFewer": {
+    "message": "کمتر"
+  },
+  "densityNormal": {
+    "message": "عادی"
+  },
+  "densityMore": {
+    "message": "بیشتر"
+  },
+  "youtubeSwitch": {
+    "message": "در نظرات YouTube هم ارسال شود"
+  },
+  "postingAs": {
+    "message": "ارسال با نام $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "خروج از حساب"
+  },
+  "toggleOff": {
+    "message": "خاموش"
+  },
+  "toggleTitleOne": {
+    "message": "یک نظر شناور · برای پنهان کردن کلیک کنید"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$ نظر شناور · برای پنهان کردن کلیک کنید",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "نظرهای شناور خاموش‌اند · برای نمایش کلیک کنید"
+  },
+  "failCommentsDisabled": {
+    "message": "نظرات این ویدیو خاموش است"
+  },
+  "failQuotaExceeded": {
+    "message": "به سقف ارسال امروز در YouTube رسیده‌اید"
+  },
+  "failSignedOut": {
+    "message": "از حساب خارج شدید. برای ورود دوباره، روشنش کنید"
+  },
+  "failNoChannel": {
+    "message": "این حساب Google کانال YouTube ندارد"
+  },
+  "failFailed": {
+    "message": "ارسال به YouTube انجام نشد"
+  },
+  "updateNotice": {
+    "message": "افزونه Bullet Comments به‌روزرسانی شد."
+  },
+  "reload": {
+    "message": "بارگیری مجدد"
+  }
+}

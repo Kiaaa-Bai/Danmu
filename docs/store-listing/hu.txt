@@ -1,0 +1,6 @@
+A Bullet Comments a YouTube-videók képén jeleníti meg a megjegyzéseket: ezek abban a másodpercben repülnek át a képen, amikor írták őket. Más néven danmaku (弹幕).
+
+• Repülő megjegyzés küldése: írja be a lejátszó alatt, és nyomja meg az Entert. A megjegyzés az aktuális másodperchez rögzül, és mindenki látja, aki a Bullet Comments bővítményt használja, amikor ehhez a pillanathoz ér, az éppen nézők pedig élőben.
+• Az időbélyeges YouTube-megjegyzések, például „5:58 adattípusok”, a maguk idejében repülnek át a képen.
+• Opcionális: repülő megjegyzéseit időbélyeges megjegyzésként a YouTube-on is közzéteheti. Alapértelmezés szerint ki van kapcsolva; Google-bejelentkezés szükséges.
+• Beállítható a szín, a pozíció, az átlátszatlanság, a megjelenítési terület, a sebesség, a betűméret és a sűrűség.

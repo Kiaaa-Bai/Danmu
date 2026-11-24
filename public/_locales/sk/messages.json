@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Komentáre, ktoré prelietajú cez videá na YouTube presne v sekunde, keď boli napísané."
+  },
+  "send": {
+    "message": "Odoslať"
+  },
+  "inputPlaceholder": {
+    "message": "Pridajte lietajúci komentár…"
+  },
+  "styleTitle": {
+    "message": "Farba a umiestnenie lietajúcich komentárov"
+  },
+  "settingsTitle": {
+    "message": "Nastavenia lietajúcich komentárov"
+  },
+  "modeRow": {
+    "message": "Režim"
+  },
+  "colourRow": {
+    "message": "Farba"
+  },
+  "opacityRow": {
+    "message": "Nepriehľadnosť"
+  },
+  "areaRow": {
+    "message": "Oblasť"
+  },
+  "speedRow": {
+    "message": "Rýchlosť"
+  },
+  "fontSizeRow": {
+    "message": "Veľkosť písma"
+  },
+  "densityRow": {
+    "message": "Hustota"
+  },
+  "modeNormal": {
+    "message": "Normálny"
+  },
+  "modeNormalTitle": {
+    "message": "Preletí sprava doľava"
+  },
+  "modeTop": {
+    "message": "Hore"
+  },
+  "modeTopTitle": {
+    "message": "Zostane niekoľko sekúnd hore"
+  },
+  "modeBottom": {
+    "message": "Dole"
+  },
+  "modeBottomTitle": {
+    "message": "Zostane niekoľko sekúnd dole"
+  },
+  "areaQuarter": {
+    "message": "Horná štvrtina prehrávača"
+  },
+  "areaHalf": {
+    "message": "Horná polovica prehrávača"
+  },
+  "areaThreeQuarters": {
+    "message": "Horné tri štvrtiny prehrávača"
+  },
+  "areaWhole": {
+    "message": "Celý prehrávač"
+  },
+  "speedSlowest": {
+    "message": "Najpomalšie"
+  },
+  "speedSlow": {
+    "message": "Pomaly"
+  },
+  "speedNormal": {
+    "message": "Normálne"
+  },
+  "speedFast": {
+    "message": "Rýchlo"
+  },
+  "speedFastest": {
+    "message": "Najrýchlejšie"
+  },
+  "densityFewer": {
+    "message": "Menej"
+  },
+  "densityNormal": {
+    "message": "Normálne"
+  },
+  "densityMore": {
+    "message": "Viac"
+  },
+  "youtubeSwitch": {
+    "message": "Zverejniť aj v komentároch na YouTube"
+  },
+  "postingAs": {
+    "message": "Zverejňujete ako $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Odhlásiť sa"
+  },
+  "toggleOff": {
+    "message": "Vypnuté"
+  },
+  "toggleTitleOne": {
+    "message": "1 lietajúci komentár · kliknutím skryjete"
+  },
+  "toggleTitleMany": {
+    "message": "Lietajúce komentáre: $COUNT$ · kliknutím skryjete",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Lietajúce komentáre sú vypnuté · kliknutím zobrazíte"
+  },
+  "failCommentsDisabled": {
+    "message": "Komentáre k tomuto videu sú vypnuté"
+  },
+  "failQuotaExceeded": {
+    "message": "Dnešný limit zverejňovania na YouTube bol dosiahnutý"
+  },
+  "failSignedOut": {
+    "message": "Odhlásené. Zapnutím sa znova prihlásite"
+  },
+  "failNoChannel": {
+    "message": "Tento účet Google nemá kanál YouTube"
+  },
+  "failFailed": {
+    "message": "Na YouTube sa nepodarilo zverejniť"
+  },
+  "updateNotice": {
+    "message": "Rozšírenie Bullet Comments bolo aktualizované."
+  },
+  "reload": {
+    "message": "Obnoviť"
+  }
+}

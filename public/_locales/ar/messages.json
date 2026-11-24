@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "تعليقات تطير فوق فيديوهات YouTube في الثانية نفسها التي كُتبت فيها."
+  },
+  "send": {
+    "message": "إرسال"
+  },
+  "inputPlaceholder": {
+    "message": "أضِف تعليقًا طائرًا…"
+  },
+  "styleTitle": {
+    "message": "لون التعليقات الطائرة وموضعها"
+  },
+  "settingsTitle": {
+    "message": "إعدادات التعليقات الطائرة"
+  },
+  "modeRow": {
+    "message": "الوضع"
+  },
+  "colourRow": {
+    "message": "اللون"
+  },
+  "opacityRow": {
+    "message": "العتامة"
+  },
+  "areaRow": {
+    "message": "المساحة"
+  },
+  "speedRow": {
+    "message": "السرعة"
+  },
+  "fontSizeRow": {
+    "message": "حجم الخط"
+  },
+  "densityRow": {
+    "message": "الكثافة"
+  },
+  "modeNormal": {
+    "message": "عادي"
+  },
+  "modeNormalTitle": {
+    "message": "يطير عبر الشاشة من اليمين إلى اليسار"
+  },
+  "modeTop": {
+    "message": "أعلى"
+  },
+  "modeTopTitle": {
+    "message": "يبقى في الأعلى لبضع ثوانٍ"
+  },
+  "modeBottom": {
+    "message": "أسفل"
+  },
+  "modeBottomTitle": {
+    "message": "يبقى في الأسفل لبضع ثوانٍ"
+  },
+  "areaQuarter": {
+    "message": "الربع العلوي من المشغّل"
+  },
+  "areaHalf": {
+    "message": "النصف العلوي من المشغّل"
+  },
+  "areaThreeQuarters": {
+    "message": "الأرباع الثلاثة العلوية من المشغّل"
+  },
+  "areaWhole": {
+    "message": "المشغّل بالكامل"
+  },
+  "speedSlowest": {
+    "message": "الأبطأ"
+  },
+  "speedSlow": {
+    "message": "بطيئة"
+  },
+  "speedNormal": {
+    "message": "عادية"
+  },
+  "speedFast": {
+    "message": "سريعة"
+  },
+  "speedFastest": {
+    "message": "الأسرع"
+  },
+  "densityFewer": {
+    "message": "أقل"
+  },
+  "densityNormal": {
+    "message": "عادية"
+  },
+  "densityMore": {
+    "message": "أكثر"
+  },
+  "youtubeSwitch": {
+    "message": "النشر أيضًا في تعليقات YouTube"
+  },
+  "postingAs": {
+    "message": "النشر باسم $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "تسجيل الخروج"
+  },
+  "toggleOff": {
+    "message": "إيقاف"
+  },
+  "toggleTitleOne": {
+    "message": "تعليق طائر واحد · انقر للإخفاء"
+  },
+  "toggleTitleMany": {
+    "message": "التعليقات الطائرة: $COUNT$ · انقر للإخفاء",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "التعليقات الطائرة متوقفة · انقر للإظهار"
+  },
+  "failCommentsDisabled": {
+    "message": "التعليقات متوقفة في هذا الفيديو"
+  },
+  "failQuotaExceeded": {
+    "message": "تم بلوغ الحد اليومي للنشر على YouTube"
+  },
+  "failSignedOut": {
+    "message": "تم تسجيل خروجك. فعِّل الخيار لتسجيل الدخول مرة أخرى"
+  },
+  "failNoChannel": {
+    "message": "لا تتوفر قناة على YouTube لحساب Google هذا"
+  },
+  "failFailed": {
+    "message": "تعذّر النشر على YouTube"
+  },
+  "updateNotice": {
+    "message": "تم تحديث Bullet Comments."
+  },
+  "reload": {
+    "message": "إعادة تحميل"
+  }
+}

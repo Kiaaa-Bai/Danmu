@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Comentarii care zboară peste videoclipurile YouTube exact în secunda în care au fost scrise."
+  },
+  "send": {
+    "message": "Trimite"
+  },
+  "inputPlaceholder": {
+    "message": "Adaugă un comentariu zburător…"
+  },
+  "styleTitle": {
+    "message": "Culoarea și poziția comentariilor zburătoare"
+  },
+  "settingsTitle": {
+    "message": "Setări pentru comentariile zburătoare"
+  },
+  "modeRow": {
+    "message": "Mod"
+  },
+  "colourRow": {
+    "message": "Culoare"
+  },
+  "opacityRow": {
+    "message": "Opacitate"
+  },
+  "areaRow": {
+    "message": "Zonă"
+  },
+  "speedRow": {
+    "message": "Viteză"
+  },
+  "fontSizeRow": {
+    "message": "Mărime font"
+  },
+  "densityRow": {
+    "message": "Densitate"
+  },
+  "modeNormal": {
+    "message": "Normal"
+  },
+  "modeNormalTitle": {
+    "message": "Zboară peste ecran, de la dreapta la stânga"
+  },
+  "modeTop": {
+    "message": "Sus"
+  },
+  "modeTopTitle": {
+    "message": "Rămâne sus câteva secunde"
+  },
+  "modeBottom": {
+    "message": "Jos"
+  },
+  "modeBottomTitle": {
+    "message": "Rămâne jos câteva secunde"
+  },
+  "areaQuarter": {
+    "message": "Sfertul de sus al playerului"
+  },
+  "areaHalf": {
+    "message": "Jumătatea de sus a playerului"
+  },
+  "areaThreeQuarters": {
+    "message": "Cele trei sferturi de sus ale playerului"
+  },
+  "areaWhole": {
+    "message": "Tot playerul"
+  },
+  "speedSlowest": {
+    "message": "Minimă"
+  },
+  "speedSlow": {
+    "message": "Lentă"
+  },
+  "speedNormal": {
+    "message": "Normală"
+  },
+  "speedFast": {
+    "message": "Rapidă"
+  },
+  "speedFastest": {
+    "message": "Maximă"
+  },
+  "densityFewer": {
+    "message": "Mai puține"
+  },
+  "densityNormal": {
+    "message": "Normală"
+  },
+  "densityMore": {
+    "message": "Mai multe"
+  },
+  "youtubeSwitch": {
+    "message": "Postează și în comentariile YouTube"
+  },
+  "postingAs": {
+    "message": "Postezi ca $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Deconectare"
+  },
+  "toggleOff": {
+    "message": "Oprit"
+  },
+  "toggleTitleOne": {
+    "message": "1 comentariu zburător · dă clic pentru a-l ascunde"
+  },
+  "toggleTitleMany": {
+    "message": "Comentarii zburătoare: $COUNT$ · dă clic pentru a le ascunde",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Comentariile zburătoare sunt dezactivate · dă clic pentru a le afișa"
+  },
+  "failCommentsDisabled": {
+    "message": "Comentariile sunt dezactivate pentru acest videoclip"
+  },
+  "failQuotaExceeded": {
+    "message": "Ai atins limita de postări pe YouTube pentru azi"
+  },
+  "failSignedOut": {
+    "message": "Te-ai deconectat. Activează ca să te conectezi din nou"
+  },
+  "failNoChannel": {
+    "message": "Acest cont Google nu are un canal YouTube"
+  },
+  "failFailed": {
+    "message": "Nu s-a putut posta pe YouTube"
+  },
+  "updateNotice": {
+    "message": "Extensia Bullet Comments a fost actualizată."
+  },
+  "reload": {
+    "message": "Reîncarcă"
+  }
+}

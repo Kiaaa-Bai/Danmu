@@ -1,0 +1,6 @@
+Bullet Comments viser kommentarer oppå YouTube-videoer, der de flyr over bildet i det sekundet de ble skrevet. Også kjent som danmaku (弹幕).
+
+• Send en flygende kommentar: skriv under avspilleren og trykk på Enter. Den festes til det gjeldende sekundet og vises for alle som bruker Bullet Comments når de kommer til det øyeblikket, og live for alle som ser på akkurat nå.
+• YouTube-kommentarer med tidsstempel, som «5:58 datatyper», flyr forbi på sitt tidspunkt.
+• Valgfritt: publiser også de flygende kommentarene dine på YouTube som kommentarer med tidsstempel. Slått av som standard; krever pålogging med Google.
+• Juster farge, plassering, opasitet, visningsområde, hastighet, skriftstørrelse og tetthet.

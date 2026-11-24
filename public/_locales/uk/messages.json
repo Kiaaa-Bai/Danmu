@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Коментарі пролітають над відео на YouTube саме в ту секунду, коли їх написали."
+  },
+  "send": {
+    "message": "Надіслати"
+  },
+  "inputPlaceholder": {
+    "message": "Додайте летючий коментар…"
+  },
+  "styleTitle": {
+    "message": "Колір і розташування летючих коментарів"
+  },
+  "settingsTitle": {
+    "message": "Налаштування летючих коментарів"
+  },
+  "modeRow": {
+    "message": "Режим"
+  },
+  "colourRow": {
+    "message": "Колір"
+  },
+  "opacityRow": {
+    "message": "Непрозорість"
+  },
+  "areaRow": {
+    "message": "Область"
+  },
+  "speedRow": {
+    "message": "Швидкість"
+  },
+  "fontSizeRow": {
+    "message": "Розмір шрифту"
+  },
+  "densityRow": {
+    "message": "Щільність"
+  },
+  "modeNormal": {
+    "message": "Звичайний"
+  },
+  "modeNormalTitle": {
+    "message": "Пролітає екраном справа наліво"
+  },
+  "modeTop": {
+    "message": "Угорі"
+  },
+  "modeTopTitle": {
+    "message": "Кілька секунд тримається вгорі"
+  },
+  "modeBottom": {
+    "message": "Унизу"
+  },
+  "modeBottomTitle": {
+    "message": "Кілька секунд тримається внизу"
+  },
+  "areaQuarter": {
+    "message": "Верхня чверть програвача"
+  },
+  "areaHalf": {
+    "message": "Верхня половина програвача"
+  },
+  "areaThreeQuarters": {
+    "message": "Верхні три чверті програвача"
+  },
+  "areaWhole": {
+    "message": "Увесь програвач"
+  },
+  "speedSlowest": {
+    "message": "Мінімум"
+  },
+  "speedSlow": {
+    "message": "Повільно"
+  },
+  "speedNormal": {
+    "message": "Помірно"
+  },
+  "speedFast": {
+    "message": "Швидко"
+  },
+  "speedFastest": {
+    "message": "Максимум"
+  },
+  "densityFewer": {
+    "message": "Менше"
+  },
+  "densityNormal": {
+    "message": "Помірно"
+  },
+  "densityMore": {
+    "message": "Більше"
+  },
+  "youtubeSwitch": {
+    "message": "Також публікувати в коментарях YouTube"
+  },
+  "postingAs": {
+    "message": "Публікація від імені $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Вийти"
+  },
+  "toggleOff": {
+    "message": "Вимк."
+  },
+  "toggleTitleOne": {
+    "message": "1 летючий коментар · натисніть, щоб приховати"
+  },
+  "toggleTitleMany": {
+    "message": "Летючі коментарі: $COUNT$ · натисніть, щоб приховати",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Летючі коментарі вимкнено · натисніть, щоб показати"
+  },
+  "failCommentsDisabled": {
+    "message": "Коментарі до цього відео вимкнено"
+  },
+  "failQuotaExceeded": {
+    "message": "Денний ліміт публікацій на YouTube вичерпано"
+  },
+  "failSignedOut": {
+    "message": "Ви вийшли з облікового запису. Увімкніть, щоб увійти знову"
+  },
+  "failNoChannel": {
+    "message": "Цей обліковий запис Google не має каналу YouTube"
+  },
+  "failFailed": {
+    "message": "Не вдалося опублікувати на YouTube"
+  },
+  "updateNotice": {
+    "message": "Розширення Bullet Comments оновлено."
+  },
+  "reload": {
+    "message": "Оновити"
+  }
+}

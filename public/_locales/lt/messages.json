@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Komentarai, praskriejantys per YouTube vaizdo įrašus tą sekundę, kai buvo parašyti."
+  },
+  "send": {
+    "message": "Siųsti"
+  },
+  "inputPlaceholder": {
+    "message": "Pridėkite skraidantį komentarą…"
+  },
+  "styleTitle": {
+    "message": "Skraidančių komentarų spalva ir padėtis"
+  },
+  "settingsTitle": {
+    "message": "Skraidančių komentarų nustatymai"
+  },
+  "modeRow": {
+    "message": "Režimas"
+  },
+  "colourRow": {
+    "message": "Spalva"
+  },
+  "opacityRow": {
+    "message": "Nepermatomumas"
+  },
+  "areaRow": {
+    "message": "Sritis"
+  },
+  "speedRow": {
+    "message": "Greitis"
+  },
+  "fontSizeRow": {
+    "message": "Šrifto dydis"
+  },
+  "densityRow": {
+    "message": "Tankis"
+  },
+  "modeNormal": {
+    "message": "Įprastas"
+  },
+  "modeNormalTitle": {
+    "message": "Praskrieja iš dešinės į kairę"
+  },
+  "modeTop": {
+    "message": "Viršuje"
+  },
+  "modeTopTitle": {
+    "message": "Kelias sekundes lieka viršuje"
+  },
+  "modeBottom": {
+    "message": "Apačioje"
+  },
+  "modeBottomTitle": {
+    "message": "Kelias sekundes lieka apačioje"
+  },
+  "areaQuarter": {
+    "message": "Viršutinis grotuvo ketvirtis"
+  },
+  "areaHalf": {
+    "message": "Viršutinė grotuvo pusė"
+  },
+  "areaThreeQuarters": {
+    "message": "Viršutiniai trys grotuvo ketvirčiai"
+  },
+  "areaWhole": {
+    "message": "Visas grotuvas"
+  },
+  "speedSlowest": {
+    "message": "Lėčiausias"
+  },
+  "speedSlow": {
+    "message": "Lėtas"
+  },
+  "speedNormal": {
+    "message": "Įprastas"
+  },
+  "speedFast": {
+    "message": "Greitas"
+  },
+  "speedFastest": {
+    "message": "Greičiausias"
+  },
+  "densityFewer": {
+    "message": "Mažiau"
+  },
+  "densityNormal": {
+    "message": "Įprastas"
+  },
+  "densityMore": {
+    "message": "Daugiau"
+  },
+  "youtubeSwitch": {
+    "message": "Taip pat skelbti YouTube komentaruose"
+  },
+  "postingAs": {
+    "message": "Skelbiate kaip $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Atsijungti"
+  },
+  "toggleOff": {
+    "message": "Išjungta"
+  },
+  "toggleTitleOne": {
+    "message": "1 skraidantis komentaras · spustelėkite, kad paslėptumėte"
+  },
+  "toggleTitleMany": {
+    "message": "Skraidantys komentarai: $COUNT$ · spustelėkite, kad paslėptumėte",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Skraidantys komentarai išjungti · spustelėkite, kad parodytumėte"
+  },
+  "failCommentsDisabled": {
+    "message": "Šio vaizdo įrašo komentarai išjungti"
+  },
+  "failQuotaExceeded": {
+    "message": "Pasiektas šiandienos skelbimo YouTube limitas"
+  },
+  "failSignedOut": {
+    "message": "Atsijungta. Įjunkite, kad vėl prisijungtumėte"
+  },
+  "failNoChannel": {
+    "message": "Ši Google paskyra neturi YouTube kanalo"
+  },
+  "failFailed": {
+    "message": "Nepavyko paskelbti į YouTube"
+  },
+  "updateNotice": {
+    "message": "Bullet Comments atnaujintas."
+  },
+  "reload": {
+    "message": "Perkrauti"
+  }
+}

@@ -1,0 +1,6 @@
+Bullet Comments mostra comentaris damunt dels vídeos de YouTube, que travessen la imatge en el segon exacte en què es van escriure. També se'ls coneix com a danmaku (弹幕).
+
+• Envia un comentari flotant: escriu sota el reproductor i prem Retorn. Queda fixat al segon actual i apareix per a tothom que fa servir Bullet Comments quan arriba a aquell moment, i en directe per a qui l'està mirant ara.
+• Els comentaris de YouTube amb marca de temps, com ara «5:58 tipus de dades», travessen la pantalla en el seu moment.
+• Opcional: publica també els teus comentaris flotants a YouTube com a comentaris amb marca de temps. Desactivat per defecte; cal iniciar la sessió amb Google.
+• Ajusta el color, la posició, l'opacitat, l'àrea de visualització, la velocitat, la mida de lletra i la densitat.

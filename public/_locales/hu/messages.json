@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Megjegyzések, amelyek pontosan abban a másodpercben repülnek át a YouTube-videókon, amikor írták őket."
+  },
+  "send": {
+    "message": "Küldés"
+  },
+  "inputPlaceholder": {
+    "message": "Repülő megjegyzés hozzáadása…"
+  },
+  "styleTitle": {
+    "message": "Repülő megjegyzések színe és helyzete"
+  },
+  "settingsTitle": {
+    "message": "Repülő megjegyzések beállításai"
+  },
+  "modeRow": {
+    "message": "Mód"
+  },
+  "colourRow": {
+    "message": "Szín"
+  },
+  "opacityRow": {
+    "message": "Átlátszatlanság"
+  },
+  "areaRow": {
+    "message": "Terület"
+  },
+  "speedRow": {
+    "message": "Sebesség"
+  },
+  "fontSizeRow": {
+    "message": "Betűméret"
+  },
+  "densityRow": {
+    "message": "Sűrűség"
+  },
+  "modeNormal": {
+    "message": "Normál"
+  },
+  "modeNormalTitle": {
+    "message": "Jobbról balra átrepül a képen"
+  },
+  "modeTop": {
+    "message": "Fent"
+  },
+  "modeTopTitle": {
+    "message": "Néhány másodpercig fent marad"
+  },
+  "modeBottom": {
+    "message": "Lent"
+  },
+  "modeBottomTitle": {
+    "message": "Néhány másodpercig lent marad"
+  },
+  "areaQuarter": {
+    "message": "A lejátszó felső negyede"
+  },
+  "areaHalf": {
+    "message": "A lejátszó felső fele"
+  },
+  "areaThreeQuarters": {
+    "message": "A lejátszó felső háromnegyede"
+  },
+  "areaWhole": {
+    "message": "A teljes lejátszó"
+  },
+  "speedSlowest": {
+    "message": "Leglassabb"
+  },
+  "speedSlow": {
+    "message": "Lassú"
+  },
+  "speedNormal": {
+    "message": "Normál"
+  },
+  "speedFast": {
+    "message": "Gyors"
+  },
+  "speedFastest": {
+    "message": "Leggyorsabb"
+  },
+  "densityFewer": {
+    "message": "Kevesebb"
+  },
+  "densityNormal": {
+    "message": "Normál"
+  },
+  "densityMore": {
+    "message": "Több"
+  },
+  "youtubeSwitch": {
+    "message": "Közzététel a YouTube-megjegyzések között is"
+  },
+  "postingAs": {
+    "message": "Közzététel $CHANNEL$ néven · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Kilépés"
+  },
+  "toggleOff": {
+    "message": "Ki"
+  },
+  "toggleTitleOne": {
+    "message": "1 repülő megjegyzés · kattintson az elrejtéshez"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$ repülő megjegyzés · kattintson az elrejtéshez",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "A repülő megjegyzések ki vannak kapcsolva · kattintson a megjelenítéshez"
+  },
+  "failCommentsDisabled": {
+    "message": "Ennél a videónál ki vannak kapcsolva a megjegyzések"
+  },
+  "failQuotaExceeded": {
+    "message": "Elérte a mai YouTube-közzétételi korlátot"
+  },
+  "failSignedOut": {
+    "message": "Kijelentkezett. Kapcsolja be az újbóli bejelentkezéshez"
+  },
+  "failNoChannel": {
+    "message": "Ehhez a Google-fiókhoz nem tartozik YouTube-csatorna"
+  },
+  "failFailed": {
+    "message": "Nem sikerült közzétenni a YouTube-on"
+  },
+  "updateNotice": {
+    "message": "A Bullet Comments frissült."
+  },
+  "reload": {
+    "message": "Újratöltés"
+  }
+}

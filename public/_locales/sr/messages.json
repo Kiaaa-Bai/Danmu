@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Коментари који прелећу YouTube видео снимке тачно у секунди у којој су написани."
+  },
+  "send": {
+    "message": "Пошаљи"
+  },
+  "inputPlaceholder": {
+    "message": "Додајте летећи коментар…"
+  },
+  "styleTitle": {
+    "message": "Боја и положај летећих коментара"
+  },
+  "settingsTitle": {
+    "message": "Подешавања летећих коментара"
+  },
+  "modeRow": {
+    "message": "Режим"
+  },
+  "colourRow": {
+    "message": "Боја"
+  },
+  "opacityRow": {
+    "message": "Непрозирност"
+  },
+  "areaRow": {
+    "message": "Област"
+  },
+  "speedRow": {
+    "message": "Брзина"
+  },
+  "fontSizeRow": {
+    "message": "Величина фонта"
+  },
+  "densityRow": {
+    "message": "Густина"
+  },
+  "modeNormal": {
+    "message": "Нормално"
+  },
+  "modeNormalTitle": {
+    "message": "Лети преко екрана здесна налево"
+  },
+  "modeTop": {
+    "message": "Горе"
+  },
+  "modeTopTitle": {
+    "message": "Остаје на врху неколико секунди"
+  },
+  "modeBottom": {
+    "message": "Доле"
+  },
+  "modeBottomTitle": {
+    "message": "Остаје на дну неколико секунди"
+  },
+  "areaQuarter": {
+    "message": "Горња четвртина плејера"
+  },
+  "areaHalf": {
+    "message": "Горња половина плејера"
+  },
+  "areaThreeQuarters": {
+    "message": "Горње три четвртине плејера"
+  },
+  "areaWhole": {
+    "message": "Цео плејер"
+  },
+  "speedSlowest": {
+    "message": "Најспорије"
+  },
+  "speedSlow": {
+    "message": "Споро"
+  },
+  "speedNormal": {
+    "message": "Нормално"
+  },
+  "speedFast": {
+    "message": "Брзо"
+  },
+  "speedFastest": {
+    "message": "Најбрже"
+  },
+  "densityFewer": {
+    "message": "Мање"
+  },
+  "densityNormal": {
+    "message": "Нормално"
+  },
+  "densityMore": {
+    "message": "Више"
+  },
+  "youtubeSwitch": {
+    "message": "Објави и у коментарима на YouTube-у"
+  },
+  "postingAs": {
+    "message": "Објављујете као $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Одјави ме"
+  },
+  "toggleOff": {
+    "message": "Искљ."
+  },
+  "toggleTitleOne": {
+    "message": "1 летећи коментар · кликните да бисте сакрили"
+  },
+  "toggleTitleMany": {
+    "message": "Летећи коментари: $COUNT$ · кликните да бисте сакрили",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Летећи коментари су искључени · кликните да бисте их приказали"
+  },
+  "failCommentsDisabled": {
+    "message": "Коментари су искључени за овај видео"
+  },
+  "failQuotaExceeded": {
+    "message": "Достигнуто је данашње ограничење објављивања на YouTube-у"
+  },
+  "failSignedOut": {
+    "message": "Одјављени сте. Укључите да бисте се поново пријавили"
+  },
+  "failNoChannel": {
+    "message": "Овај Google налог нема YouTube канал"
+  },
+  "failFailed": {
+    "message": "Објављивање на YouTube-у није успело"
+  },
+  "updateNotice": {
+    "message": "Додатак Bullet Comments је ажуриран."
+  },
+  "reload": {
+    "message": "Освежи"
+  }
+}

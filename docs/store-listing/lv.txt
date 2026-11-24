@@ -1,0 +1,6 @@
+Bullet Comments rāda komentārus virs YouTube videoklipiem: tie lido pāri attēlam tieši tajā sekundē, kurā tika uzrakstīti. Tos sauc arī par danmaku (弹幕).
+
+• Nosūtiet lidojošu komentāru: rakstiet zem atskaņotāja un nospiediet taustiņu Enter. Tas tiek piesaistīts pašreizējai sekundei un parādās visiem Bullet Comments lietotājiem, kad viņi sasniedz šo brīdi, un reāllaikā ikvienam, kas skatās tagad.
+• YouTube komentāri ar laikspiedolu, piemēram, „5:58 datu tipi“, lido pāri savā laikā.
+• Pēc izvēles: publicējiet savus lidojošos komentārus arī pakalpojumā YouTube kā komentārus ar laikspiedolu. Pēc noklusējuma izslēgts; nepieciešama pierakstīšanās ar Google kontu.
+• Pielāgojiet krāsu, novietojumu, necaurredzamību, rādīšanas apgabalu, ātrumu, fonta lielumu un blīvumu.

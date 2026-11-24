@@ -1,0 +1,6 @@
+Bullet Comments wyświetla komentarze na filmach na YouTube: przelatują przez obraz w tej sekundzie, w której zostały napisane. Znane również jako danmaku (弹幕).
+
+• Wyślij latający komentarz: wpisz go pod odtwarzaczem i naciśnij Enter. Zostanie przypięty do bieżącej sekundy i pojawi się u wszystkich korzystających z Bullet Comments, gdy dotrą do tego momentu, a na żywo u każdego, kto ogląda teraz.
+• Komentarze na YouTube ze znacznikiem czasu, np. „5:58 typy danych”, przelatują w swoim momencie.
+• Opcjonalnie: publikuj swoje latające komentarze także na YouTube jako komentarze ze znacznikiem czasu. Domyślnie wyłączone; wymaga zalogowania się przez Google.
+• Dostosuj kolor, położenie, krycie, obszar wyświetlania, szybkość, rozmiar czcionki i gęstość.

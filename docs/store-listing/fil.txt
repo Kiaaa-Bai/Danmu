@@ -1,0 +1,6 @@
+Ipinapakita ng Bullet Comments ang mga komento sa ibabaw ng mga video sa YouTube, na lumilipad sa screen sa mismong segundong isinulat ang mga ito. Kilala rin bilang danmaku (弹幕).
+
+• Magpadala ng lumilipad na komento: mag-type sa ilalim ng player at pindutin ang Enter. Naka-pin ito sa kasalukuyang segundo at lalabas sa lahat ng gumagamit ng Bullet Comments pagdating nila sa sandaling iyon, at live para sa sinumang nanonood ngayon.
+• Ang mga komento sa YouTube na may timestamp, gaya ng "5:58 mga uri ng data", ay lilipad sa kanilang oras.
+• Opsyonal: i-post din sa YouTube ang iyong mga lumilipad na komento bilang mga komentong may timestamp. Naka-off bilang default; kailangang mag-sign in sa Google.
+• I-adjust ang kulay, posisyon, opacity, saklaw ng display, bilis, laki ng font at dami.

@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Mga komentong lumilipad sa mga video sa YouTube sa mismong segundong isinulat ang mga ito."
+  },
+  "send": {
+    "message": "Ipadala"
+  },
+  "inputPlaceholder": {
+    "message": "Magdagdag ng lumilipad na komento…"
+  },
+  "styleTitle": {
+    "message": "Kulay at posisyon ng lumilipad na komento"
+  },
+  "settingsTitle": {
+    "message": "Mga setting ng lumilipad na komento"
+  },
+  "modeRow": {
+    "message": "Mode"
+  },
+  "colourRow": {
+    "message": "Kulay"
+  },
+  "opacityRow": {
+    "message": "Opacity"
+  },
+  "areaRow": {
+    "message": "Saklaw"
+  },
+  "speedRow": {
+    "message": "Bilis"
+  },
+  "fontSizeRow": {
+    "message": "Laki ng font"
+  },
+  "densityRow": {
+    "message": "Dami"
+  },
+  "modeNormal": {
+    "message": "Lipad"
+  },
+  "modeNormalTitle": {
+    "message": "Lumilipad mula kanan pakaliwa"
+  },
+  "modeTop": {
+    "message": "Itaas"
+  },
+  "modeTopTitle": {
+    "message": "Nananatili sa itaas nang ilang segundo"
+  },
+  "modeBottom": {
+    "message": "Ibaba"
+  },
+  "modeBottomTitle": {
+    "message": "Nananatili sa ibaba nang ilang segundo"
+  },
+  "areaQuarter": {
+    "message": "Itaas na sangkapat ng player"
+  },
+  "areaHalf": {
+    "message": "Itaas na kalahati ng player"
+  },
+  "areaThreeQuarters": {
+    "message": "Itaas na tatlong-kapat ng player"
+  },
+  "areaWhole": {
+    "message": "Buong player"
+  },
+  "speedSlowest": {
+    "message": "Napakabagal"
+  },
+  "speedSlow": {
+    "message": "Mabagal"
+  },
+  "speedNormal": {
+    "message": "Normal"
+  },
+  "speedFast": {
+    "message": "Mabilis"
+  },
+  "speedFastest": {
+    "message": "Napakabilis"
+  },
+  "densityFewer": {
+    "message": "Kaunti"
+  },
+  "densityNormal": {
+    "message": "Normal"
+  },
+  "densityMore": {
+    "message": "Marami"
+  },
+  "youtubeSwitch": {
+    "message": "I-post din sa mga komento sa YouTube"
+  },
+  "postingAs": {
+    "message": "Nagpo-post bilang $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Mag-sign out"
+  },
+  "toggleOff": {
+    "message": "Off"
+  },
+  "toggleTitleOne": {
+    "message": "1 lumilipad na komento · i-click para itago"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$ lumilipad na komento · i-click para itago",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Naka-off ang mga lumilipad na komento · i-click para ipakita"
+  },
+  "failCommentsDisabled": {
+    "message": "Naka-off ang mga komento sa video na ito"
+  },
+  "failQuotaExceeded": {
+    "message": "Naabot na ang limitasyon sa pag-post sa YouTube ngayong araw"
+  },
+  "failSignedOut": {
+    "message": "Naka-sign out. I-on para mag-sign in ulit"
+  },
+  "failNoChannel": {
+    "message": "Walang YouTube channel ang Google account na ito"
+  },
+  "failFailed": {
+    "message": "Hindi ma-post sa YouTube"
+  },
+  "updateNotice": {
+    "message": "Na-update ang Bullet Comments."
+  },
+  "reload": {
+    "message": "I-reload"
+  }
+}

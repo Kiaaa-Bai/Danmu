@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments 弾幕"
+  },
+  "extDescription": {
+    "message": "コメントが、書き込まれたその秒に YouTube 動画の上を流れていきます。"
+  },
+  "send": {
+    "message": "送信"
+  },
+  "inputPlaceholder": {
+    "message": "弾幕を書き込む…"
+  },
+  "styleTitle": {
+    "message": "弾幕の色と位置"
+  },
+  "settingsTitle": {
+    "message": "弾幕の設定"
+  },
+  "modeRow": {
+    "message": "モード"
+  },
+  "colourRow": {
+    "message": "色"
+  },
+  "opacityRow": {
+    "message": "不透明度"
+  },
+  "areaRow": {
+    "message": "表示範囲"
+  },
+  "speedRow": {
+    "message": "速度"
+  },
+  "fontSizeRow": {
+    "message": "文字サイズ"
+  },
+  "densityRow": {
+    "message": "密度"
+  },
+  "modeNormal": {
+    "message": "通常"
+  },
+  "modeNormalTitle": {
+    "message": "右から左へ流れる"
+  },
+  "modeTop": {
+    "message": "上部"
+  },
+  "modeTopTitle": {
+    "message": "上部に数秒間とどまる"
+  },
+  "modeBottom": {
+    "message": "下部"
+  },
+  "modeBottomTitle": {
+    "message": "下部に数秒間とどまる"
+  },
+  "areaQuarter": {
+    "message": "プレーヤーの上 1/4"
+  },
+  "areaHalf": {
+    "message": "プレーヤーの上半分"
+  },
+  "areaThreeQuarters": {
+    "message": "プレーヤーの上 3/4"
+  },
+  "areaWhole": {
+    "message": "プレーヤー全体"
+  },
+  "speedSlowest": {
+    "message": "超低速"
+  },
+  "speedSlow": {
+    "message": "低速"
+  },
+  "speedNormal": {
+    "message": "標準"
+  },
+  "speedFast": {
+    "message": "高速"
+  },
+  "speedFastest": {
+    "message": "超高速"
+  },
+  "densityFewer": {
+    "message": "少なめ"
+  },
+  "densityNormal": {
+    "message": "標準"
+  },
+  "densityMore": {
+    "message": "多め"
+  },
+  "youtubeSwitch": {
+    "message": "YouTube のコメントにも投稿する"
+  },
+  "postingAs": {
+    "message": "$CHANNEL$ として投稿 · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "ログアウト"
+  },
+  "toggleOff": {
+    "message": "オフ"
+  },
+  "toggleTitleOne": {
+    "message": "弾幕 1 件 · クリックで非表示"
+  },
+  "toggleTitleMany": {
+    "message": "弾幕 $COUNT$ 件 · クリックで非表示",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "弾幕はオフです · クリックで表示"
+  },
+  "failCommentsDisabled": {
+    "message": "この動画のコメントは無効になっています"
+  },
+  "failQuotaExceeded": {
+    "message": "本日の YouTube への投稿上限に達しました"
+  },
+  "failSignedOut": {
+    "message": "ログアウトしました。オンにすると再度ログインできます"
+  },
+  "failNoChannel": {
+    "message": "この Google アカウントには YouTube チャンネルがありません"
+  },
+  "failFailed": {
+    "message": "YouTube に投稿できませんでした"
+  },
+  "updateNotice": {
+    "message": "Bullet Comments が更新されました。"
+  },
+  "reload": {
+    "message": "再読み込み"
+  }
+}

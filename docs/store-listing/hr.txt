@@ -1,0 +1,6 @@
+Bullet Comments prikazuje komentare preko YouTube videozapisa – prelijeću sliku u sekundi u kojoj su napisani. Poznato i kao danmaku (弹幕).
+
+• Pošaljite leteći komentar: upišite ga ispod playera i pritisnite Enter. Vezan je uz trenutačnu sekundu i pojavljuje se svima koji koriste Bullet Comments kad dođu do tog trenutka, a uživo svima koji upravo gledaju.
+• YouTube komentari s vremenskom oznakom, poput „5:58 tipovi podataka”, prelijeću sliku u svoje vrijeme.
+• Neobavezno: objavite svoje leteće komentare i na YouTubeu kao komentare s vremenskom oznakom. Zadano isključeno; potrebna je prijava na Google.
+• Prilagodite boju, položaj, neprozirnost, područje prikaza, brzinu, veličinu fonta i gustoću.

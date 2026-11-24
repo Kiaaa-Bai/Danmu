@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Maoni yanayoruka juu ya video za YouTube katika sekunde ileile yalipoandikwa."
+  },
+  "send": {
+    "message": "Tuma"
+  },
+  "inputPlaceholder": {
+    "message": "Ongeza maoni yanayoruka…"
+  },
+  "styleTitle": {
+    "message": "Rangi na mahali pa maoni yanayoruka"
+  },
+  "settingsTitle": {
+    "message": "Mipangilio ya maoni yanayoruka"
+  },
+  "modeRow": {
+    "message": "Hali"
+  },
+  "colourRow": {
+    "message": "Rangi"
+  },
+  "opacityRow": {
+    "message": "Uonekanaji"
+  },
+  "areaRow": {
+    "message": "Eneo"
+  },
+  "speedRow": {
+    "message": "Kasi"
+  },
+  "fontSizeRow": {
+    "message": "Ukubwa wa fonti"
+  },
+  "densityRow": {
+    "message": "Msongamano"
+  },
+  "modeNormal": {
+    "message": "Kawaida"
+  },
+  "modeNormalTitle": {
+    "message": "Huruka kutoka kulia kwenda kushoto"
+  },
+  "modeTop": {
+    "message": "Juu"
+  },
+  "modeTopTitle": {
+    "message": "Hukaa juu kwa sekunde chache"
+  },
+  "modeBottom": {
+    "message": "Chini"
+  },
+  "modeBottomTitle": {
+    "message": "Hukaa chini kwa sekunde chache"
+  },
+  "areaQuarter": {
+    "message": "Robo ya juu ya kicheza video"
+  },
+  "areaHalf": {
+    "message": "Nusu ya juu ya kicheza video"
+  },
+  "areaThreeQuarters": {
+    "message": "Robo tatu za juu za kicheza video"
+  },
+  "areaWhole": {
+    "message": "Kicheza video chote"
+  },
+  "speedSlowest": {
+    "message": "Polepole sana"
+  },
+  "speedSlow": {
+    "message": "Polepole"
+  },
+  "speedNormal": {
+    "message": "Kawaida"
+  },
+  "speedFast": {
+    "message": "Haraka"
+  },
+  "speedFastest": {
+    "message": "Haraka sana"
+  },
+  "densityFewer": {
+    "message": "Machache"
+  },
+  "densityNormal": {
+    "message": "Kawaida"
+  },
+  "densityMore": {
+    "message": "Mengi"
+  },
+  "youtubeSwitch": {
+    "message": "Chapisha pia kwenye maoni ya YouTube"
+  },
+  "postingAs": {
+    "message": "Unachapisha kama $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Ondoka"
+  },
+  "toggleOff": {
+    "message": "Zima"
+  },
+  "toggleTitleOne": {
+    "message": "Maoni 1 yanayoruka · bofya ili kuficha"
+  },
+  "toggleTitleMany": {
+    "message": "Maoni $COUNT$ yanayoruka · bofya ili kuficha",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Maoni yanayoruka yamezimwa · bofya ili kuonyesha"
+  },
+  "failCommentsDisabled": {
+    "message": "Maoni yamezimwa kwenye video hii"
+  },
+  "failQuotaExceeded": {
+    "message": "Kikomo cha leo cha kuchapisha kwenye YouTube kimefikiwa"
+  },
+  "failSignedOut": {
+    "message": "Umeondoka. Washa ili uingie tena"
+  },
+  "failNoChannel": {
+    "message": "Akaunti hii ya Google haina kituo cha YouTube"
+  },
+  "failFailed": {
+    "message": "Imeshindwa kuchapisha kwenye YouTube"
+  },
+  "updateNotice": {
+    "message": "Bullet Comments imesasishwa."
+  },
+  "reload": {
+    "message": "Pakia upya"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Kommentare, die genau in der Sekunde über YouTube-Videos fliegen, in der sie geschrieben wurden."
+  },
+  "send": {
+    "message": "Senden"
+  },
+  "inputPlaceholder": {
+    "message": "Fliegenden Kommentar hinzufügen…"
+  },
+  "styleTitle": {
+    "message": "Farbe und Position fliegender Kommentare"
+  },
+  "settingsTitle": {
+    "message": "Einstellungen für fliegende Kommentare"
+  },
+  "modeRow": {
+    "message": "Modus"
+  },
+  "colourRow": {
+    "message": "Farbe"
+  },
+  "opacityRow": {
+    "message": "Deckkraft"
+  },
+  "areaRow": {
+    "message": "Bereich"
+  },
+  "speedRow": {
+    "message": "Tempo"
+  },
+  "fontSizeRow": {
+    "message": "Schriftgröße"
+  },
+  "densityRow": {
+    "message": "Dichte"
+  },
+  "modeNormal": {
+    "message": "Normal"
+  },
+  "modeNormalTitle": {
+    "message": "Fliegt von rechts nach links durchs Bild"
+  },
+  "modeTop": {
+    "message": "Oben"
+  },
+  "modeTopTitle": {
+    "message": "Bleibt ein paar Sekunden oben"
+  },
+  "modeBottom": {
+    "message": "Unten"
+  },
+  "modeBottomTitle": {
+    "message": "Bleibt ein paar Sekunden unten"
+  },
+  "areaQuarter": {
+    "message": "Oberes Viertel des Players"
+  },
+  "areaHalf": {
+    "message": "Obere Hälfte des Players"
+  },
+  "areaThreeQuarters": {
+    "message": "Obere drei Viertel des Players"
+  },
+  "areaWhole": {
+    "message": "Ganzer Player"
+  },
+  "speedSlowest": {
+    "message": "Minimal"
+  },
+  "speedSlow": {
+    "message": "Langsam"
+  },
+  "speedNormal": {
+    "message": "Normal"
+  },
+  "speedFast": {
+    "message": "Schnell"
+  },
+  "speedFastest": {
+    "message": "Maximal"
+  },
+  "densityFewer": {
+    "message": "Weniger"
+  },
+  "densityNormal": {
+    "message": "Normal"
+  },
+  "densityMore": {
+    "message": "Mehr"
+  },
+  "youtubeSwitch": {
+    "message": "Auch in den YouTube-Kommentaren posten"
+  },
+  "postingAs": {
+    "message": "Du postest als $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Abmelden"
+  },
+  "toggleOff": {
+    "message": "Aus"
+  },
+  "toggleTitleOne": {
+    "message": "1 fliegender Kommentar · zum Ausblenden klicken"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$ fliegende Kommentare · zum Ausblenden klicken",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Fliegende Kommentare sind aus · zum Einblenden klicken"
+  },
+  "failCommentsDisabled": {
+    "message": "Kommentare sind bei diesem Video deaktiviert"
+  },
+  "failQuotaExceeded": {
+    "message": "Tageslimit für Posts auf YouTube erreicht"
+  },
+  "failSignedOut": {
+    "message": "Abgemeldet. Zum erneuten Anmelden wieder einschalten"
+  },
+  "failNoChannel": {
+    "message": "Dieses Google-Konto hat keinen YouTube-Kanal"
+  },
+  "failFailed": {
+    "message": "Posten auf YouTube fehlgeschlagen"
+  },
+  "updateNotice": {
+    "message": "Bullet Comments wurde aktualisiert."
+  },
+  "reload": {
+    "message": "Neu laden"
+  }
+}

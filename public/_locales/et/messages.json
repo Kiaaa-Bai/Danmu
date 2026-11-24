@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Kommentaarid lendavad üle YouTube'i videote täpselt sel sekundil, mil need kirjutati."
+  },
+  "send": {
+    "message": "Saada"
+  },
+  "inputPlaceholder": {
+    "message": "Lisa lendav kommentaar…"
+  },
+  "styleTitle": {
+    "message": "Lendavate kommentaaride värv ja asukoht"
+  },
+  "settingsTitle": {
+    "message": "Lendavate kommentaaride seaded"
+  },
+  "modeRow": {
+    "message": "Režiim"
+  },
+  "colourRow": {
+    "message": "Värv"
+  },
+  "opacityRow": {
+    "message": "Läbipaistmatus"
+  },
+  "areaRow": {
+    "message": "Ala"
+  },
+  "speedRow": {
+    "message": "Kiirus"
+  },
+  "fontSizeRow": {
+    "message": "Fondi suurus"
+  },
+  "densityRow": {
+    "message": "Tihedus"
+  },
+  "modeNormal": {
+    "message": "Tavaline"
+  },
+  "modeNormalTitle": {
+    "message": "Lendab üle paremalt vasakule"
+  },
+  "modeTop": {
+    "message": "Üleval"
+  },
+  "modeTopTitle": {
+    "message": "Püsib mõne sekundi üleval"
+  },
+  "modeBottom": {
+    "message": "All"
+  },
+  "modeBottomTitle": {
+    "message": "Püsib mõne sekundi all"
+  },
+  "areaQuarter": {
+    "message": "Mängija ülemine veerand"
+  },
+  "areaHalf": {
+    "message": "Mängija ülemine pool"
+  },
+  "areaThreeQuarters": {
+    "message": "Mängija ülemised kolm veerandit"
+  },
+  "areaWhole": {
+    "message": "Kogu mängija"
+  },
+  "speedSlowest": {
+    "message": "Aeglaseim"
+  },
+  "speedSlow": {
+    "message": "Aeglane"
+  },
+  "speedNormal": {
+    "message": "Tavaline"
+  },
+  "speedFast": {
+    "message": "Kiire"
+  },
+  "speedFastest": {
+    "message": "Kiireim"
+  },
+  "densityFewer": {
+    "message": "Vähem"
+  },
+  "densityNormal": {
+    "message": "Tavaline"
+  },
+  "densityMore": {
+    "message": "Rohkem"
+  },
+  "youtubeSwitch": {
+    "message": "Postita ka YouTube'i kommentaaridesse"
+  },
+  "postingAs": {
+    "message": "Postitad nimega $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Logi välja"
+  },
+  "toggleOff": {
+    "message": "Väljas"
+  },
+  "toggleTitleOne": {
+    "message": "1 lendav kommentaar · klõpsa peitmiseks"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$ lendavat kommentaari · klõpsa peitmiseks",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Lendavad kommentaarid on välja lülitatud · klõpsa kuvamiseks"
+  },
+  "failCommentsDisabled": {
+    "message": "Selle video kommentaarid on välja lülitatud"
+  },
+  "failQuotaExceeded": {
+    "message": "Tänane YouTube'i postitamise limiit on täis"
+  },
+  "failSignedOut": {
+    "message": "Oled välja logitud. Uuesti sisselogimiseks lülita sisse"
+  },
+  "failNoChannel": {
+    "message": "Sellel Google'i kontol pole YouTube'i kanalit"
+  },
+  "failFailed": {
+    "message": "YouTube'i postitamine ebaõnnestus"
+  },
+  "updateNotice": {
+    "message": "Bullet Comments on värskendatud."
+  },
+  "reload": {
+    "message": "Laadi uuesti"
+  }
+}

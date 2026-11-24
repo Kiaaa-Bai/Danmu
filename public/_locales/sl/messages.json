@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Komentarji, ki preletijo videoposnetke YouTube točno v sekundi, ko so bili napisani."
+  },
+  "send": {
+    "message": "Pošlji"
+  },
+  "inputPlaceholder": {
+    "message": "Dodajte leteči komentar…"
+  },
+  "styleTitle": {
+    "message": "Barva in položaj letečih komentarjev"
+  },
+  "settingsTitle": {
+    "message": "Nastavitve letečih komentarjev"
+  },
+  "modeRow": {
+    "message": "Način"
+  },
+  "colourRow": {
+    "message": "Barva"
+  },
+  "opacityRow": {
+    "message": "Neprosojnost"
+  },
+  "areaRow": {
+    "message": "Območje"
+  },
+  "speedRow": {
+    "message": "Hitrost"
+  },
+  "fontSizeRow": {
+    "message": "Velikost pisave"
+  },
+  "densityRow": {
+    "message": "Gostota"
+  },
+  "modeNormal": {
+    "message": "Običajno"
+  },
+  "modeNormalTitle": {
+    "message": "Preleti zaslon od desne proti levi"
+  },
+  "modeTop": {
+    "message": "Zgoraj"
+  },
+  "modeTopTitle": {
+    "message": "Nekaj sekund ostane na vrhu"
+  },
+  "modeBottom": {
+    "message": "Spodaj"
+  },
+  "modeBottomTitle": {
+    "message": "Nekaj sekund ostane na dnu"
+  },
+  "areaQuarter": {
+    "message": "Zgornja četrtina predvajalnika"
+  },
+  "areaHalf": {
+    "message": "Zgornja polovica predvajalnika"
+  },
+  "areaThreeQuarters": {
+    "message": "Zgornje tri četrtine predvajalnika"
+  },
+  "areaWhole": {
+    "message": "Celoten predvajalnik"
+  },
+  "speedSlowest": {
+    "message": "Najpočasneje"
+  },
+  "speedSlow": {
+    "message": "Počasi"
+  },
+  "speedNormal": {
+    "message": "Običajno"
+  },
+  "speedFast": {
+    "message": "Hitro"
+  },
+  "speedFastest": {
+    "message": "Najhitreje"
+  },
+  "densityFewer": {
+    "message": "Manj"
+  },
+  "densityNormal": {
+    "message": "Običajno"
+  },
+  "densityMore": {
+    "message": "Več"
+  },
+  "youtubeSwitch": {
+    "message": "Objavi tudi med komentarje YouTube"
+  },
+  "postingAs": {
+    "message": "Objavljate kot $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Odjava"
+  },
+  "toggleOff": {
+    "message": "Izklop"
+  },
+  "toggleTitleOne": {
+    "message": "1 leteči komentar · kliknite, da ga skrijete"
+  },
+  "toggleTitleMany": {
+    "message": "Leteči komentarji: $COUNT$ · kliknite, da jih skrijete",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Leteči komentarji so izklopljeni · kliknite, da jih prikažete"
+  },
+  "failCommentsDisabled": {
+    "message": "Komentarji so pri tem videoposnetku izklopljeni"
+  },
+  "failQuotaExceeded": {
+    "message": "Dosežena je današnja omejitev objav v storitvi YouTube"
+  },
+  "failSignedOut": {
+    "message": "Odjavljeni ste. Vklopite, da se znova prijavite"
+  },
+  "failNoChannel": {
+    "message": "Ta račun Google nima kanala YouTube"
+  },
+  "failFailed": {
+    "message": "Objava v storitvi YouTube ni uspela"
+  },
+  "updateNotice": {
+    "message": "Razširitev Bullet Comments je bila posodobljena."
+  },
+  "reload": {
+    "message": "Znova naloži"
+  }
+}

@@ -198,12 +198,13 @@ html[dark] .dm-input:focus {
   display: none;
 }
 
+/* Logical sides, so the panels mirror for right-to-left languages (the bar carries dir="rtl"). */
 .dm-panel-style {
-  left: 44px;
+  inset-inline-start: 44px;
 }
 
 .dm-panel-display {
-  right: 0;
+  inset-inline-end: 0;
 }
 
 .dm-row {
@@ -213,9 +214,12 @@ html[dark] .dm-input:focus {
   gap: 12px;
 }
 
+/* Long single words ("Skriftstørrelse", "Nepermatomumas") break with a hyphen in the bar's lang. */
 .dm-row-label {
   font-size: 13px;
   color: #aaa;
+  overflow-wrap: anywhere;
+  hyphens: auto;
 }
 
 .dm-seg {
@@ -280,7 +284,7 @@ html[dark] .dm-input:focus {
   font: inherit;
   font-size: 13px;
   color: #f1f1f1;
-  text-align: left;
+  text-align: start;
   cursor: pointer;
 }
 
@@ -297,7 +301,7 @@ html[dark] .dm-input:focus {
 .dm-switch-knob {
   position: absolute;
   top: 2px;
-  left: 2px;
+  inset-inline-start: 2px;
   width: 16px;
   height: 16px;
   border-radius: 50%;
@@ -312,6 +316,10 @@ html[dark] .dm-input:focus {
 .dm-yt-switch[aria-checked='true'] .dm-switch-knob {
   transform: translateX(14px);
   background: #0f0f0f;
+}
+
+.dm-bar[dir='rtl'] .dm-yt-switch[aria-checked='true'] .dm-switch-knob {
+  transform: translateX(-14px);
 }
 
 .dm-yt-status {
@@ -345,11 +353,23 @@ html[dark] .dm-input:focus {
   accent-color: #f1f1f1;
 }
 
+/* All of a slider's possible labels sit invisibly in one grid cell, so the box is as wide as the longest
+   one in this language ("Långsammast") and the track doesn't jump while dragging. */
 .dm-slider-value {
-  width: 52px;
+  display: grid;
+  justify-items: end;
+  min-width: 52px;
+  white-space: nowrap;
   font-size: 13px;
-  text-align: right;
   font-variant-numeric: tabular-nums;
+}
+
+.dm-slider-value > span {
+  grid-area: 1 / 1;
+}
+
+.dm-slider-sizer {
+  visibility: hidden;
 }
 
 .dm-palette {

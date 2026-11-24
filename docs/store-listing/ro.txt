@@ -1,0 +1,6 @@
+Bullet Comments afișează comentarii peste videoclipurile YouTube, care zboară peste imagine exact în secunda în care au fost scrise. Cunoscute și ca danmaku (弹幕).
+
+• Trimite un comentariu zburător: scrie sub player și apasă Enter. Comentariul este fixat la secunda curentă și apare pentru toți cei care folosesc Bullet Comments când ajung la acel moment, iar în direct pentru cei care urmăresc acum.
+• Comentariile YouTube cu marcaj de timp, precum „5:58 tipuri de date”, zboară peste imagine la momentul lor.
+• Opțional: postează comentariile zburătoare și pe YouTube, drept comentarii cu marcaj de timp. Dezactivat implicit; necesită conectarea cu Google.
+• Ajustează culoarea, poziția, opacitatea, zona de afișare, viteza, mărimea fontului și densitatea.

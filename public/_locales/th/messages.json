@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "คอมเมนต์ที่ลอยผ่านวิดีโอ YouTube ตรงวินาทีที่ถูกเขียน"
+  },
+  "send": {
+    "message": "ส่ง"
+  },
+  "inputPlaceholder": {
+    "message": "เพิ่มคอมเมนต์ลอย…"
+  },
+  "styleTitle": {
+    "message": "สีและตำแหน่งของคอมเมนต์ลอย"
+  },
+  "settingsTitle": {
+    "message": "การตั้งค่าคอมเมนต์ลอย"
+  },
+  "modeRow": {
+    "message": "โหมด"
+  },
+  "colourRow": {
+    "message": "สี"
+  },
+  "opacityRow": {
+    "message": "ความทึบ"
+  },
+  "areaRow": {
+    "message": "พื้นที่แสดง"
+  },
+  "speedRow": {
+    "message": "ความเร็ว"
+  },
+  "fontSizeRow": {
+    "message": "ขนาดตัวอักษร"
+  },
+  "densityRow": {
+    "message": "ความหนาแน่น"
+  },
+  "modeNormal": {
+    "message": "เลื่อน"
+  },
+  "modeNormalTitle": {
+    "message": "ลอยผ่านจากขวาไปซ้าย"
+  },
+  "modeTop": {
+    "message": "ด้านบน"
+  },
+  "modeTopTitle": {
+    "message": "อยู่ด้านบนสองสามวินาที"
+  },
+  "modeBottom": {
+    "message": "ด้านล่าง"
+  },
+  "modeBottomTitle": {
+    "message": "อยู่ด้านล่างสองสามวินาที"
+  },
+  "areaQuarter": {
+    "message": "1/4 ด้านบนของโปรแกรมเล่น"
+  },
+  "areaHalf": {
+    "message": "ครึ่งบนของโปรแกรมเล่น"
+  },
+  "areaThreeQuarters": {
+    "message": "3/4 ด้านบนของโปรแกรมเล่น"
+  },
+  "areaWhole": {
+    "message": "ทั้งโปรแกรมเล่น"
+  },
+  "speedSlowest": {
+    "message": "ช้าที่สุด"
+  },
+  "speedSlow": {
+    "message": "ช้า"
+  },
+  "speedNormal": {
+    "message": "ปกติ"
+  },
+  "speedFast": {
+    "message": "เร็ว"
+  },
+  "speedFastest": {
+    "message": "เร็วที่สุด"
+  },
+  "densityFewer": {
+    "message": "น้อยลง"
+  },
+  "densityNormal": {
+    "message": "ปกติ"
+  },
+  "densityMore": {
+    "message": "มากขึ้น"
+  },
+  "youtubeSwitch": {
+    "message": "โพสต์ในความคิดเห็น YouTube ด้วย"
+  },
+  "postingAs": {
+    "message": "โพสต์ในชื่อ $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "ออกจากระบบ"
+  },
+  "toggleOff": {
+    "message": "ปิด"
+  },
+  "toggleTitleOne": {
+    "message": "คอมเมนต์ลอย 1 รายการ · คลิกเพื่อซ่อน"
+  },
+  "toggleTitleMany": {
+    "message": "คอมเมนต์ลอย $COUNT$ รายการ · คลิกเพื่อซ่อน",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "ปิดคอมเมนต์ลอยอยู่ · คลิกเพื่อแสดง"
+  },
+  "failCommentsDisabled": {
+    "message": "วิดีโอนี้ปิดความคิดเห็นไว้"
+  },
+  "failQuotaExceeded": {
+    "message": "ถึงขีดจำกัดการโพสต์ไปยัง YouTube ของวันนี้แล้ว"
+  },
+  "failSignedOut": {
+    "message": "ออกจากระบบแล้ว เปิดสวิตช์เพื่อลงชื่อเข้าใช้อีกครั้ง"
+  },
+  "failNoChannel": {
+    "message": "บัญชี Google นี้ไม่มีช่อง YouTube"
+  },
+  "failFailed": {
+    "message": "โพสต์ไปยัง YouTube ไม่สำเร็จ"
+  },
+  "updateNotice": {
+    "message": "Bullet Comments ได้รับการอัปเดตแล้ว"
+  },
+  "reload": {
+    "message": "โหลดซ้ำ"
+  }
+}

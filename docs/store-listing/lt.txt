@@ -1,0 +1,6 @@
+Bullet Comments rodo komentarus ant YouTube vaizdo įrašų: jie praskrieja per vaizdą tą sekundę, kai buvo parašyti. Dar vadinami danmaku (弹幕).
+
+• Siųskite skraidantį komentarą: rašykite po grotuvu ir paspauskite Enter. Jis pritvirtinamas prie dabartinės sekundės ir rodomas visiems Bullet Comments naudotojams, kai jie pasiekia tą akimirką, o realiuoju laiku – visiems, kurie žiūri dabar.
+• YouTube komentarai su laiko žyma, pvz., „5:58 duomenų tipai“, praskrieja savo laiku.
+• Pasirinktinai: savo skraidančius komentarus taip pat skelbkite YouTube kaip komentarus su laiko žyma. Pagal numatytuosius nustatymus išjungta; reikia prisijungti naudojant Google paskyrą.
+• Reguliuokite spalvą, padėtį, nepermatomumą, rodymo sritį, greitį, šrifto dydį ir tankį.

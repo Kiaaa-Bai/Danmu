@@ -1,0 +1,6 @@
+Bullet Comments toont reacties boven op YouTube-video's, die door het beeld vliegen op precies de seconde waarop ze zijn geschreven. Ook bekend als danmaku (弹幕).
+
+• Een vliegende reactie sturen: typ onder de speler en druk op Enter. De reactie wordt vastgezet op de huidige seconde en verschijnt bij iedereen die Bullet Comments gebruikt zodra die dat moment bereikt, en live bij iedereen die nu kijkt.
+• YouTube-reacties met een tijdstempel, zoals "5:58 datatypen", vliegen op hun tijdstip door het beeld.
+• Optioneel: plaats je vliegende reacties ook op YouTube als reacties met tijdstempel. Standaard uit; inloggen met Google vereist.
+• Pas kleur, positie, dekking, weergavegebied, snelheid, lettergrootte en dichtheid aan.

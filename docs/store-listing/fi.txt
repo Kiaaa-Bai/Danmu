@@ -1,0 +1,6 @@
+Bullet Comments näyttää kommentit YouTube-videoiden päällä: ne lentävät kuvan yli juuri sillä sekunnilla, jolla ne kirjoitettiin. Tunnetaan myös nimellä danmaku (弹幕).
+
+• Lähetä lentävä kommentti: kirjoita soittimen alle ja paina Enter. Kommentti kiinnittyy nykyiseen sekuntiin ja näkyy kaikille Bullet Comments -laajennuksen käyttäjille, kun he tulevat siihen kohtaan, sekä reaaliajassa kaikille, jotka katsovat juuri nyt.
+• Aikaleimalliset YouTube-kommentit, kuten ”5:58 tietotyypit”, lentävät ohi omalla kohdallaan.
+• Valinnainen: julkaise lentävät kommenttisi myös YouTubeen aikaleimallisina kommentteina. Oletuksena pois päältä; vaatii Google-kirjautumisen.
+• Säädä väriä, sijaintia, peittävyyttä, näyttöaluetta, nopeutta, fonttikokoa ja tiheyttä.

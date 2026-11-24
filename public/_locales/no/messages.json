@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Kommentarer som flyr over YouTube-videoer i det sekundet de ble skrevet."
+  },
+  "send": {
+    "message": "Send"
+  },
+  "inputPlaceholder": {
+    "message": "Legg til en flygende kommentar…"
+  },
+  "styleTitle": {
+    "message": "Farge og plassering for flygende kommentarer"
+  },
+  "settingsTitle": {
+    "message": "Innstillinger for flygende kommentarer"
+  },
+  "modeRow": {
+    "message": "Modus"
+  },
+  "colourRow": {
+    "message": "Farge"
+  },
+  "opacityRow": {
+    "message": "Opasitet"
+  },
+  "areaRow": {
+    "message": "Område"
+  },
+  "speedRow": {
+    "message": "Hastighet"
+  },
+  "fontSizeRow": {
+    "message": "Skriftstørrelse"
+  },
+  "densityRow": {
+    "message": "Tetthet"
+  },
+  "modeNormal": {
+    "message": "Normal"
+  },
+  "modeNormalTitle": {
+    "message": "Flyr forbi fra høyre mot venstre"
+  },
+  "modeTop": {
+    "message": "Øverst"
+  },
+  "modeTopTitle": {
+    "message": "Blir værende øverst i noen sekunder"
+  },
+  "modeBottom": {
+    "message": "Nederst"
+  },
+  "modeBottomTitle": {
+    "message": "Blir værende nederst i noen sekunder"
+  },
+  "areaQuarter": {
+    "message": "Øverste fjerdedel av avspilleren"
+  },
+  "areaHalf": {
+    "message": "Øverste halvdel av avspilleren"
+  },
+  "areaThreeQuarters": {
+    "message": "Øverste tre fjerdedeler av avspilleren"
+  },
+  "areaWhole": {
+    "message": "Hele avspilleren"
+  },
+  "speedSlowest": {
+    "message": "Saktest"
+  },
+  "speedSlow": {
+    "message": "Sakte"
+  },
+  "speedNormal": {
+    "message": "Normal"
+  },
+  "speedFast": {
+    "message": "Rask"
+  },
+  "speedFastest": {
+    "message": "Raskest"
+  },
+  "densityFewer": {
+    "message": "Færre"
+  },
+  "densityNormal": {
+    "message": "Normal"
+  },
+  "densityMore": {
+    "message": "Flere"
+  },
+  "youtubeSwitch": {
+    "message": "Publiser også i YouTube-kommentarene"
+  },
+  "postingAs": {
+    "message": "Publiserer som $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Logg av"
+  },
+  "toggleOff": {
+    "message": "Av"
+  },
+  "toggleTitleOne": {
+    "message": "1 flygende kommentar · klikk for å skjule"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$ flygende kommentarer · klikk for å skjule",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Flygende kommentarer er slått av · klikk for å vise"
+  },
+  "failCommentsDisabled": {
+    "message": "Kommentarer er slått av for denne videoen"
+  },
+  "failQuotaExceeded": {
+    "message": "Dagens grense for publisering på YouTube er nådd"
+  },
+  "failSignedOut": {
+    "message": "Logget av. Slå på for å logge på igjen"
+  },
+  "failNoChannel": {
+    "message": "Denne Google-kontoen har ingen YouTube-kanal"
+  },
+  "failFailed": {
+    "message": "Kunne ikke publisere på YouTube"
+  },
+  "updateNotice": {
+    "message": "Bullet Comments er oppdatert."
+  },
+  "reload": {
+    "message": "Oppdater"
+  }
+}

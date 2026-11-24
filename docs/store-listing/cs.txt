@@ -1,0 +1,6 @@
+Bullet Comments zobrazuje komentáře přes videa na YouTube: přelétají přes obraz přesně v sekundě, kdy byly napsány. Říká se jim také danmaku (弹幕).
+
+• Odešlete létající komentář: napište ho pod přehrávač a stiskněte Enter. Připne se k aktuální sekundě a zobrazí se všem, kdo používají Bullet Comments, až dojdou k tomuto okamžiku, a živě každému, kdo se právě dívá.
+• Komentáře na YouTube s časovou značkou, například „5:58 datové typy“, přeletí ve svém čase.
+• Volitelné: publikujte své létající komentáře i na YouTube jako komentáře s časovou značkou. Ve výchozím nastavení vypnuto; vyžaduje přihlášení přes Google.
+• Upravte barvu, umístění, neprůhlednost, oblast zobrazení, rychlost, velikost písma a hustotu.

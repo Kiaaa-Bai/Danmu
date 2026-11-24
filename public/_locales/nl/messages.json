@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Reacties die over YouTube-video's vliegen op precies de seconde waarop ze zijn geschreven."
+  },
+  "send": {
+    "message": "Verzenden"
+  },
+  "inputPlaceholder": {
+    "message": "Voeg een vliegende reactie toe…"
+  },
+  "styleTitle": {
+    "message": "Kleur en positie van vliegende reacties"
+  },
+  "settingsTitle": {
+    "message": "Instellingen voor vliegende reacties"
+  },
+  "modeRow": {
+    "message": "Modus"
+  },
+  "colourRow": {
+    "message": "Kleur"
+  },
+  "opacityRow": {
+    "message": "Dekking"
+  },
+  "areaRow": {
+    "message": "Gebied"
+  },
+  "speedRow": {
+    "message": "Snelheid"
+  },
+  "fontSizeRow": {
+    "message": "Lettergrootte"
+  },
+  "densityRow": {
+    "message": "Dichtheid"
+  },
+  "modeNormal": {
+    "message": "Normaal"
+  },
+  "modeNormalTitle": {
+    "message": "Vliegt van rechts naar links door het beeld"
+  },
+  "modeTop": {
+    "message": "Boven"
+  },
+  "modeTopTitle": {
+    "message": "Blijft een paar seconden bovenaan"
+  },
+  "modeBottom": {
+    "message": "Onder"
+  },
+  "modeBottomTitle": {
+    "message": "Blijft een paar seconden onderaan"
+  },
+  "areaQuarter": {
+    "message": "Bovenste kwart van de speler"
+  },
+  "areaHalf": {
+    "message": "Bovenste helft van de speler"
+  },
+  "areaThreeQuarters": {
+    "message": "Bovenste driekwart van de speler"
+  },
+  "areaWhole": {
+    "message": "Hele speler"
+  },
+  "speedSlowest": {
+    "message": "Minimaal"
+  },
+  "speedSlow": {
+    "message": "Langzaam"
+  },
+  "speedNormal": {
+    "message": "Normaal"
+  },
+  "speedFast": {
+    "message": "Snel"
+  },
+  "speedFastest": {
+    "message": "Maximaal"
+  },
+  "densityFewer": {
+    "message": "Minder"
+  },
+  "densityNormal": {
+    "message": "Normaal"
+  },
+  "densityMore": {
+    "message": "Meer"
+  },
+  "youtubeSwitch": {
+    "message": "Ook plaatsen bij de YouTube-reacties"
+  },
+  "postingAs": {
+    "message": "Je plaatst als $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Uitloggen"
+  },
+  "toggleOff": {
+    "message": "Uit"
+  },
+  "toggleTitleOne": {
+    "message": "1 vliegende reactie · klik om te verbergen"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$ vliegende reacties · klik om te verbergen",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Vliegende reacties staan uit · klik om te tonen"
+  },
+  "failCommentsDisabled": {
+    "message": "Reacties zijn uitgezet bij deze video"
+  },
+  "failQuotaExceeded": {
+    "message": "Daglimiet voor plaatsen op YouTube bereikt"
+  },
+  "failSignedOut": {
+    "message": "Uitgelogd. Zet aan om opnieuw in te loggen"
+  },
+  "failNoChannel": {
+    "message": "Dit Google-account heeft geen YouTube-kanaal"
+  },
+  "failFailed": {
+    "message": "Plaatsen op YouTube is mislukt"
+  },
+  "updateNotice": {
+    "message": "Bullet Comments is bijgewerkt."
+  },
+  "reload": {
+    "message": "Vernieuwen"
+  }
+}

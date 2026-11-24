@@ -1,0 +1,6 @@
+Bullet Comments affiche des commentaires par-dessus les vidéos YouTube : ils traversent l'image à la seconde même où ils ont été écrits. On les appelle aussi danmaku (弹幕).
+
+• Envoyer un commentaire volant : tapez votre texte sous le lecteur et appuyez sur Entrée. Il est fixé à la seconde en cours et apparaît chez tous les utilisateurs de Bullet Comments lorsqu'ils atteignent ce moment, et en direct pour ceux qui regardent maintenant.
+• Les commentaires YouTube horodatés, comme « 5:58 types de données », traversent l'écran au moment indiqué.
+• En option : publiez aussi vos commentaires volants sur YouTube sous forme de commentaires horodatés. Désactivé par défaut ; nécessite une connexion à Google.
+• Réglez la couleur, la position, l'opacité, la zone d'affichage, la vitesse, la taille de police et la densité.

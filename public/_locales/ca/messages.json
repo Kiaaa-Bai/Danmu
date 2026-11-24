@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Comentaris que travessen els vídeos de YouTube en el segon exacte en què es van escriure."
+  },
+  "send": {
+    "message": "Envia"
+  },
+  "inputPlaceholder": {
+    "message": "Afegeix un comentari flotant…"
+  },
+  "styleTitle": {
+    "message": "Color i posició dels comentaris flotants"
+  },
+  "settingsTitle": {
+    "message": "Configuració dels comentaris flotants"
+  },
+  "modeRow": {
+    "message": "Mode"
+  },
+  "colourRow": {
+    "message": "Color"
+  },
+  "opacityRow": {
+    "message": "Opacitat"
+  },
+  "areaRow": {
+    "message": "Àrea"
+  },
+  "speedRow": {
+    "message": "Velocitat"
+  },
+  "fontSizeRow": {
+    "message": "Mida de lletra"
+  },
+  "densityRow": {
+    "message": "Densitat"
+  },
+  "modeNormal": {
+    "message": "Normal"
+  },
+  "modeNormalTitle": {
+    "message": "Travessa la pantalla de dreta a esquerra"
+  },
+  "modeTop": {
+    "message": "A dalt"
+  },
+  "modeTopTitle": {
+    "message": "Es queda a dalt uns segons"
+  },
+  "modeBottom": {
+    "message": "A baix"
+  },
+  "modeBottomTitle": {
+    "message": "Es queda a baix uns segons"
+  },
+  "areaQuarter": {
+    "message": "Quart superior del reproductor"
+  },
+  "areaHalf": {
+    "message": "Meitat superior del reproductor"
+  },
+  "areaThreeQuarters": {
+    "message": "Tres quarts superiors del reproductor"
+  },
+  "areaWhole": {
+    "message": "Tot el reproductor"
+  },
+  "speedSlowest": {
+    "message": "Mínima"
+  },
+  "speedSlow": {
+    "message": "Lenta"
+  },
+  "speedNormal": {
+    "message": "Normal"
+  },
+  "speedFast": {
+    "message": "Ràpida"
+  },
+  "speedFastest": {
+    "message": "Màxima"
+  },
+  "densityFewer": {
+    "message": "Menys"
+  },
+  "densityNormal": {
+    "message": "Normal"
+  },
+  "densityMore": {
+    "message": "Més"
+  },
+  "youtubeSwitch": {
+    "message": "Publica també als comentaris de YouTube"
+  },
+  "postingAs": {
+    "message": "Publiques com a $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Surt"
+  },
+  "toggleOff": {
+    "message": "Apagat"
+  },
+  "toggleTitleOne": {
+    "message": "1 comentari flotant · fes clic per amagar-lo"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$ comentaris flotants · fes clic per amagar-los",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Comentaris flotants desactivats · fes clic per mostrar-los"
+  },
+  "failCommentsDisabled": {
+    "message": "Els comentaris estan desactivats en aquest vídeo"
+  },
+  "failQuotaExceeded": {
+    "message": "S'ha arribat al límit de publicacions a YouTube per avui"
+  },
+  "failSignedOut": {
+    "message": "Sessió tancada. Activa-ho per tornar a iniciar la sessió"
+  },
+  "failNoChannel": {
+    "message": "Aquest compte de Google no té cap canal de YouTube"
+  },
+  "failFailed": {
+    "message": "No s'ha pogut publicar a YouTube"
+  },
+  "updateNotice": {
+    "message": "Bullet Comments s'ha actualitzat."
+  },
+  "reload": {
+    "message": "Recarrega"
+  }
+}

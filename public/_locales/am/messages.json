@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "በYouTube ቪዲዮዎች ላይ በተጻፉበት ሰከንድ የሚበሩ አስተያየቶች።"
+  },
+  "send": {
+    "message": "ላክ"
+  },
+  "inputPlaceholder": {
+    "message": "በራሪ አስተያየት ያክሉ…"
+  },
+  "styleTitle": {
+    "message": "የበራሪ አስተያየት ቀለም እና ቦታ"
+  },
+  "settingsTitle": {
+    "message": "የበራሪ አስተያየት ቅንብሮች"
+  },
+  "modeRow": {
+    "message": "ሁነታ"
+  },
+  "colourRow": {
+    "message": "ቀለም"
+  },
+  "opacityRow": {
+    "message": "ግልጽ አለመሆን"
+  },
+  "areaRow": {
+    "message": "አካባቢ"
+  },
+  "speedRow": {
+    "message": "ፍጥነት"
+  },
+  "fontSizeRow": {
+    "message": "የቅርጸ-ቁምፊ መጠን"
+  },
+  "densityRow": {
+    "message": "ጥግግት"
+  },
+  "modeNormal": {
+    "message": "መደበኛ"
+  },
+  "modeNormalTitle": {
+    "message": "ከቀኝ ወደ ግራ ይበራል"
+  },
+  "modeTop": {
+    "message": "ላይ"
+  },
+  "modeTopTitle": {
+    "message": "ለጥቂት ሰከንዶች ከላይ ይቆያል"
+  },
+  "modeBottom": {
+    "message": "ታች"
+  },
+  "modeBottomTitle": {
+    "message": "ለጥቂት ሰከንዶች ከታች ይቆያል"
+  },
+  "areaQuarter": {
+    "message": "የማጫወቻው የላይኛው ሩብ"
+  },
+  "areaHalf": {
+    "message": "የማጫወቻው የላይኛው ግማሽ"
+  },
+  "areaThreeQuarters": {
+    "message": "የማጫወቻው የላይኛው ሦስት አራተኛ"
+  },
+  "areaWhole": {
+    "message": "መላው ማጫወቻ"
+  },
+  "speedSlowest": {
+    "message": "በጣም ቀርፋፋ"
+  },
+  "speedSlow": {
+    "message": "ቀርፋፋ"
+  },
+  "speedNormal": {
+    "message": "መደበኛ"
+  },
+  "speedFast": {
+    "message": "ፈጣን"
+  },
+  "speedFastest": {
+    "message": "በጣም ፈጣን"
+  },
+  "densityFewer": {
+    "message": "ያነሰ"
+  },
+  "densityNormal": {
+    "message": "መደበኛ"
+  },
+  "densityMore": {
+    "message": "የበለጠ"
+  },
+  "youtubeSwitch": {
+    "message": "በYouTube አስተያየቶች ላይም ይለጥፉ"
+  },
+  "postingAs": {
+    "message": "እንደ $CHANNEL$ በመለጠፍ ላይ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "ዘግተህ ውጣ"
+  },
+  "toggleOff": {
+    "message": "ጠፍቷል"
+  },
+  "toggleTitleOne": {
+    "message": "1 በራሪ አስተያየት · ለመደበቅ ጠቅ ያድርጉ"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$ በራሪ አስተያየቶች · ለመደበቅ ጠቅ ያድርጉ",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "በራሪ አስተያየቶች ጠፍተዋል · ለማሳየት ጠቅ ያድርጉ"
+  },
+  "failCommentsDisabled": {
+    "message": "በዚህ ቪዲዮ ላይ አስተያየቶች ጠፍተዋል"
+  },
+  "failQuotaExceeded": {
+    "message": "የዛሬው የYouTube የመለጠፍ ገደብ ላይ ደርሰዋል"
+  },
+  "failSignedOut": {
+    "message": "ዘግተው ወጥተዋል። እንደገና ለመግባት ያብሩት"
+  },
+  "failNoChannel": {
+    "message": "ይህ የGoogle መለያ የYouTube ሰርጥ የለውም"
+  },
+  "failFailed": {
+    "message": "ወደ YouTube መለጠፍ አልተቻለም"
+  },
+  "updateNotice": {
+    "message": "Bullet Comments ተዘምኗል።"
+  },
+  "reload": {
+    "message": "ዳግም ጫን"
+  }
+}

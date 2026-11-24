@@ -1,0 +1,6 @@
+Bullet Comments, yorumları YouTube videolarının üzerinde gösterir: yorumlar, yazıldıkları saniyede görüntünün üzerinden uçarak geçer. Bu tür yorumlar danmaku (弹幕) olarak da bilinir.
+
+• Uçan yorum gönderin: oynatıcının altına yazın ve Enter tuşuna basın. Yorum o anki saniyeye sabitlenir; Bullet Comments kullanan herkes o ana geldiğinde görür, şu anda izleyenler ise canlı olarak görür.
+• “5:58 veri türleri” gibi zaman damgalı YouTube yorumları kendi zamanlarında görüntünün üzerinden uçarak geçer.
+• İsteğe bağlı: uçan yorumlarınızı zaman damgalı yorumlar olarak YouTube'da da yayınlayın. Varsayılan olarak kapalıdır; Google ile oturum açmanız gerekir.
+• Rengi, konumu, opaklığı, gösterim alanını, hızı, yazı tipi boyutunu ve yoğunluğu ayarlayın.

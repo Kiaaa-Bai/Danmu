@@ -1,0 +1,6 @@
+Bullet Comments shows comments on top of YouTube videos, flying across the picture at the second they were written. Also known as danmaku (弹幕).
+
+• Send a bullet comment: type under the player and press Enter. It is pinned to the current second and appears for everyone using Bullet Comments when they reach that moment, and live for anyone watching now.
+• Timestamped YouTube comments, like "5:58 data types", fly across at their time.
+• Optional: also post your bullet comments to YouTube as timestamped comments. Off by default; needs Google sign-in.
+• Adjust colour, position, opacity, display area, speed, font size and density.

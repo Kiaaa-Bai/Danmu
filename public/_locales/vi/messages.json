@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Bình luận bay ngang video YouTube đúng vào giây chúng được viết."
+  },
+  "send": {
+    "message": "Gửi"
+  },
+  "inputPlaceholder": {
+    "message": "Thêm bình luận bay…"
+  },
+  "styleTitle": {
+    "message": "Màu và vị trí bình luận bay"
+  },
+  "settingsTitle": {
+    "message": "Cài đặt bình luận bay"
+  },
+  "modeRow": {
+    "message": "Chế độ"
+  },
+  "colourRow": {
+    "message": "Màu"
+  },
+  "opacityRow": {
+    "message": "Độ mờ đục"
+  },
+  "areaRow": {
+    "message": "Khu vực"
+  },
+  "speedRow": {
+    "message": "Tốc độ"
+  },
+  "fontSizeRow": {
+    "message": "Cỡ chữ"
+  },
+  "densityRow": {
+    "message": "Mật độ"
+  },
+  "modeNormal": {
+    "message": "Cuộn"
+  },
+  "modeNormalTitle": {
+    "message": "Bay ngang từ phải sang trái"
+  },
+  "modeTop": {
+    "message": "Trên"
+  },
+  "modeTopTitle": {
+    "message": "Ở trên cùng trong vài giây"
+  },
+  "modeBottom": {
+    "message": "Dưới"
+  },
+  "modeBottomTitle": {
+    "message": "Ở dưới cùng trong vài giây"
+  },
+  "areaQuarter": {
+    "message": "1/4 phía trên của trình phát"
+  },
+  "areaHalf": {
+    "message": "Nửa trên của trình phát"
+  },
+  "areaThreeQuarters": {
+    "message": "3/4 phía trên của trình phát"
+  },
+  "areaWhole": {
+    "message": "Toàn bộ trình phát"
+  },
+  "speedSlowest": {
+    "message": "Rất chậm"
+  },
+  "speedSlow": {
+    "message": "Chậm"
+  },
+  "speedNormal": {
+    "message": "Chuẩn"
+  },
+  "speedFast": {
+    "message": "Nhanh"
+  },
+  "speedFastest": {
+    "message": "Rất nhanh"
+  },
+  "densityFewer": {
+    "message": "Ít"
+  },
+  "densityNormal": {
+    "message": "Chuẩn"
+  },
+  "densityMore": {
+    "message": "Nhiều"
+  },
+  "youtubeSwitch": {
+    "message": "Đăng cả vào phần bình luận YouTube"
+  },
+  "postingAs": {
+    "message": "Đăng với tư cách $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Đăng xuất"
+  },
+  "toggleOff": {
+    "message": "Tắt"
+  },
+  "toggleTitleOne": {
+    "message": "1 bình luận bay · nhấp để ẩn"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$ bình luận bay · nhấp để ẩn",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Bình luận bay đang tắt · nhấp để hiện"
+  },
+  "failCommentsDisabled": {
+    "message": "Video này đã tắt bình luận"
+  },
+  "failQuotaExceeded": {
+    "message": "Đã đạt giới hạn đăng lên YouTube hôm nay"
+  },
+  "failSignedOut": {
+    "message": "Đã đăng xuất. Bật lên để đăng nhập lại"
+  },
+  "failNoChannel": {
+    "message": "Tài khoản Google này không có kênh YouTube"
+  },
+  "failFailed": {
+    "message": "Không đăng được lên YouTube"
+  },
+  "updateNotice": {
+    "message": "Bullet Comments đã được cập nhật."
+  },
+  "reload": {
+    "message": "Tải lại"
+  }
+}

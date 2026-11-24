@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "মন্তব্যগুলো যে সেকেন্ডে লেখা হয়েছিল, ঠিক সেই সেকেন্ডে YouTube ভিডিওর উপর দিয়ে উড়ে যায়।"
+  },
+  "send": {
+    "message": "পাঠান"
+  },
+  "inputPlaceholder": {
+    "message": "উড়ন্ত মন্তব্য যোগ করুন…"
+  },
+  "styleTitle": {
+    "message": "উড়ন্ত মন্তব্যের রং ও অবস্থান"
+  },
+  "settingsTitle": {
+    "message": "উড়ন্ত মন্তব্যের সেটিংস"
+  },
+  "modeRow": {
+    "message": "মোড"
+  },
+  "colourRow": {
+    "message": "রং"
+  },
+  "opacityRow": {
+    "message": "অস্বচ্ছতা"
+  },
+  "areaRow": {
+    "message": "এলাকা"
+  },
+  "speedRow": {
+    "message": "গতি"
+  },
+  "fontSizeRow": {
+    "message": "ফন্টের আকার"
+  },
+  "densityRow": {
+    "message": "ঘনত্ব"
+  },
+  "modeNormal": {
+    "message": "স্ক্রল"
+  },
+  "modeNormalTitle": {
+    "message": "ডান থেকে বাঁয়ে উড়ে যায়"
+  },
+  "modeTop": {
+    "message": "উপরে"
+  },
+  "modeTopTitle": {
+    "message": "কয়েক সেকেন্ড উপরে থাকে"
+  },
+  "modeBottom": {
+    "message": "নিচে"
+  },
+  "modeBottomTitle": {
+    "message": "কয়েক সেকেন্ড নিচে থাকে"
+  },
+  "areaQuarter": {
+    "message": "প্লেয়ারের উপরের এক-চতুর্থাংশ"
+  },
+  "areaHalf": {
+    "message": "প্লেয়ারের উপরের অর্ধেক"
+  },
+  "areaThreeQuarters": {
+    "message": "প্লেয়ারের উপরের তিন-চতুর্থাংশ"
+  },
+  "areaWhole": {
+    "message": "পুরো প্লেয়ার"
+  },
+  "speedSlowest": {
+    "message": "সবচেয়ে ধীর"
+  },
+  "speedSlow": {
+    "message": "ধীর"
+  },
+  "speedNormal": {
+    "message": "স্বাভাবিক"
+  },
+  "speedFast": {
+    "message": "দ্রুত"
+  },
+  "speedFastest": {
+    "message": "সবচেয়ে দ্রুত"
+  },
+  "densityFewer": {
+    "message": "কম"
+  },
+  "densityNormal": {
+    "message": "স্বাভাবিক"
+  },
+  "densityMore": {
+    "message": "বেশি"
+  },
+  "youtubeSwitch": {
+    "message": "YouTube মন্তব্যেও পোস্ট করুন"
+  },
+  "postingAs": {
+    "message": "$CHANNEL$ হিসেবে পোস্ট করা হচ্ছে · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "সাইন-আউট"
+  },
+  "toggleOff": {
+    "message": "বন্ধ"
+  },
+  "toggleTitleOne": {
+    "message": "1টি উড়ন্ত মন্তব্য · লুকাতে ক্লিক করুন"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$টি উড়ন্ত মন্তব্য · লুকাতে ক্লিক করুন",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "উড়ন্ত মন্তব্য বন্ধ আছে · দেখাতে ক্লিক করুন"
+  },
+  "failCommentsDisabled": {
+    "message": "এই ভিডিওতে মন্তব্য বন্ধ আছে"
+  },
+  "failQuotaExceeded": {
+    "message": "আজকের জন্য YouTube-এ পোস্ট করার সীমা পূর্ণ হয়েছে"
+  },
+  "failSignedOut": {
+    "message": "সাইন-আউট হয়ে গেছে। আবার সাইন-ইন করতে চালু করুন"
+  },
+  "failNoChannel": {
+    "message": "এই Google অ্যাকাউন্টে কোনো YouTube চ্যানেল নেই"
+  },
+  "failFailed": {
+    "message": "YouTube-এ পোস্ট করা যায়নি"
+  },
+  "updateNotice": {
+    "message": "Bullet Comments আপডেট করা হয়েছে।"
+  },
+  "reload": {
+    "message": "রিলোড করুন"
+  }
+}

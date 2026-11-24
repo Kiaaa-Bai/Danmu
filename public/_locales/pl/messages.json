@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Komentarze, które przelatują przez filmy na YouTube w sekundzie, w której zostały napisane."
+  },
+  "send": {
+    "message": "Wyślij"
+  },
+  "inputPlaceholder": {
+    "message": "Dodaj latający komentarz…"
+  },
+  "styleTitle": {
+    "message": "Kolor i położenie latających komentarzy"
+  },
+  "settingsTitle": {
+    "message": "Ustawienia latających komentarzy"
+  },
+  "modeRow": {
+    "message": "Tryb"
+  },
+  "colourRow": {
+    "message": "Kolor"
+  },
+  "opacityRow": {
+    "message": "Krycie"
+  },
+  "areaRow": {
+    "message": "Obszar"
+  },
+  "speedRow": {
+    "message": "Szybkość"
+  },
+  "fontSizeRow": {
+    "message": "Rozmiar czcionki"
+  },
+  "densityRow": {
+    "message": "Gęstość"
+  },
+  "modeNormal": {
+    "message": "Normalny"
+  },
+  "modeNormalTitle": {
+    "message": "Przelatuje od prawej do lewej"
+  },
+  "modeTop": {
+    "message": "Góra"
+  },
+  "modeTopTitle": {
+    "message": "Zostaje na górze przez kilka sekund"
+  },
+  "modeBottom": {
+    "message": "Dół"
+  },
+  "modeBottomTitle": {
+    "message": "Zostaje na dole przez kilka sekund"
+  },
+  "areaQuarter": {
+    "message": "Górna ćwiartka odtwarzacza"
+  },
+  "areaHalf": {
+    "message": "Górna połowa odtwarzacza"
+  },
+  "areaThreeQuarters": {
+    "message": "Górne trzy czwarte odtwarzacza"
+  },
+  "areaWhole": {
+    "message": "Cały odtwarzacz"
+  },
+  "speedSlowest": {
+    "message": "Najwolniej"
+  },
+  "speedSlow": {
+    "message": "Wolno"
+  },
+  "speedNormal": {
+    "message": "Normalnie"
+  },
+  "speedFast": {
+    "message": "Szybko"
+  },
+  "speedFastest": {
+    "message": "Najszybciej"
+  },
+  "densityFewer": {
+    "message": "Mniej"
+  },
+  "densityNormal": {
+    "message": "Normalnie"
+  },
+  "densityMore": {
+    "message": "Więcej"
+  },
+  "youtubeSwitch": {
+    "message": "Publikuj też w komentarzach na YouTube"
+  },
+  "postingAs": {
+    "message": "Publikujesz jako $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Wyloguj się"
+  },
+  "toggleOff": {
+    "message": "Wyłączone"
+  },
+  "toggleTitleOne": {
+    "message": "1 latający komentarz · kliknij, aby ukryć"
+  },
+  "toggleTitleMany": {
+    "message": "Latające komentarze: $COUNT$ · kliknij, aby ukryć",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Latające komentarze są wyłączone · kliknij, aby pokazać"
+  },
+  "failCommentsDisabled": {
+    "message": "Komentarze do tego filmu są wyłączone"
+  },
+  "failQuotaExceeded": {
+    "message": "Osiągnięto dzisiejszy limit publikowania na YouTube"
+  },
+  "failSignedOut": {
+    "message": "Wylogowano. Włącz, aby zalogować się ponownie"
+  },
+  "failNoChannel": {
+    "message": "To konto Google nie ma kanału YouTube"
+  },
+  "failFailed": {
+    "message": "Nie udało się opublikować na YouTube"
+  },
+  "updateNotice": {
+    "message": "Rozszerzenie Bullet Comments zostało zaktualizowane."
+  },
+  "reload": {
+    "message": "Odśwież"
+  }
+}

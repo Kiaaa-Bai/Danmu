@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "YouTube videolarının üzerinden, yazıldıkları saniyede uçarak geçen yorumlar."
+  },
+  "send": {
+    "message": "Gönder"
+  },
+  "inputPlaceholder": {
+    "message": "Uçan yorum ekleyin…"
+  },
+  "styleTitle": {
+    "message": "Uçan yorum rengi ve konumu"
+  },
+  "settingsTitle": {
+    "message": "Uçan yorum ayarları"
+  },
+  "modeRow": {
+    "message": "Mod"
+  },
+  "colourRow": {
+    "message": "Renk"
+  },
+  "opacityRow": {
+    "message": "Opaklık"
+  },
+  "areaRow": {
+    "message": "Alan"
+  },
+  "speedRow": {
+    "message": "Hız"
+  },
+  "fontSizeRow": {
+    "message": "Yazı tipi boyutu"
+  },
+  "densityRow": {
+    "message": "Yoğunluk"
+  },
+  "modeNormal": {
+    "message": "Normal"
+  },
+  "modeNormalTitle": {
+    "message": "Ekranı sağdan sola uçarak geçer"
+  },
+  "modeTop": {
+    "message": "Üstte"
+  },
+  "modeTopTitle": {
+    "message": "Birkaç saniye üstte kalır"
+  },
+  "modeBottom": {
+    "message": "Altta"
+  },
+  "modeBottomTitle": {
+    "message": "Birkaç saniye altta kalır"
+  },
+  "areaQuarter": {
+    "message": "Oynatıcının üst çeyreği"
+  },
+  "areaHalf": {
+    "message": "Oynatıcının üst yarısı"
+  },
+  "areaThreeQuarters": {
+    "message": "Oynatıcının üst dörtte üçü"
+  },
+  "areaWhole": {
+    "message": "Oynatıcının tamamı"
+  },
+  "speedSlowest": {
+    "message": "En yavaş"
+  },
+  "speedSlow": {
+    "message": "Yavaş"
+  },
+  "speedNormal": {
+    "message": "Normal"
+  },
+  "speedFast": {
+    "message": "Hızlı"
+  },
+  "speedFastest": {
+    "message": "En hızlı"
+  },
+  "densityFewer": {
+    "message": "Daha az"
+  },
+  "densityNormal": {
+    "message": "Normal"
+  },
+  "densityMore": {
+    "message": "Daha çok"
+  },
+  "youtubeSwitch": {
+    "message": "YouTube yorumlarında da yayınla"
+  },
+  "postingAs": {
+    "message": "$CHANNEL$ olarak yayınlanıyor · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Çıkış yap"
+  },
+  "toggleOff": {
+    "message": "Kapalı"
+  },
+  "toggleTitleOne": {
+    "message": "1 uçan yorum · gizlemek için tıklayın"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$ uçan yorum · gizlemek için tıklayın",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Uçan yorumlar kapalı · göstermek için tıklayın"
+  },
+  "failCommentsDisabled": {
+    "message": "Bu videoda yorumlar kapalı"
+  },
+  "failQuotaExceeded": {
+    "message": "Bugünkü YouTube yayınlama sınırına ulaşıldı"
+  },
+  "failSignedOut": {
+    "message": "Oturumunuz kapandı. Tekrar oturum açmak için etkinleştirin"
+  },
+  "failNoChannel": {
+    "message": "Bu Google hesabının YouTube kanalı yok"
+  },
+  "failFailed": {
+    "message": "YouTube'da yayınlanamadı"
+  },
+  "updateNotice": {
+    "message": "Bullet Comments güncellendi."
+  },
+  "reload": {
+    "message": "Yenile"
+  }
+}

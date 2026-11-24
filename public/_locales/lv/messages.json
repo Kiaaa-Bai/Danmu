@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Komentāri, kas lido pāri YouTube videoklipiem tieši tajā sekundē, kurā tie tika uzrakstīti."
+  },
+  "send": {
+    "message": "Sūtīt"
+  },
+  "inputPlaceholder": {
+    "message": "Pievienot lidojošu komentāru…"
+  },
+  "styleTitle": {
+    "message": "Lidojošo komentāru krāsa un novietojums"
+  },
+  "settingsTitle": {
+    "message": "Lidojošo komentāru iestatījumi"
+  },
+  "modeRow": {
+    "message": "Režīms"
+  },
+  "colourRow": {
+    "message": "Krāsa"
+  },
+  "opacityRow": {
+    "message": "Necaurredzamība"
+  },
+  "areaRow": {
+    "message": "Apgabals"
+  },
+  "speedRow": {
+    "message": "Ātrums"
+  },
+  "fontSizeRow": {
+    "message": "Fonta lielums"
+  },
+  "densityRow": {
+    "message": "Blīvums"
+  },
+  "modeNormal": {
+    "message": "Parasts"
+  },
+  "modeNormalTitle": {
+    "message": "Lido pāri no labās uz kreiso"
+  },
+  "modeTop": {
+    "message": "Augšā"
+  },
+  "modeTopTitle": {
+    "message": "Dažas sekundes paliek augšā"
+  },
+  "modeBottom": {
+    "message": "Apakšā"
+  },
+  "modeBottomTitle": {
+    "message": "Dažas sekundes paliek apakšā"
+  },
+  "areaQuarter": {
+    "message": "Atskaņotāja augšējā ceturtdaļa"
+  },
+  "areaHalf": {
+    "message": "Atskaņotāja augšējā puse"
+  },
+  "areaThreeQuarters": {
+    "message": "Atskaņotāja augšējās trīs ceturtdaļas"
+  },
+  "areaWhole": {
+    "message": "Viss atskaņotājs"
+  },
+  "speedSlowest": {
+    "message": "Lēnākais"
+  },
+  "speedSlow": {
+    "message": "Lēns"
+  },
+  "speedNormal": {
+    "message": "Parasts"
+  },
+  "speedFast": {
+    "message": "Ātrs"
+  },
+  "speedFastest": {
+    "message": "Ātrākais"
+  },
+  "densityFewer": {
+    "message": "Mazāk"
+  },
+  "densityNormal": {
+    "message": "Parasts"
+  },
+  "densityMore": {
+    "message": "Vairāk"
+  },
+  "youtubeSwitch": {
+    "message": "Publicēt arī YouTube komentāros"
+  },
+  "postingAs": {
+    "message": "Publicējat kā $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Izrakstīties"
+  },
+  "toggleOff": {
+    "message": "Izslēgts"
+  },
+  "toggleTitleOne": {
+    "message": "1 lidojošs komentārs · noklikšķiniet, lai paslēptu"
+  },
+  "toggleTitleMany": {
+    "message": "Lidojošie komentāri: $COUNT$ · noklikšķiniet, lai paslēptu",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Lidojošie komentāri ir izslēgti · noklikšķiniet, lai parādītu"
+  },
+  "failCommentsDisabled": {
+    "message": "Šim videoklipam komentāri ir izslēgti"
+  },
+  "failQuotaExceeded": {
+    "message": "Šodienas YouTube publicēšanas limits ir sasniegts"
+  },
+  "failSignedOut": {
+    "message": "Jūs izrakstījāties. Ieslēdziet, lai pierakstītos vēlreiz"
+  },
+  "failNoChannel": {
+    "message": "Šim Google kontam nav YouTube kanāla"
+  },
+  "failFailed": {
+    "message": "Neizdevās publicēt pakalpojumā YouTube"
+  },
+  "updateNotice": {
+    "message": "Bullet Comments ir atjaunināts."
+  },
+  "reload": {
+    "message": "Pārlādēt"
+  }
+}

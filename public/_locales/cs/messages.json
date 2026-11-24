@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Komentáře, které přelétají přes videa na YouTube přesně v sekundě, kdy byly napsány."
+  },
+  "send": {
+    "message": "Odeslat"
+  },
+  "inputPlaceholder": {
+    "message": "Přidejte létající komentář…"
+  },
+  "styleTitle": {
+    "message": "Barva a umístění létajících komentářů"
+  },
+  "settingsTitle": {
+    "message": "Nastavení létajících komentářů"
+  },
+  "modeRow": {
+    "message": "Režim"
+  },
+  "colourRow": {
+    "message": "Barva"
+  },
+  "opacityRow": {
+    "message": "Neprůhlednost"
+  },
+  "areaRow": {
+    "message": "Oblast"
+  },
+  "speedRow": {
+    "message": "Rychlost"
+  },
+  "fontSizeRow": {
+    "message": "Velikost písma"
+  },
+  "densityRow": {
+    "message": "Hustota"
+  },
+  "modeNormal": {
+    "message": "Normální"
+  },
+  "modeNormalTitle": {
+    "message": "Přeletí zprava doleva"
+  },
+  "modeTop": {
+    "message": "Nahoře"
+  },
+  "modeTopTitle": {
+    "message": "Zůstane několik sekund nahoře"
+  },
+  "modeBottom": {
+    "message": "Dole"
+  },
+  "modeBottomTitle": {
+    "message": "Zůstane několik sekund dole"
+  },
+  "areaQuarter": {
+    "message": "Horní čtvrtina přehrávače"
+  },
+  "areaHalf": {
+    "message": "Horní polovina přehrávače"
+  },
+  "areaThreeQuarters": {
+    "message": "Horní tři čtvrtiny přehrávače"
+  },
+  "areaWhole": {
+    "message": "Celý přehrávač"
+  },
+  "speedSlowest": {
+    "message": "Nejpomaleji"
+  },
+  "speedSlow": {
+    "message": "Pomalu"
+  },
+  "speedNormal": {
+    "message": "Normálně"
+  },
+  "speedFast": {
+    "message": "Rychle"
+  },
+  "speedFastest": {
+    "message": "Nejrychleji"
+  },
+  "densityFewer": {
+    "message": "Méně"
+  },
+  "densityNormal": {
+    "message": "Normálně"
+  },
+  "densityMore": {
+    "message": "Více"
+  },
+  "youtubeSwitch": {
+    "message": "Publikovat i do komentářů na YouTube"
+  },
+  "postingAs": {
+    "message": "Publikujete jako $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Odhlásit se"
+  },
+  "toggleOff": {
+    "message": "Vypnuto"
+  },
+  "toggleTitleOne": {
+    "message": "1 létající komentář · kliknutím skryjete"
+  },
+  "toggleTitleMany": {
+    "message": "Létající komentáře: $COUNT$ · kliknutím skryjete",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Létající komentáře jsou vypnuté · kliknutím zobrazíte"
+  },
+  "failCommentsDisabled": {
+    "message": "U tohoto videa jsou komentáře vypnuté"
+  },
+  "failQuotaExceeded": {
+    "message": "Dnešní limit publikování na YouTube byl vyčerpán"
+  },
+  "failSignedOut": {
+    "message": "Odhlášeno. Zapnutím se znovu přihlásíte"
+  },
+  "failNoChannel": {
+    "message": "Tento účet Google nemá kanál YouTube"
+  },
+  "failFailed": {
+    "message": "Na YouTube se nepodařilo publikovat"
+  },
+  "updateNotice": {
+    "message": "Rozšíření Bullet Comments bylo aktualizováno."
+  },
+  "reload": {
+    "message": "Načíst znovu"
+  }
+}

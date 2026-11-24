@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "תגובות שעפות מעל סרטוני YouTube בדיוק בשנייה שבה הן נכתבו."
+  },
+  "send": {
+    "message": "שליחה"
+  },
+  "inputPlaceholder": {
+    "message": "הוספת תגובה מעופפת…"
+  },
+  "styleTitle": {
+    "message": "צבע ומיקום של תגובות מעופפות"
+  },
+  "settingsTitle": {
+    "message": "הגדרות של תגובות מעופפות"
+  },
+  "modeRow": {
+    "message": "מצב"
+  },
+  "colourRow": {
+    "message": "צבע"
+  },
+  "opacityRow": {
+    "message": "אטימות"
+  },
+  "areaRow": {
+    "message": "אזור"
+  },
+  "speedRow": {
+    "message": "מהירות"
+  },
+  "fontSizeRow": {
+    "message": "גודל גופן"
+  },
+  "densityRow": {
+    "message": "צפיפות"
+  },
+  "modeNormal": {
+    "message": "רגיל"
+  },
+  "modeNormalTitle": {
+    "message": "עפה על פני המסך, מימין לשמאל"
+  },
+  "modeTop": {
+    "message": "למעלה"
+  },
+  "modeTopTitle": {
+    "message": "נשארת למעלה כמה שניות"
+  },
+  "modeBottom": {
+    "message": "למטה"
+  },
+  "modeBottomTitle": {
+    "message": "נשארת למטה כמה שניות"
+  },
+  "areaQuarter": {
+    "message": "הרבע העליון של הנגן"
+  },
+  "areaHalf": {
+    "message": "החצי העליון של הנגן"
+  },
+  "areaThreeQuarters": {
+    "message": "שלושת הרבעים העליונים של הנגן"
+  },
+  "areaWhole": {
+    "message": "כל הנגן"
+  },
+  "speedSlowest": {
+    "message": "הכי איטי"
+  },
+  "speedSlow": {
+    "message": "איטי"
+  },
+  "speedNormal": {
+    "message": "רגיל"
+  },
+  "speedFast": {
+    "message": "מהיר"
+  },
+  "speedFastest": {
+    "message": "הכי מהיר"
+  },
+  "densityFewer": {
+    "message": "פחות"
+  },
+  "densityNormal": {
+    "message": "רגיל"
+  },
+  "densityMore": {
+    "message": "יותר"
+  },
+  "youtubeSwitch": {
+    "message": "לפרסם גם בתגובות ב-YouTube"
+  },
+  "postingAs": {
+    "message": "פרסום בתור $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "יציאה"
+  },
+  "toggleOff": {
+    "message": "כבוי"
+  },
+  "toggleTitleOne": {
+    "message": "תגובה מעופפת אחת · לחיצה להסתרה"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$ תגובות מעופפות · לחיצה להסתרה",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "התגובות המעופפות כבויות · לחיצה להצגה"
+  },
+  "failCommentsDisabled": {
+    "message": "התגובות מושבתות בסרטון הזה"
+  },
+  "failQuotaExceeded": {
+    "message": "הגעת למגבלת הפרסום היומית ב-YouTube"
+  },
+  "failSignedOut": {
+    "message": "יצאת מהחשבון. אפשר להפעיל כדי להיכנס שוב"
+  },
+  "failNoChannel": {
+    "message": "לחשבון Google הזה אין ערוץ YouTube"
+  },
+  "failFailed": {
+    "message": "לא ניתן היה לפרסם ב-YouTube"
+  },
+  "updateNotice": {
+    "message": "התוסף Bullet Comments עודכן."
+  },
+  "reload": {
+    "message": "טעינה מחדש"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Kommentit lentävät YouTube-videoiden yli juuri sillä sekunnilla, jolla ne kirjoitettiin."
+  },
+  "send": {
+    "message": "Lähetä"
+  },
+  "inputPlaceholder": {
+    "message": "Lisää lentävä kommentti…"
+  },
+  "styleTitle": {
+    "message": "Lentävien kommenttien väri ja sijainti"
+  },
+  "settingsTitle": {
+    "message": "Lentävien kommenttien asetukset"
+  },
+  "modeRow": {
+    "message": "Tila"
+  },
+  "colourRow": {
+    "message": "Väri"
+  },
+  "opacityRow": {
+    "message": "Peittävyys"
+  },
+  "areaRow": {
+    "message": "Alue"
+  },
+  "speedRow": {
+    "message": "Nopeus"
+  },
+  "fontSizeRow": {
+    "message": "Fonttikoko"
+  },
+  "densityRow": {
+    "message": "Tiheys"
+  },
+  "modeNormal": {
+    "message": "Normaali"
+  },
+  "modeNormalTitle": {
+    "message": "Lentää ohi oikealta vasemmalle"
+  },
+  "modeTop": {
+    "message": "Ylhäällä"
+  },
+  "modeTopTitle": {
+    "message": "Pysyy ylhäällä muutaman sekunnin"
+  },
+  "modeBottom": {
+    "message": "Alhaalla"
+  },
+  "modeBottomTitle": {
+    "message": "Pysyy alhaalla muutaman sekunnin"
+  },
+  "areaQuarter": {
+    "message": "Soittimen ylin neljännes"
+  },
+  "areaHalf": {
+    "message": "Soittimen yläpuolisko"
+  },
+  "areaThreeQuarters": {
+    "message": "Soittimen ylimmät kolme neljännestä"
+  },
+  "areaWhole": {
+    "message": "Koko soitin"
+  },
+  "speedSlowest": {
+    "message": "Hitain"
+  },
+  "speedSlow": {
+    "message": "Hidas"
+  },
+  "speedNormal": {
+    "message": "Normaali"
+  },
+  "speedFast": {
+    "message": "Nopea"
+  },
+  "speedFastest": {
+    "message": "Nopein"
+  },
+  "densityFewer": {
+    "message": "Vähemmän"
+  },
+  "densityNormal": {
+    "message": "Normaali"
+  },
+  "densityMore": {
+    "message": "Enemmän"
+  },
+  "youtubeSwitch": {
+    "message": "Julkaise myös YouTuben kommentteihin"
+  },
+  "postingAs": {
+    "message": "Julkaiset nimellä $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Kirjaudu ulos"
+  },
+  "toggleOff": {
+    "message": "Pois"
+  },
+  "toggleTitleOne": {
+    "message": "1 lentävä kommentti · piilota napsauttamalla"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$ lentävää kommenttia · piilota napsauttamalla",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Lentävät kommentit ovat pois päältä · näytä napsauttamalla"
+  },
+  "failCommentsDisabled": {
+    "message": "Tämän videon kommentit on poistettu käytöstä"
+  },
+  "failQuotaExceeded": {
+    "message": "Tämän päivän julkaisuraja YouTubeen on täynnä"
+  },
+  "failSignedOut": {
+    "message": "Kirjauduit ulos. Kirjaudu uudelleen kytkemällä päälle"
+  },
+  "failNoChannel": {
+    "message": "Tällä Google-tilillä ei ole YouTube-kanavaa"
+  },
+  "failFailed": {
+    "message": "Julkaisu YouTubeen epäonnistui"
+  },
+  "updateNotice": {
+    "message": "Bullet Comments päivitettiin."
+  },
+  "reload": {
+    "message": "Päivitä"
+  }
+}

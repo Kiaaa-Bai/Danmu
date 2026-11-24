@@ -1,0 +1,6 @@
+O Bullet Comments mostra comentários por cima dos vídeos do YouTube, passando pela imagem no segundo exato em que foram escritos. Também conhecidos como danmaku (弹幕).
+
+• Envie um comentário flutuante: digite abaixo do player e pressione Enter. Ele fica preso ao segundo atual e aparece para todos que usam o Bullet Comments quando chegam a esse momento, e ao vivo para quem está assistindo agora.
+• Comentários do YouTube com marcação de tempo, como "5:58 tipos de dados", passam pela tela no momento certo.
+• Opcional: publique também seus comentários flutuantes no YouTube como comentários com marcação de tempo. Desativado por padrão; requer login com o Google.
+• Ajuste cor, posição, opacidade, área de exibição, velocidade, tamanho da fonte e densidade.

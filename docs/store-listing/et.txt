@@ -1,0 +1,6 @@
+Bullet Comments näitab kommentaare YouTube'i videote peal: need lendavad üle pildi täpselt sel sekundil, mil need kirjutati. Tuntud ka kui danmaku (弹幕).
+
+• Saada lendav kommentaar: kirjuta mängija alla ja vajuta Enter. See kinnitatakse praegusele sekundile ja kuvatakse kõigile, kes kasutavad laiendust Bullet Comments, kui nad selle hetkeni jõuavad, ning reaalajas kõigile, kes praegu vaatavad.
+• Ajatempliga YouTube'i kommentaarid, näiteks „5:58 andmetüübid“, lendavad üle oma ajal.
+• Valikuline: postita oma lendavad kommentaarid ka YouTube'i ajatempliga kommentaaridena. Vaikimisi väljas; vajab Google'i kaudu sisselogimist.
+• Reguleeri värvi, asukohta, läbipaistmatust, kuvaala, kiirust, fondi suurust ja tihedust.

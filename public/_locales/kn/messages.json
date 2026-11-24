@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "YouTube ವೀಡಿಯೊಗಳ ಮೇಲೆ, ಬರೆದ ಅದೇ ಸೆಕೆಂಡಿನಲ್ಲಿ ಹಾರಿ ಹೋಗುವ ಕಾಮೆಂಟ್‌ಗಳು."
+  },
+  "send": {
+    "message": "ಕಳುಹಿಸಿ"
+  },
+  "inputPlaceholder": {
+    "message": "ಹಾರುವ ಕಾಮೆಂಟ್ ಸೇರಿಸಿ…"
+  },
+  "styleTitle": {
+    "message": "ಹಾರುವ ಕಾಮೆಂಟ್‌ನ ಬಣ್ಣ ಮತ್ತು ಸ್ಥಾನ"
+  },
+  "settingsTitle": {
+    "message": "ಹಾರುವ ಕಾಮೆಂಟ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+  },
+  "modeRow": {
+    "message": "ಮೋಡ್"
+  },
+  "colourRow": {
+    "message": "ಬಣ್ಣ"
+  },
+  "opacityRow": {
+    "message": "ಅಪಾರದರ್ಶಕತೆ"
+  },
+  "areaRow": {
+    "message": "ಪ್ರದೇಶ"
+  },
+  "speedRow": {
+    "message": "ವೇಗ"
+  },
+  "fontSizeRow": {
+    "message": "ಫಾಂಟ್ ಗಾತ್ರ"
+  },
+  "densityRow": {
+    "message": "ಸಾಂದ್ರತೆ"
+  },
+  "modeNormal": {
+    "message": "ಸಾಮಾನ್ಯ"
+  },
+  "modeNormalTitle": {
+    "message": "ಬಲದಿಂದ ಎಡಕ್ಕೆ ಹಾರಿ ಹೋಗುತ್ತದೆ"
+  },
+  "modeTop": {
+    "message": "ಮೇಲೆ"
+  },
+  "modeTopTitle": {
+    "message": "ಕೆಲವು ಸೆಕೆಂಡುಗಳ ಕಾಲ ಮೇಲ್ಭಾಗದಲ್ಲಿ ಉಳಿಯುತ್ತದೆ"
+  },
+  "modeBottom": {
+    "message": "ಕೆಳಗೆ"
+  },
+  "modeBottomTitle": {
+    "message": "ಕೆಲವು ಸೆಕೆಂಡುಗಳ ಕಾಲ ಕೆಳಭಾಗದಲ್ಲಿ ಉಳಿಯುತ್ತದೆ"
+  },
+  "areaQuarter": {
+    "message": "ಪ್ಲೇಯರ್‌ನ ಮೇಲಿನ ಕಾಲು ಭಾಗ"
+  },
+  "areaHalf": {
+    "message": "ಪ್ಲೇಯರ್‌ನ ಮೇಲಿನ ಅರ್ಧ ಭಾಗ"
+  },
+  "areaThreeQuarters": {
+    "message": "ಪ್ಲೇಯರ್‌ನ ಮೇಲಿನ ಮುಕ್ಕಾಲು ಭಾಗ"
+  },
+  "areaWhole": {
+    "message": "ಇಡೀ ಪ್ಲೇಯರ್"
+  },
+  "speedSlowest": {
+    "message": "ಅತಿ ನಿಧಾನ"
+  },
+  "speedSlow": {
+    "message": "ನಿಧಾನ"
+  },
+  "speedNormal": {
+    "message": "ಸಾಮಾನ್ಯ"
+  },
+  "speedFast": {
+    "message": "ತ್ವರಿತ"
+  },
+  "speedFastest": {
+    "message": "ಅತಿ ತ್ವರಿತ"
+  },
+  "densityFewer": {
+    "message": "ಕಡಿಮೆ"
+  },
+  "densityNormal": {
+    "message": "ಸಾಮಾನ್ಯ"
+  },
+  "densityMore": {
+    "message": "ಹೆಚ್ಚು"
+  },
+  "youtubeSwitch": {
+    "message": "YouTube ಕಾಮೆಂಟ್‌ಗಳಿಗೂ ಪೋಸ್ಟ್ ಮಾಡಿ"
+  },
+  "postingAs": {
+    "message": "$CHANNEL$ ಆಗಿ ಪೋಸ್ಟ್ ಮಾಡಲಾಗುತ್ತಿದೆ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "ಸೈನ್ ಔಟ್"
+  },
+  "toggleOff": {
+    "message": "ಆಫ್"
+  },
+  "toggleTitleOne": {
+    "message": "1 ಹಾರುವ ಕಾಮೆಂಟ್ · ಮರೆಮಾಡಲು ಕ್ಲಿಕ್ ಮಾಡಿ"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$ ಹಾರುವ ಕಾಮೆಂಟ್‌ಗಳು · ಮರೆಮಾಡಲು ಕ್ಲಿಕ್ ಮಾಡಿ",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "ಹಾರುವ ಕಾಮೆಂಟ್‌ಗಳು ಆಫ್ ಆಗಿವೆ · ತೋರಿಸಲು ಕ್ಲಿಕ್ ಮಾಡಿ"
+  },
+  "failCommentsDisabled": {
+    "message": "ಈ ವೀಡಿಯೊದಲ್ಲಿ ಕಾಮೆಂಟ್‌ಗಳನ್ನು ಆಫ್ ಮಾಡಲಾಗಿದೆ"
+  },
+  "failQuotaExceeded": {
+    "message": "ಇಂದಿನ YouTube ಪೋಸ್ಟಿಂಗ್ ಮಿತಿಯನ್ನು ತಲುಪಲಾಗಿದೆ"
+  },
+  "failSignedOut": {
+    "message": "ಸೈನ್ ಔಟ್ ಆಗಿದೆ. ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಲು ಆನ್ ಮಾಡಿ"
+  },
+  "failNoChannel": {
+    "message": "ಈ Google ಖಾತೆಗೆ YouTube ಚಾನಲ್ ಇಲ್ಲ"
+  },
+  "failFailed": {
+    "message": "YouTube ಗೆ ಪೋಸ್ಟ್ ಮಾಡಲಾಗಲಿಲ್ಲ"
+  },
+  "updateNotice": {
+    "message": "Bullet Comments ಅಪ್‌ಡೇಟ್ ಆಗಿದೆ."
+  },
+  "reload": {
+    "message": "ಮರುಲೋಡ್ ಮಾಡಿ"
+  }
+}

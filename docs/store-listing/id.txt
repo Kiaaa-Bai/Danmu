@@ -1,0 +1,6 @@
+Bullet Comments menampilkan komentar di atas video YouTube, melayang melintasi gambar tepat pada detik komentar itu ditulis. Dikenal juga sebagai danmaku (弹幕).
+
+• Kirim komentar melayang: ketik di bawah pemutar lalu tekan Enter. Komentar disematkan pada detik saat ini dan muncul untuk semua pengguna Bullet Comments saat mereka sampai di momen itu, serta langsung muncul bagi siapa pun yang sedang menonton.
+• Komentar YouTube yang memiliki stempel waktu, seperti "5:58 tipe data", melayang pada waktunya.
+• Opsional: posting juga komentar melayang Anda ke YouTube sebagai komentar berstempel waktu. Nonaktif secara default; perlu login dengan Google.
+• Atur warna, posisi, opasitas, area tampilan, kecepatan, ukuran font, dan kepadatan.

@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Komentar yang melayang melintasi video YouTube tepat pada detik saat komentar itu ditulis."
+  },
+  "send": {
+    "message": "Kirim"
+  },
+  "inputPlaceholder": {
+    "message": "Tambahkan komentar melayang…"
+  },
+  "styleTitle": {
+    "message": "Warna dan posisi komentar melayang"
+  },
+  "settingsTitle": {
+    "message": "Setelan komentar melayang"
+  },
+  "modeRow": {
+    "message": "Mode"
+  },
+  "colourRow": {
+    "message": "Warna"
+  },
+  "opacityRow": {
+    "message": "Opasitas"
+  },
+  "areaRow": {
+    "message": "Area"
+  },
+  "speedRow": {
+    "message": "Kecepatan"
+  },
+  "fontSizeRow": {
+    "message": "Ukuran font"
+  },
+  "densityRow": {
+    "message": "Kepadatan"
+  },
+  "modeNormal": {
+    "message": "Melintas"
+  },
+  "modeNormalTitle": {
+    "message": "Melintas dari kanan ke kiri"
+  },
+  "modeTop": {
+    "message": "Atas"
+  },
+  "modeTopTitle": {
+    "message": "Tetap di atas selama beberapa detik"
+  },
+  "modeBottom": {
+    "message": "Bawah"
+  },
+  "modeBottomTitle": {
+    "message": "Tetap di bawah selama beberapa detik"
+  },
+  "areaQuarter": {
+    "message": "Seperempat atas pemutar"
+  },
+  "areaHalf": {
+    "message": "Setengah atas pemutar"
+  },
+  "areaThreeQuarters": {
+    "message": "Tiga perempat atas pemutar"
+  },
+  "areaWhole": {
+    "message": "Seluruh pemutar"
+  },
+  "speedSlowest": {
+    "message": "Terpelan"
+  },
+  "speedSlow": {
+    "message": "Pelan"
+  },
+  "speedNormal": {
+    "message": "Normal"
+  },
+  "speedFast": {
+    "message": "Cepat"
+  },
+  "speedFastest": {
+    "message": "Tercepat"
+  },
+  "densityFewer": {
+    "message": "Sedikit"
+  },
+  "densityNormal": {
+    "message": "Normal"
+  },
+  "densityMore": {
+    "message": "Banyak"
+  },
+  "youtubeSwitch": {
+    "message": "Posting juga ke komentar YouTube"
+  },
+  "postingAs": {
+    "message": "Memposting sebagai $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Logout"
+  },
+  "toggleOff": {
+    "message": "Mati"
+  },
+  "toggleTitleOne": {
+    "message": "1 komentar melayang · klik untuk menyembunyikan"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$ komentar melayang · klik untuk menyembunyikan",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Komentar melayang nonaktif · klik untuk menampilkan"
+  },
+  "failCommentsDisabled": {
+    "message": "Komentar dinonaktifkan di video ini"
+  },
+  "failQuotaExceeded": {
+    "message": "Batas posting ke YouTube untuk hari ini sudah tercapai"
+  },
+  "failSignedOut": {
+    "message": "Sudah logout. Aktifkan untuk login lagi"
+  },
+  "failNoChannel": {
+    "message": "Akun Google ini tidak memiliki channel YouTube"
+  },
+  "failFailed": {
+    "message": "Tidak dapat memposting ke YouTube"
+  },
+  "updateNotice": {
+    "message": "Bullet Comments telah diperbarui."
+  },
+  "reload": {
+    "message": "Muat ulang"
+  }
+}

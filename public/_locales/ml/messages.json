@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "YouTube വീഡിയോകളിൽ, എഴുതിയ അതേ സെക്കൻഡിൽ സ്ക്രീനിലൂടെ പറന്നുപോകുന്ന കമന്റുകൾ."
+  },
+  "send": {
+    "message": "അയയ്ക്കുക"
+  },
+  "inputPlaceholder": {
+    "message": "പറക്കും കമന്റ് ചേർക്കൂ…"
+  },
+  "styleTitle": {
+    "message": "പറക്കും കമന്റിന്റെ നിറവും സ്ഥാനവും"
+  },
+  "settingsTitle": {
+    "message": "പറക്കും കമന്റ് ക്രമീകരണം"
+  },
+  "modeRow": {
+    "message": "മോഡ്"
+  },
+  "colourRow": {
+    "message": "നിറം"
+  },
+  "opacityRow": {
+    "message": "അതാര്യത"
+  },
+  "areaRow": {
+    "message": "ഏരിയ"
+  },
+  "speedRow": {
+    "message": "വേഗത"
+  },
+  "fontSizeRow": {
+    "message": "ഫോണ്ട് വലുപ്പം"
+  },
+  "densityRow": {
+    "message": "സാന്ദ്രത"
+  },
+  "modeNormal": {
+    "message": "സാധാരണ"
+  },
+  "modeNormalTitle": {
+    "message": "വലത്തുനിന്ന് ഇടത്തോട്ട് പറന്നുപോകുന്നു"
+  },
+  "modeTop": {
+    "message": "മുകളിൽ"
+  },
+  "modeTopTitle": {
+    "message": "കുറച്ച് സെക്കൻഡ് മുകളിൽ നിൽക്കുന്നു"
+  },
+  "modeBottom": {
+    "message": "താഴെ"
+  },
+  "modeBottomTitle": {
+    "message": "കുറച്ച് സെക്കൻഡ് താഴെ നിൽക്കുന്നു"
+  },
+  "areaQuarter": {
+    "message": "പ്ലേയറിന്റെ മുകളിലെ കാൽ ഭാഗം"
+  },
+  "areaHalf": {
+    "message": "പ്ലേയറിന്റെ മുകളിലെ പകുതി"
+  },
+  "areaThreeQuarters": {
+    "message": "പ്ലേയറിന്റെ മുകളിലെ മുക്കാൽ ഭാഗം"
+  },
+  "areaWhole": {
+    "message": "മുഴുവൻ പ്ലേയർ"
+  },
+  "speedSlowest": {
+    "message": "വളരെ പതുക്കെ"
+  },
+  "speedSlow": {
+    "message": "പതുക്കെ"
+  },
+  "speedNormal": {
+    "message": "സാധാരണ"
+  },
+  "speedFast": {
+    "message": "വേഗം"
+  },
+  "speedFastest": {
+    "message": "വളരെ വേഗം"
+  },
+  "densityFewer": {
+    "message": "കുറവ്"
+  },
+  "densityNormal": {
+    "message": "സാധാരണ"
+  },
+  "densityMore": {
+    "message": "കൂടുതൽ"
+  },
+  "youtubeSwitch": {
+    "message": "YouTube കമന്റുകളിലും പോസ്റ്റ് ചെയ്യുക"
+  },
+  "postingAs": {
+    "message": "$CHANNEL$ ആയി പോസ്റ്റ് ചെയ്യുന്നു · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "സൈൻ ഔട്ട്"
+  },
+  "toggleOff": {
+    "message": "ഓഫ്"
+  },
+  "toggleTitleOne": {
+    "message": "1 പറക്കും കമന്റ് · മറയ്ക്കാൻ ക്ലിക്ക് ചെയ്യുക"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$ പറക്കും കമന്റുകൾ · മറയ്ക്കാൻ ക്ലിക്ക് ചെയ്യുക",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "പറക്കും കമന്റുകൾ ഓഫാണ് · കാണിക്കാൻ ക്ലിക്ക് ചെയ്യുക"
+  },
+  "failCommentsDisabled": {
+    "message": "ഈ വീഡിയോയിൽ കമന്റുകൾ ഓഫാക്കിയിരിക്കുന്നു"
+  },
+  "failQuotaExceeded": {
+    "message": "ഇന്നത്തെ YouTube പോസ്റ്റിംഗ് പരിധിയിൽ എത്തി"
+  },
+  "failSignedOut": {
+    "message": "സൈൻ ഔട്ട് ചെയ്തു. വീണ്ടും സൈൻ ഇൻ ചെയ്യാൻ ഓണാക്കുക"
+  },
+  "failNoChannel": {
+    "message": "ഈ Google അക്കൗണ്ടിന് YouTube ചാനൽ ഇല്ല"
+  },
+  "failFailed": {
+    "message": "YouTube-ൽ പോസ്റ്റ് ചെയ്യാനായില്ല"
+  },
+  "updateNotice": {
+    "message": "Bullet Comments അപ്ഡേറ്റ് ചെയ്തു."
+  },
+  "reload": {
+    "message": "റീലോഡ്"
+  }
+}

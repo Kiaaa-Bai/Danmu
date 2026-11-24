@@ -10,12 +10,16 @@ import { showUpdateNotice, updateNoticeText } from '@/lib/update-notice';
 
 type Entry = { message: string; placeholders?: Record<string, { content: string }> };
 const ZH = zh as Record<string, Entry>;
-const fake = browser as unknown as { i18n?: { getMessage(key: string, subs?: string[]): string } };
+const fake = browser as unknown as {
+  i18n?: { getMessage(key: string, subs?: string[]): string; getUILanguage?(): string };
+};
 
 /** What Chrome answers when its language is Simplified Chinese. */
 function chineseChrome() {
   fake.i18n = {
+    getUILanguage: () => 'zh-CN',
     getMessage(key, subs = []) {
+      if (key === '@@bidi_dir') return 'ltr';
       const entry = ZH[key];
       if (!entry) return '';
       return entry.message
@@ -39,6 +43,26 @@ afterEach(() => {
   document.querySelector('.dm-update-notice')?.remove();
 });
 
+describe('in Arabic Chrome', () => {
+  it('the bar is right to left', () => {
+    fake.i18n = {
+      getUILanguage: () => 'ar',
+      getMessage: (key) => (key === '@@bidi_dir' ? 'rtl' : ''),
+    };
+    bar = new Bar({ onSend: async () => {}, onToggle() {}, onStyle() {}, onDisplay() {}, onYouTube() {}, onSignOut() {} });
+    bar.mount();
+    const root = document.querySelector('.dm-bar')!;
+    expect(root.getAttribute('dir')).toBe('rtl');
+    expect(root.getAttribute('lang')).toBe('ar');
+  });
+
+  it('the update notice is right to left too', () => {
+    fake.i18n = { getUILanguage: () => 'ar', getMessage: (key) => (key === '@@bidi_dir' ? 'rtl' : '') };
+    const notice = showUpdateNotice(() => {}, updateNoticeText());
+    expect(notice.getAttribute('dir')).toBe('rtl');
+  });
+});
+
 describe('in Chinese Chrome', () => {
   it('the bar and its panels speak Chinese', () => {
     bar = new Bar({ onSend: async () => {}, onToggle() {}, onStyle() {}, onDisplay() {}, onYouTube() {}, onSignOut() {} });
@@ -55,6 +79,23 @@ describe('in Chinese Chrome', () => {
     expect(document.querySelector('.dm-toggle-count')!.textContent).toBe('关');
     bar.setYouTube({ on: true, channelTitle: 'Kia Bai', error: null });
     expect(document.querySelector('.dm-yt-status')!.textContent).toBe('以 Kia Bai 的身份发布 · 退出登录');
+  });
+
+  it('the bar is marked with Chrome\'s language, so long words can be hyphenated', () => {
+    bar = new Bar({ onSend: async () => {}, onToggle() {}, onStyle() {}, onDisplay() {}, onYouTube() {}, onSignOut() {} });
+    const root = document.querySelector('.dm-bar') ?? (bar.mount(), document.querySelector('.dm-bar'))!;
+    expect(root.getAttribute('lang')).toBe('zh-CN');
+    expect(root.getAttribute('dir')).toBe('ltr');
+  });
+
+  it('the speed value keeps room for its longest label, so the slider doesn\'t jump or overflow', () => {
+    bar = new Bar({ onSend: async () => {}, onToggle() {}, onStyle() {}, onDisplay() {}, onYouTube() {}, onSignOut() {} });
+    bar.setDisplay({ ...DEFAULT_DISPLAY, speed: 1 });
+    bar.mount();
+    const speed = document.querySelectorAll('.dm-slider-value')[1]!;
+    const sizers = [...speed.querySelectorAll('.dm-slider-sizer')].map((n) => n.textContent);
+    expect(sizers).toEqual(['极慢', '较慢', '适中', '较快', '极快']);
+    expect(speed.querySelector('.dm-slider-text')!.textContent).toBe('极慢');
   });
 
   it('YouTube problems are in Chinese', () => {

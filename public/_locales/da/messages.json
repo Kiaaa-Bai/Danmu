@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Kommentarer, der flyver hen over YouTube-videoer i det sekund, de blev skrevet."
+  },
+  "send": {
+    "message": "Send"
+  },
+  "inputPlaceholder": {
+    "message": "Tilføj en flyvende kommentar…"
+  },
+  "styleTitle": {
+    "message": "Farve og placering for flyvende kommentarer"
+  },
+  "settingsTitle": {
+    "message": "Indstillinger for flyvende kommentarer"
+  },
+  "modeRow": {
+    "message": "Tilstand"
+  },
+  "colourRow": {
+    "message": "Farve"
+  },
+  "opacityRow": {
+    "message": "Opacitet"
+  },
+  "areaRow": {
+    "message": "Område"
+  },
+  "speedRow": {
+    "message": "Hastighed"
+  },
+  "fontSizeRow": {
+    "message": "Skriftstørrelse"
+  },
+  "densityRow": {
+    "message": "Tæthed"
+  },
+  "modeNormal": {
+    "message": "Normal"
+  },
+  "modeNormalTitle": {
+    "message": "Flyver forbi fra højre mod venstre"
+  },
+  "modeTop": {
+    "message": "Øverst"
+  },
+  "modeTopTitle": {
+    "message": "Bliver øverst i et par sekunder"
+  },
+  "modeBottom": {
+    "message": "Nederst"
+  },
+  "modeBottomTitle": {
+    "message": "Bliver nederst i et par sekunder"
+  },
+  "areaQuarter": {
+    "message": "Øverste fjerdedel af afspilleren"
+  },
+  "areaHalf": {
+    "message": "Øverste halvdel af afspilleren"
+  },
+  "areaThreeQuarters": {
+    "message": "Øverste tre fjerdedele af afspilleren"
+  },
+  "areaWhole": {
+    "message": "Hele afspilleren"
+  },
+  "speedSlowest": {
+    "message": "Langsomst"
+  },
+  "speedSlow": {
+    "message": "Langsom"
+  },
+  "speedNormal": {
+    "message": "Normal"
+  },
+  "speedFast": {
+    "message": "Hurtig"
+  },
+  "speedFastest": {
+    "message": "Hurtigst"
+  },
+  "densityFewer": {
+    "message": "Færre"
+  },
+  "densityNormal": {
+    "message": "Normal"
+  },
+  "densityMore": {
+    "message": "Flere"
+  },
+  "youtubeSwitch": {
+    "message": "Udgiv også i YouTube-kommentarerne"
+  },
+  "postingAs": {
+    "message": "Udgiver som $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Log ud"
+  },
+  "toggleOff": {
+    "message": "Fra"
+  },
+  "toggleTitleOne": {
+    "message": "1 flyvende kommentar · klik for at skjule"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$ flyvende kommentarer · klik for at skjule",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Flyvende kommentarer er slået fra · klik for at vise"
+  },
+  "failCommentsDisabled": {
+    "message": "Kommentarer er slået fra på denne video"
+  },
+  "failQuotaExceeded": {
+    "message": "Dagens grænse for opslag på YouTube er nået"
+  },
+  "failSignedOut": {
+    "message": "Logget ud. Slå til for at logge ind igen"
+  },
+  "failNoChannel": {
+    "message": "Denne Google-konto har ingen YouTube-kanal"
+  },
+  "failFailed": {
+    "message": "Kunne ikke udgive på YouTube"
+  },
+  "updateNotice": {
+    "message": "Bullet Comments er blevet opdateret."
+  },
+  "reload": {
+    "message": "Genindlæs"
+  }
+}

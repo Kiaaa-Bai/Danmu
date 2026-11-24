@@ -1,0 +1,6 @@
+Bullet Comments mostra i commenti sopra i video di YouTube, facendoli volare sull'immagine nell'esatto secondo in cui sono stati scritti. Noti anche come danmaku (弹幕).
+
+• Invia un commento volante: scrivi sotto il player e premi Invio. Resta fissato al secondo corrente e appare a tutti quelli che usano Bullet Comments quando arrivano a quel momento, e in diretta a chi sta guardando ora.
+• I commenti di YouTube con timestamp, come «5:58 tipi di dati», volano sullo schermo al momento giusto.
+• Facoltativo: pubblica i tuoi commenti volanti anche su YouTube come commenti con timestamp. Disattivato per impostazione predefinita; richiede l'accesso con Google.
+• Regola colore, posizione, opacità, area di visualizzazione, velocità, dimensioni del testo e densità.

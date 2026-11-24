@@ -1,0 +1,6 @@
+Bullet Comments hiển thị bình luận ngay trên video YouTube, bay ngang khung hình đúng vào giây chúng được viết. Còn gọi là danmaku (弹幕), hay bình luận bay.
+
+• Gửi bình luận bay: nhập bên dưới trình phát rồi nhấn Enter. Bình luận được gắn với giây hiện tại và hiện ra với mọi người dùng Bullet Comments khi họ xem đến thời điểm đó, đồng thời hiện trực tiếp với những ai đang xem.
+• Các bình luận YouTube có mốc thời gian, như "5:58 kiểu dữ liệu", sẽ bay ngang đúng thời điểm của chúng.
+• Tùy chọn: đăng cả bình luận bay của bạn lên YouTube dưới dạng bình luận có mốc thời gian. Mặc định tắt; cần đăng nhập bằng Google.
+• Điều chỉnh màu, vị trí, độ mờ đục, khu vực hiển thị, tốc độ, cỡ chữ và mật độ.

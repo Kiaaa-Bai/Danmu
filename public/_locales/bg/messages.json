@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Коментари, които прелитат над видеоклиповете в YouTube точно в секундата, в която са написани."
+  },
+  "send": {
+    "message": "Изпращане"
+  },
+  "inputPlaceholder": {
+    "message": "Добавете летящ коментар…"
+  },
+  "styleTitle": {
+    "message": "Цвят и позиция на летящите коментари"
+  },
+  "settingsTitle": {
+    "message": "Настройки на летящите коментари"
+  },
+  "modeRow": {
+    "message": "Режим"
+  },
+  "colourRow": {
+    "message": "Цвят"
+  },
+  "opacityRow": {
+    "message": "Непрозрачност"
+  },
+  "areaRow": {
+    "message": "Област"
+  },
+  "speedRow": {
+    "message": "Скорост"
+  },
+  "fontSizeRow": {
+    "message": "Размер на шрифта"
+  },
+  "densityRow": {
+    "message": "Плътност"
+  },
+  "modeNormal": {
+    "message": "Нормално"
+  },
+  "modeNormalTitle": {
+    "message": "Прелита през екрана от дясно наляво"
+  },
+  "modeTop": {
+    "message": "Горе"
+  },
+  "modeTopTitle": {
+    "message": "Остава горе няколко секунди"
+  },
+  "modeBottom": {
+    "message": "Долу"
+  },
+  "modeBottomTitle": {
+    "message": "Остава долу няколко секунди"
+  },
+  "areaQuarter": {
+    "message": "Горната четвърт от плейъра"
+  },
+  "areaHalf": {
+    "message": "Горната половина от плейъра"
+  },
+  "areaThreeQuarters": {
+    "message": "Горните три четвърти от плейъра"
+  },
+  "areaWhole": {
+    "message": "Целият плейър"
+  },
+  "speedSlowest": {
+    "message": "Най-бавно"
+  },
+  "speedSlow": {
+    "message": "Бавно"
+  },
+  "speedNormal": {
+    "message": "Нормално"
+  },
+  "speedFast": {
+    "message": "Бързо"
+  },
+  "speedFastest": {
+    "message": "Най-бързо"
+  },
+  "densityFewer": {
+    "message": "По-малко"
+  },
+  "densityNormal": {
+    "message": "Нормално"
+  },
+  "densityMore": {
+    "message": "Повече"
+  },
+  "youtubeSwitch": {
+    "message": "Публикуване и в коментарите в YouTube"
+  },
+  "postingAs": {
+    "message": "Публикувате като $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Изход"
+  },
+  "toggleOff": {
+    "message": "Изкл."
+  },
+  "toggleTitleOne": {
+    "message": "1 летящ коментар · кликнете, за да го скриете"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$ летящи коментара · кликнете, за да ги скриете",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Летящите коментари са изключени · кликнете, за да ги покажете"
+  },
+  "failCommentsDisabled": {
+    "message": "Коментарите за този видеоклип са изключени"
+  },
+  "failQuotaExceeded": {
+    "message": "Достигнат е дневният лимит за публикуване в YouTube"
+  },
+  "failSignedOut": {
+    "message": "Излязохте от профила си. Включете, за да влезете отново"
+  },
+  "failNoChannel": {
+    "message": "Този профил в Google няма канал в YouTube"
+  },
+  "failFailed": {
+    "message": "Публикуването в YouTube не бе успешно"
+  },
+  "updateNotice": {
+    "message": "Разширението Bullet Comments беше актуализирано."
+  },
+  "reload": {
+    "message": "Презареждане"
+  }
+}

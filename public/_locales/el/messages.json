@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "Σχόλια που διασχίζουν τα βίντεο του YouTube ακριβώς στο δευτερόλεπτο που γράφτηκαν."
+  },
+  "send": {
+    "message": "Αποστολή"
+  },
+  "inputPlaceholder": {
+    "message": "Προσθέστε ένα ιπτάμενο σχόλιο…"
+  },
+  "styleTitle": {
+    "message": "Χρώμα και θέση ιπτάμενων σχολίων"
+  },
+  "settingsTitle": {
+    "message": "Ρυθμίσεις ιπτάμενων σχολίων"
+  },
+  "modeRow": {
+    "message": "Λειτουργία"
+  },
+  "colourRow": {
+    "message": "Χρώμα"
+  },
+  "opacityRow": {
+    "message": "Αδιαφάνεια"
+  },
+  "areaRow": {
+    "message": "Περιοχή"
+  },
+  "speedRow": {
+    "message": "Ταχύτητα"
+  },
+  "fontSizeRow": {
+    "message": "Μέγεθος κειμένου"
+  },
+  "densityRow": {
+    "message": "Πυκνότητα"
+  },
+  "modeNormal": {
+    "message": "Κανονική"
+  },
+  "modeNormalTitle": {
+    "message": "Διασχίζει την οθόνη από δεξιά προς τα αριστερά"
+  },
+  "modeTop": {
+    "message": "Πάνω"
+  },
+  "modeTopTitle": {
+    "message": "Μένει στο πάνω μέρος για λίγα δευτερόλεπτα"
+  },
+  "modeBottom": {
+    "message": "Κάτω"
+  },
+  "modeBottomTitle": {
+    "message": "Μένει στο κάτω μέρος για λίγα δευτερόλεπτα"
+  },
+  "areaQuarter": {
+    "message": "Το πάνω τέταρτο του προγράμματος αναπαραγωγής"
+  },
+  "areaHalf": {
+    "message": "Το πάνω μισό του προγράμματος αναπαραγωγής"
+  },
+  "areaThreeQuarters": {
+    "message": "Τα πάνω τρία τέταρτα του προγράμματος αναπαραγωγής"
+  },
+  "areaWhole": {
+    "message": "Ολόκληρο το πρόγραμμα αναπαραγωγής"
+  },
+  "speedSlowest": {
+    "message": "Ελάχιστη"
+  },
+  "speedSlow": {
+    "message": "Αργή"
+  },
+  "speedNormal": {
+    "message": "Κανονική"
+  },
+  "speedFast": {
+    "message": "Γρήγορη"
+  },
+  "speedFastest": {
+    "message": "Μέγιστη"
+  },
+  "densityFewer": {
+    "message": "Πιο λίγα"
+  },
+  "densityNormal": {
+    "message": "Κανονικά"
+  },
+  "densityMore": {
+    "message": "Πιο πολλά"
+  },
+  "youtubeSwitch": {
+    "message": "Δημοσίευση και στα σχόλια του YouTube"
+  },
+  "postingAs": {
+    "message": "Δημοσίευση ως $CHANNEL$ · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Αποσύνδεση"
+  },
+  "toggleOff": {
+    "message": "Κλειστό"
+  },
+  "toggleTitleOne": {
+    "message": "1 ιπτάμενο σχόλιο · κάντε κλικ για απόκρυψη"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$ ιπτάμενα σχόλια · κάντε κλικ για απόκρυψη",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "Τα ιπτάμενα σχόλια είναι απενεργοποιημένα · κάντε κλικ για εμφάνιση"
+  },
+  "failCommentsDisabled": {
+    "message": "Τα σχόλια είναι απενεργοποιημένα σε αυτό το βίντεο"
+  },
+  "failQuotaExceeded": {
+    "message": "Συμπληρώθηκε το σημερινό όριο δημοσιεύσεων στο YouTube"
+  },
+  "failSignedOut": {
+    "message": "Αποσυνδεθήκατε. Ενεργοποιήστε για να συνδεθείτε ξανά"
+  },
+  "failNoChannel": {
+    "message": "Αυτός ο λογαριασμός Google δεν έχει κανάλι στο YouTube"
+  },
+  "failFailed": {
+    "message": "Δεν ήταν δυνατή η δημοσίευση στο YouTube"
+  },
+  "updateNotice": {
+    "message": "Το Bullet Comments ενημερώθηκε."
+  },
+  "reload": {
+    "message": "Επαναφόρτωση"
+  }
+}

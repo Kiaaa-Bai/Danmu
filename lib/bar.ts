@@ -6,7 +6,7 @@ import {
   type Mode,
   type SendStyle,
 } from './settings';
-import { t, type MessageKey } from './i18n';
+import { t, uiDirection, uiLanguage, type MessageKey } from './i18n';
 import type { YouTubeState } from './messages';
 
 const MAX_LENGTH = 100;
@@ -58,8 +58,18 @@ function segmented<T>(options: SegOption<T>[], onPick: (value: T) => void) {
   };
 }
 
-/** A labelled slider with its current value shown on the right. */
-function slider(min: number, max: number, step: number, format: (v: number) => string, onInput: (v: number) => void) {
+/**
+ * A slider with its current value beside it. `labels`: every value it can show, kept invisibly in the same
+ * spot so the box is as wide as the longest one (speed labels differ a lot between languages).
+ */
+function slider(
+  min: number,
+  max: number,
+  step: number,
+  format: (v: number) => string,
+  onInput: (v: number) => void,
+  labels: string[] = [],
+) {
   const root = el('div', 'dm-slider');
   const input = el('input', 'dm-range');
   input.type = 'range';
@@ -67,8 +77,15 @@ function slider(min: number, max: number, step: number, format: (v: number) => s
   input.max = String(max);
   input.step = String(step);
   const value = el('span', 'dm-slider-value');
+  const text = el('span', 'dm-slider-text');
+  value.append(text);
+  for (const label of labels) {
+    const sizer = el('span', 'dm-slider-sizer', label);
+    sizer.setAttribute('aria-hidden', 'true');
+    value.append(sizer);
+  }
   input.addEventListener('input', () => {
-    value.textContent = format(Number(input.value));
+    text.textContent = format(Number(input.value));
     onInput(Number(input.value));
   });
   root.append(input, value);
@@ -76,7 +93,7 @@ function slider(min: number, max: number, step: number, format: (v: number) => s
     root,
     set(v: number) {
       input.value = String(v);
-      value.textContent = format(v);
+      text.textContent = format(v);
     },
   };
 }
@@ -206,7 +223,14 @@ export class Bar {
     AREA_STEPS.map((value, i) => ({ value, title: t(AREA_KEYS[i]!), icon: () => areaIcon(value) })),
     (area) => this.updateDisplay({ area }),
   );
-  private speedControl = slider(1, 5, 1, (v) => t(SPEED_KEYS[v - 1]!), (speed) => this.updateDisplay({ speed }));
+  private speedControl = slider(
+    1,
+    5,
+    1,
+    (v) => t(SPEED_KEYS[v - 1]!),
+    (speed) => this.updateDisplay({ speed }),
+    SPEED_KEYS.map((k) => t(k)),
+  );
   private sizeControl = slider(50, 200, 10, (v) => `${v}%`, (v) => this.updateDisplay({ fontScale: v / 100 }));
   private densityControl = segmented<Density>(
     [
@@ -223,6 +247,9 @@ export class Bar {
   private signOutButton = el('button', 'dm-yt-signout', t('signOut'));
 
   constructor(private handlers: BarHandlers) {
+    // Chrome's language: lets the browser hyphenate long labels and mirror the bar for Arabic, Hebrew, Persian.
+    this.root.lang = uiLanguage();
+    this.root.dir = uiDirection();
     for (const b of [this.toggle, this.styleButton, this.send, this.settingsButton]) b.type = 'button';
     this.styleButton.title = t('styleTitle');
     this.settingsButton.title = t('settingsTitle');

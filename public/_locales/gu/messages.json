@@ -1,0 +1,149 @@
+{
+  "extName": {
+    "message": "Bullet Comments"
+  },
+  "extDescription": {
+    "message": "YouTube વીડિયો પર ઊડતી ટિપ્પણીઓ, જે સેકન્ડે લખાઈ હતી તે જ સેકન્ડે."
+  },
+  "send": {
+    "message": "મોકલો"
+  },
+  "inputPlaceholder": {
+    "message": "ઊડતી ટિપ્પણી ઉમેરો…"
+  },
+  "styleTitle": {
+    "message": "ઊડતી ટિપ્પણીનો રંગ અને સ્થાન"
+  },
+  "settingsTitle": {
+    "message": "ઊડતી ટિપ્પણીના સેટિંગ"
+  },
+  "modeRow": {
+    "message": "મોડ"
+  },
+  "colourRow": {
+    "message": "રંગ"
+  },
+  "opacityRow": {
+    "message": "અપારદર્શકતા"
+  },
+  "areaRow": {
+    "message": "વિસ્તાર"
+  },
+  "speedRow": {
+    "message": "ઝડપ"
+  },
+  "fontSizeRow": {
+    "message": "ફૉન્ટનું કદ"
+  },
+  "densityRow": {
+    "message": "ઘનતા"
+  },
+  "modeNormal": {
+    "message": "સામાન્ય"
+  },
+  "modeNormalTitle": {
+    "message": "જમણેથી ડાબે ઊડીને પસાર થાય છે"
+  },
+  "modeTop": {
+    "message": "ઉપર"
+  },
+  "modeTopTitle": {
+    "message": "થોડી સેકન્ડ ઉપર રહે છે"
+  },
+  "modeBottom": {
+    "message": "નીચે"
+  },
+  "modeBottomTitle": {
+    "message": "થોડી સેકન્ડ નીચે રહે છે"
+  },
+  "areaQuarter": {
+    "message": "પ્લેયરનો ઉપરનો ચોથો ભાગ"
+  },
+  "areaHalf": {
+    "message": "પ્લેયરનો ઉપરનો અડધો ભાગ"
+  },
+  "areaThreeQuarters": {
+    "message": "પ્લેયરનો ઉપરનો પોણો ભાગ"
+  },
+  "areaWhole": {
+    "message": "આખું પ્લેયર"
+  },
+  "speedSlowest": {
+    "message": "સૌથી ધીમી"
+  },
+  "speedSlow": {
+    "message": "ધીમી"
+  },
+  "speedNormal": {
+    "message": "સામાન્ય"
+  },
+  "speedFast": {
+    "message": "ઝડપી"
+  },
+  "speedFastest": {
+    "message": "સૌથી ઝડપી"
+  },
+  "densityFewer": {
+    "message": "ઓછી"
+  },
+  "densityNormal": {
+    "message": "સામાન્ય"
+  },
+  "densityMore": {
+    "message": "વધુ"
+  },
+  "youtubeSwitch": {
+    "message": "YouTube ટિપ્પણીઓમાં પણ પોસ્ટ કરો"
+  },
+  "postingAs": {
+    "message": "$CHANNEL$ તરીકે પોસ્ટ કરી રહ્યાં છો · ",
+    "placeholders": {
+      "channel": {
+        "content": "$1",
+        "example": "Kia Bai"
+      }
+    }
+  },
+  "signOut": {
+    "message": "સાઇન આઉટ કરો"
+  },
+  "toggleOff": {
+    "message": "બંધ"
+  },
+  "toggleTitleOne": {
+    "message": "1 ઊડતી ટિપ્પણી · છુપાવવા માટે ક્લિક કરો"
+  },
+  "toggleTitleMany": {
+    "message": "$COUNT$ ઊડતી ટિપ્પણીઓ · છુપાવવા માટે ક્લિક કરો",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "267"
+      }
+    }
+  },
+  "toggleTitleOff": {
+    "message": "ઊડતી ટિપ્પણીઓ બંધ છે · બતાવવા માટે ક્લિક કરો"
+  },
+  "failCommentsDisabled": {
+    "message": "આ વીડિયો પર ટિપ્પણીઓ બંધ છે"
+  },
+  "failQuotaExceeded": {
+    "message": "આજની YouTube પર પોસ્ટ કરવાની મર્યાદા પૂરી થઈ ગઈ"
+  },
+  "failSignedOut": {
+    "message": "સાઇન આઉટ થઈ ગયા. ફરી સાઇન ઇન કરવા માટે ચાલુ કરો"
+  },
+  "failNoChannel": {
+    "message": "આ Google એકાઉન્ટમાં કોઈ YouTube ચૅનલ નથી"
+  },
+  "failFailed": {
+    "message": "YouTube પર પોસ્ટ કરી શકાયું નહીં"
+  },
+  "updateNotice": {
+    "message": "Bullet Comments અપડેટ થયું."
+  },
+  "reload": {
+    "message": "ફરી લોડ કરો"
+  }
+}

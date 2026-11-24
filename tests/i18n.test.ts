@@ -1,12 +1,29 @@
+import { readdirSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
 import { browser } from 'wxt/browser';
-import en from '@/public/_locales/en/messages.json';
-import zh from '@/public/_locales/zh_CN/messages.json';
 import { t } from '@/lib/i18n';
 
-type Locale = Record<string, { message: string; placeholders?: Record<string, { content: string }> }>;
-const EN = en as Locale;
-const ZH = zh as Locale;
+type Entry = { message: string; placeholders?: Record<string, { content: string }> };
+type Locale = Record<string, Entry>;
+
+const ROOT = join(__dirname, '..');
+const LOCALES_DIR = join(ROOT, 'public/_locales');
+const STORE_DIR = join(ROOT, 'docs/store-listing');
+
+/** The locale codes Chrome and the Web Store accept (developer.chrome.com, "Locales supported"). */
+const CHROME_LOCALES = new Set([
+  'ar', 'am', 'bg', 'bn', 'ca', 'cs', 'da', 'de', 'el', 'en', 'en_AU', 'en_GB', 'en_US', 'es', 'es_419', 'et',
+  'fa', 'fi', 'fil', 'fr', 'gu', 'he', 'hi', 'hr', 'hu', 'id', 'it', 'ja', 'kn', 'ko', 'lt', 'lv', 'ml', 'mr',
+  'ms', 'nl', 'no', 'pl', 'pt_BR', 'pt_PT', 'ro', 'ru', 'sk', 'sl', 'sr', 'sv', 'sw', 'ta', 'te', 'th', 'tr',
+  'uk', 'vi', 'zh_CN', 'zh_TW',
+]);
+/** Kia, 2026-11-24: every language Chrome supports. English variants share `en`. */
+const EXPECTED = [...CHROME_LOCALES].filter((l) => !['en_AU', 'en_GB', 'en_US'].includes(l)).sort();
+
+const locales = readdirSync(LOCALES_DIR).sort();
+const read = (l: string): Locale => JSON.parse(readFileSync(join(LOCALES_DIR, l, 'messages.json'), 'utf8'));
+const EN = read('en');
 
 /** $NAME$ markers used inside a message. */
 function markers(message: string): string[] {
@@ -20,37 +37,47 @@ afterEach(() => {
 });
 
 describe('locale files', () => {
-  it('has every English message in Chinese and nothing extra', () => {
-    expect(Object.keys(ZH).sort()).toEqual(Object.keys(EN).sort());
+  it('covers every language Chrome supports, and only those', () => {
+    expect(locales).toEqual(EXPECTED);
   });
 
-  it('has no empty message in either language', () => {
-    for (const locale of [EN, ZH]) {
-      for (const [key, value] of Object.entries(locale)) expect(value.message.trim(), key).not.toBe('');
-    }
+  it.each(locales)('%s has exactly the English keys, none empty', (l) => {
+    const loc = read(l);
+    expect(Object.keys(loc).sort()).toEqual(Object.keys(EN).sort());
+    for (const [key, value] of Object.entries(loc)) expect(value.message.trim(), `${l}.${key}`).not.toBe('');
   });
 
-  it('uses the same placeholders in both languages, each one defined', () => {
+  it.each(locales)('%s uses the same placeholders as English, each one defined as $1', (l) => {
+    const loc = read(l);
     for (const key of Object.keys(EN)) {
-      for (const locale of [EN, ZH]) {
-        const used = markers(locale[key]!.message);
-        const defined = Object.keys(locale[key]!.placeholders ?? {}).sort();
-        expect(used, key).toEqual(defined);
-      }
-      expect(markers(ZH[key]!.message), key).toEqual(markers(EN[key]!.message));
+      const entry = loc[key]!;
+      expect(markers(entry.message), `${l}.${key}`).toEqual(markers(EN[key]!.message));
+      const defined = Object.keys(entry.placeholders ?? {}).sort();
+      expect(defined, `${l}.${key}`).toEqual(markers(EN[key]!.message));
+      for (const p of Object.values(entry.placeholders ?? {})) expect(p.content).toBe('$1');
     }
   });
 
-  it('names the extension "Bullet Comments 弹幕" in Chinese and keeps both descriptions within the store\'s 132 characters', () => {
+  it.each(locales)('%s keeps the brand name and a store summary of at most 132 characters', (l) => {
+    const loc = read(l);
+    expect(loc.extName!.message.startsWith('Bullet Comments'), l).toBe(true);
+    expect(loc.extDescription!.message.length, l).toBeLessThanOrEqual(132);
+  });
+
+  it('names the extension "Bullet Comments 弹幕" in Simplified Chinese', () => {
     expect(EN.extName!.message).toBe('Bullet Comments');
-    expect(ZH.extName!.message).toBe('Bullet Comments 弹幕');
-    expect(EN.extDescription!.message.length).toBeLessThanOrEqual(132);
-    expect(ZH.extDescription!.message.length).toBeLessThanOrEqual(132);
+    expect(read('zh_CN').extName!.message).toBe('Bullet Comments 弹幕');
+  });
+
+  it.each(locales)('%s has a store description that keeps the name Bullet Comments', (l) => {
+    const text = readFileSync(join(STORE_DIR, `${l}.txt`), 'utf8');
+    expect(text.trim().length, l).toBeGreaterThan(100);
+    expect(text, l).toContain('Bullet Comments');
   });
 });
 
 describe('t', () => {
-  it('uses Chrome\'s translation when there is one', () => {
+  it("uses Chrome's translation when there is one", () => {
     fake.i18n = { getMessage: (key) => (key === 'send' ? '发送' : '') };
     expect(t('send')).toBe('发送');
   });
