@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "刷新"
+  },
+  "commentsPaused": {
+    "message": "YouTube 评论弹幕今天的额度已用完，明天恢复"
   }
 }

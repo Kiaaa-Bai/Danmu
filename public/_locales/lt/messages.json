@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "Perkrauti"
+  },
+  "commentsPaused": {
+    "message": "YouTube komentarai sustabdyti iki rytojaus: pasiektas šiandienos limitas"
   }
 }

@@ -64,12 +64,17 @@ export async function fetchChannel(token: string): Promise<{ id: string; title: 
 const NO_CHANNEL = new Set(['ineligibleAccount', 'youtubeSignupRequired', 'channelNotFound']);
 const OUT_OF_QUOTA = new Set(['quotaExceeded', 'dailyLimitExceeded']);
 
+/** The project's daily YouTube quota (10,000 units, reset at midnight Pacific) is used up. */
+export function isOutOfQuota(err: unknown): boolean {
+  return err instanceof YouTubeApiError && OUT_OF_QUOTA.has(err.reason);
+}
+
 /** Which of the reasons the panel can explain a failed post comes down to. */
 export function failureFor(err: unknown): PostFailure {
   if (!(err instanceof YouTubeApiError)) return 'failed';
   if (err.status === 401) return 'signedOut';
   if (err.reason === 'commentsDisabled') return 'commentsDisabled';
-  if (OUT_OF_QUOTA.has(err.reason)) return 'quotaExceeded';
+  if (isOutOfQuota(err)) return 'quotaExceeded';
   if (NO_CHANNEL.has(err.reason)) return 'noChannel';
   return 'failed';
 }
@@ -82,7 +87,10 @@ export async function fetchDurationSec(videoId: string, key: string): Promise<nu
   return parseIsoDuration(iso);
 }
 
-/** Top-level comments, most relevant first, up to 100 per page. Comments turned off → []. */
+/**
+ * Top-level comments, most relevant first, up to 100 per page. Comments turned off → []. A page that fails
+ * after the first keeps the pages already read (1 quota unit each) instead of throwing them away.
+ */
 export async function fetchComments(videoId: string, key: string, maxPages = 5): Promise<Comment[]> {
   const comments: Comment[] = [];
   let pageToken: string | undefined;
@@ -103,7 +111,9 @@ export async function fetchComments(videoId: string, key: string, maxPages = 5):
       );
     } catch (err) {
       if (err instanceof YouTubeApiError && err.reason === 'commentsDisabled') return comments;
-      throw err;
+      if (page === 0) throw err;
+      console.warn('[danmu] stopped reading comments after page', page, err);
+      return comments;
     }
     for (const thread of body.items ?? []) {
       const top = thread.snippet.topLevelComment;

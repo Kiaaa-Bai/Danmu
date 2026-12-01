@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "Načíst znovu"
+  },
+  "commentsPaused": {
+    "message": "Komentáře z YouTube jsou pozastaveny do zítřka: dnešní limit byl vyčerpán"
   }
 }

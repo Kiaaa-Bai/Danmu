@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "Muat semula"
+  },
+  "commentsPaused": {
+    "message": "Ulasan YouTube dijeda sehingga esok: had hari ini telah dicapai"
   }
 }

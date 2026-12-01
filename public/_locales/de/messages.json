@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "Neu laden"
+  },
+  "commentsPaused": {
+    "message": "YouTube-Kommentare pausieren bis morgen: Tageslimit erreicht"
   }
 }

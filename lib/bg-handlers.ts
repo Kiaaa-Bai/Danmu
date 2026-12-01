@@ -1,4 +1,4 @@
-import type { PostResult, SignInResult } from './messages';
+import type { PostFailure, PostResult, SignInResult } from './messages';
 import { failureFor } from './youtube-api';
 import { signInToken, validToken, type TokenDeps } from './youtube-auth';
 
@@ -19,6 +19,14 @@ export function createHandlers(deps: BgDeps) {
     await deps.tokens.save(null);
   };
 
+  /** A YouTube call failed: the reason the panel shows. A rejected token is forgotten. */
+  async function failure(err: unknown): Promise<PostFailure> {
+    const reason = failureFor(err);
+    if (reason === 'signedOut') await forget();
+    if (reason === 'failed') console.warn('[danmu] YouTube call failed', err);
+    return reason;
+  }
+
   async function signIn(): Promise<SignInResult> {
     const t = await signInToken(deps.tokens);
     if (!t) return { ok: false, reason: 'cancelled' };
@@ -26,39 +34,42 @@ export function createHandlers(deps: BgDeps) {
     try {
       ch = await deps.fetchChannel(t.token);
     } catch (err) {
-      console.warn('[danmu] channel lookup failed', err);
-      return { ok: false, reason: 'failed' };
+      return { ok: false, reason: (await failure(err)) === 'quotaExceeded' ? 'quotaExceeded' : 'failed' };
     }
     if (!ch) {
       await forget();
       return { ok: false, reason: 'noChannel' };
     }
+    await deps.tokens.save({ ...t, channelId: ch.id });
     await deps.channel.save(ch.id);
     return { ok: true, channelTitle: ch.title };
   }
 
   async function post(videoId: string, text: string): Promise<PostResult> {
     if (!(await deps.postingOn())) return { ok: false, reason: 'off' };
-    const before = (await deps.tokens.load())?.token;
-    const token = await validToken(deps.tokens);
-    if (!token) return { ok: false, reason: 'signedOut' };
-    if (token !== before) {
+    const t = await validToken(deps.tokens);
+    if (!t) return { ok: false, reason: 'signedOut' };
+    const expected = await deps.channel.load();
+    if (!expected || t.channelId !== expected) {
       // A silent renewal can come back as whichever Google account the browser prefers. Post only as the
-      // channel the person picked; anything else counts as signed out.
-      const [ch, expected] = await Promise.all([deps.fetchChannel(token).catch(() => undefined), deps.channel.load()]);
-      if (ch === undefined) return { ok: false, reason: 'failed' };
+      // channel the person picked; anything else counts as signed out. Until the check passes the token
+      // stays unchecked, so a check that failed runs again on the next post.
+      let ch: { id: string; title: string } | null;
+      try {
+        ch = await deps.fetchChannel(t.token);
+      } catch (err) {
+        return { ok: false, reason: await failure(err) };
+      }
       if (!ch || ch.id !== expected) {
         await forget();
         return { ok: false, reason: 'signedOut' };
       }
+      await deps.tokens.save({ ...t, channelId: ch.id });
     }
     try {
-      return { ok: true, commentId: await deps.postComment(token, videoId, text) };
+      return { ok: true, commentId: await deps.postComment(t.token, videoId, text) };
     } catch (err) {
-      const reason = failureFor(err);
-      if (reason === 'signedOut') await forget();
-      if (reason === 'failed') console.warn('[danmu] post failed', err);
-      return { ok: false, reason };
+      return { ok: false, reason: await failure(err) };
     }
   }
 

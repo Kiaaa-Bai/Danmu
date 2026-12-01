@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "Muat ulang"
+  },
+  "commentsPaused": {
+    "message": "Komentar YouTube dijeda sampai besok: batas hari ini sudah tercapai"
   }
 }

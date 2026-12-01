@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "Vernieuwen"
+  },
+  "commentsPaused": {
+    "message": "YouTube-reacties zijn gepauzeerd tot morgen: daglimiet bereikt"
   }
 }

@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "Yenile"
+  },
+  "commentsPaused": {
+    "message": "YouTube yorumları yarına kadar duraklatıldı: bugünkü sınıra ulaşıldı"
   }
 }

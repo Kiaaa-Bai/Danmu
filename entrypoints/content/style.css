@@ -439,3 +439,13 @@ html[dark] .dm-icon-btn:hover {
   opacity: 0;
   pointer-events: none;
 }
+
+/* A line at the top of the gear panel (YouTube comments paused until tomorrow). */
+.dm-panel-note {
+  font-size: 12px;
+  color: #aaa;
+}
+
+.dm-panel-note:empty {
+  display: none;
+}

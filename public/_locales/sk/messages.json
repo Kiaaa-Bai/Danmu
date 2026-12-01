@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "Obnoviť"
+  },
+  "commentsPaused": {
+    "message": "Komentáre z YouTube sú pozastavené do zajtra: dnešný limit bol dosiahnutý"
   }
 }

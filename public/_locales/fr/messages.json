@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "Actualiser"
+  },
+  "commentsPaused": {
+    "message": "Commentaires YouTube en pause jusqu'à demain : limite du jour atteinte"
   }
 }

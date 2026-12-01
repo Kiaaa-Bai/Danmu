@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "ዳግም ጫን"
+  },
+  "commentsPaused": {
+    "message": "የYouTube አስተያየቶች እስከ ነገ ቆመዋል፤ የዛሬው ገደብ ተደርሷል"
   }
 }

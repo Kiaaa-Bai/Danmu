@@ -1,9 +1,11 @@
 import { Bar } from './bar';
 import { runCleanups } from './cleanup';
 import { loadCommentDanmu } from './comments';
-import { isLinkedComment } from './linked';
+import { t } from './i18n';
+import { isLinkedComment, type LinkedDanmu } from './linked';
 import type { PostResult, SignInResult } from './messages';
 import { FIXED_DURATION, Overlay } from './overlay';
+import { currentVideoId, findBelowPlayer, isAdShowing } from './page';
 import { ask, postDanmu, YouTubeSwitch } from './post-to-youtube';
 import {
   displaySetting,
@@ -18,6 +20,8 @@ import { RESET_LOOKBACK, Timeline } from './timeline';
 const BAR_UPDATE_MS = 250;
 /** Seconds: a live danmu from another viewer shows at once if it was sent this close to our playback time. */
 const LIVE_WINDOW = 3;
+/** If YouTube's spot under the player hasn't shown up after this long, the bar floats inside the player. */
+const BELOW_GRACE_MS = 3000;
 
 function waitFor<T>(find: () => T | null, isStopped: () => boolean): Promise<T | null> {
   return new Promise((resolve) => {
@@ -59,6 +63,8 @@ export function startSession(videoId: string): () => void {
     /** Own danmaku already shown on send; timeline.tick would hand them out a second time. */
     const shownOnSend = new Set<string>();
     let inAd = false;
+    /** The video's real length from the API, 0 until known (helps tell an ad from the video). */
+    let realDuration = 0;
     /** The video's own time, frozen while an ad plays (the ad has its own currentTime). */
     let contentTime = video.currentTime;
     /** Clears the screen and refills it with the danmaku that should be mid-flight right now. */
@@ -92,13 +98,30 @@ export function startSession(videoId: string): () => void {
       },
     );
     /** YouTube comments that are copies of danmu sent through the extension: shown once, as the danmu. */
-    const linked = new Set<string>();
-    const link = (commentId: string) => {
-      linked.add(commentId);
+    const linked = new Map<string, LinkedDanmu>();
+    const link = (commentId: string, from: LinkedDanmu) => {
+      linked.set(commentId, { t: from.t, text: from.text });
       if (timeline.removeWhere((x) => isLinkedComment(x, linked)) > 0) updateCount();
+    };
+    /** Timestamped YouTube comments, fetched once danmaku are on (not on every video for viewers who keep them off). */
+    let commentsRequested = false;
+    const loadComments = () => {
+      if (commentsRequested) return;
+      commentsRequested = true;
+      void loadCommentDanmu(videoId, import.meta.env.WXT_YOUTUBE_API_KEY).then((r) => {
+        if (stopped) return;
+        realDuration = r.durationSec;
+        bar.setNote(r.paused ? t('commentsPaused') : null);
+        timeline.add(r.items.filter((x) => !isLinkedComment(x, linked)));
+        updateCount();
+        resync();
+      });
     };
     const bar = new Bar({
       async onSend(text) {
+        // YouTube moved to another video and the switch to its session hasn't happened yet: don't stamp this
+        // danmu (or its YouTube copy) on the old video. The bar puts the text back; the new session takes it.
+        if (currentVideoId() !== videoId) throw new Error('[danmu] the page is on another video now');
         const d: Danmu = { id: newDanmuId(), videoId, t: contentTime, text, source: 'user', ...style };
         ownIds.add(d.id);
         timeline.add([d]);
@@ -120,7 +143,7 @@ export function startSession(videoId: string): () => void {
           void postDanmu(d, {
             send: (r) => ask<PostResult>(r),
             link: setCommentLink,
-            onLinked: link,
+            onLinked: (commentId) => link(commentId, d),
             isStopped: () => stopped,
           }).then((r) => {
             if (!r.ok && !stopped) yt.fail(r.reason);
@@ -131,6 +154,7 @@ export function startSession(videoId: string): () => void {
         enabled = on;
         overlay.setVisible(on && !inAd);
         void enabledSetting.setValue(on);
+        if (on) loadComments();
       },
       onStyle(next) {
         style = next;
@@ -163,7 +187,7 @@ export function startSession(videoId: string): () => void {
     cleanups.push(
       subscribeDanmu(videoId, (items, initial) => {
         const fresh = timeline.add(items);
-        for (const d of items) if (d.ytCommentId) link(d.ytCommentId);
+        for (const d of items) if (d.ytCommentId) link(d.ytCommentId, d);
         updateCount();
         if (initial) return resync();
         // Someone else just sent one a moment behind us: show it now instead of on the next rewatch.
@@ -177,12 +201,7 @@ export function startSession(videoId: string): () => void {
       }),
     );
     // Feature 2: timestamped YouTube comments, fetched for this viewer and never stored.
-    void loadCommentDanmu(videoId, import.meta.env.WXT_YOUTUBE_API_KEY).then((items) => {
-      if (stopped) return;
-      timeline.add(items.filter((x) => !isLinkedComment(x, linked)));
-      updateCount();
-      resync();
-    });
+    if (enabled) loadComments();
 
     const onPause = () => overlay.pause();
     const onPlay = () => overlay.resume();
@@ -203,9 +222,10 @@ export function startSession(videoId: string): () => void {
 
     timeline.reset(video.currentTime);
     let lastBarUpdate = 0;
+    let belowMissingSince = 0;
     let raf = 0;
     const frame = () => {
-      const adShowing = player.classList.contains('ad-showing');
+      const adShowing = isAdShowing(player, video, realDuration);
       if (adShowing && !inAd) {
         inAd = true;
         overlay.setVisible(false);
@@ -227,10 +247,14 @@ export function startSession(videoId: string): () => void {
       const now = performance.now();
       if (now - lastBarUpdate > BAR_UPDATE_MS) {
         lastBarUpdate = now;
-        // Fullscreen: the bar moves into the player, floating just above YouTube's controls.
+        // Fullscreen: the bar moves into the player, floating just above YouTube's controls. It floats there
+        // too if YouTube's page no longer has the spot under the player (a redesign), so it never just vanishes.
         const fullscreen = document.fullscreenElement?.contains(player) ?? false;
-        if (!bar.isMounted || bar.inPlayer !== fullscreen) bar.mount(fullscreen ? player : undefined);
-        if (fullscreen) {
+        if (findBelowPlayer()) belowMissingSince = 0;
+        else if (!belowMissingSince) belowMissingSince = now;
+        const inPlayer = fullscreen || (belowMissingSince > 0 && now - belowMissingSince > BELOW_GRACE_MS);
+        if (!bar.isMounted || bar.inPlayer !== inPlayer) bar.mount(inPlayer ? player : undefined);
+        if (inPlayer) {
           const controls = player.querySelector<HTMLElement>('.ytp-chrome-bottom');
           bar.setBottomOffset((controls?.offsetHeight ?? 60) + 12);
         }

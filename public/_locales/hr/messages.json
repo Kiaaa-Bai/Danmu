@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "Osvježi"
+  },
+  "commentsPaused": {
+    "message": "Komentari s YouTubea pauzirani su do sutra: dosegnuto je današnje ograničenje"
   }
 }

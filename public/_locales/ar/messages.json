@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "إعادة تحميل"
+  },
+  "commentsPaused": {
+    "message": "تعليقات YouTube متوقفة حتى الغد: تم بلوغ الحد اليومي"
   }
 }

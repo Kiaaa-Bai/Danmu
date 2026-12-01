@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "새로고침"
+  },
+  "commentsPaused": {
+    "message": "YouTube 댓글은 내일까지 일시 중지됩니다: 오늘의 한도에 도달했습니다"
   }
 }

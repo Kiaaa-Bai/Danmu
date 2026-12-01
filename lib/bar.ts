@@ -8,6 +8,7 @@ import {
 } from './settings';
 import { t, uiDirection, uiLanguage, type MessageKey } from './i18n';
 import type { YouTubeState } from './messages';
+import { findBelowPlayer } from './page';
 
 const MAX_LENGTH = 100;
 const SEND_COOLDOWN_MS = 2000;
@@ -245,6 +246,8 @@ export class Bar {
   private youtubeOn = false;
   private youtubeStatus = el('div', 'dm-yt-status');
   private signOutButton = el('button', 'dm-yt-signout', t('signOut'));
+  /** A line at the top of the gear panel, e.g. YouTube comments paused until the quota resets. */
+  private note = el('div', 'dm-panel-note');
 
   constructor(private handlers: BarHandlers) {
     // Chrome's language: lets the browser hyphenate long labels and mirror the bar for Arabic, Hebrew, Persian.
@@ -273,6 +276,7 @@ export class Bar {
 
     // Display settings, as in Bilibili's 弹幕设置.
     this.displayPanel.append(
+      this.note,
       row(t('opacityRow'), this.opacityControl.root),
       row(t('areaRow'), this.areaControl.root),
       row(t('speedRow'), this.speedControl.root),
@@ -358,7 +362,7 @@ export class Bar {
       player.append(this.root);
       return true;
     }
-    const below = document.querySelector('ytd-watch-flexy #below');
+    const below = findBelowPlayer();
     if (!below) return false;
     this.root.classList.remove('dm-bar-fs');
     below.prepend(this.root);
@@ -434,6 +438,10 @@ export class Bar {
     this.speedControl.set(settings.speed);
     this.sizeControl.set(Math.round(settings.fontScale * 100));
     this.densityControl.set(settings.density);
+  }
+
+  setNote(text: string | null): void {
+    this.note.textContent = text ?? '';
   }
 
   setCount(total: number): void {

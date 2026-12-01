@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "再読み込み"
+  },
+  "commentsPaused": {
+    "message": "YouTube のコメントは明日まで停止中です（本日の上限に達しました）"
   }
 }

@@ -1,10 +1,11 @@
 import { describe, expect, it, vi } from 'vitest';
 import { createHandlers, type BgDeps } from '@/lib/bg-handlers';
+import { YouTubeApiError } from '@/lib/youtube-api';
 import type { StoredToken } from '@/lib/youtube-auth';
 
 const NOW = 10_000_000;
 const REDIRECT = 'https://x.chromiumapp.org/';
-const FRESH: StoredToken = { token: 'fresh', expiresAt: NOW + 3_600_000 };
+const FRESH: StoredToken = { token: 'fresh', expiresAt: NOW + 3_600_000, channelId: 'UC_kia' };
 const EXPIRED: StoredToken = { token: 'old', expiresAt: NOW - 1 };
 
 function deps(over: { token?: StoredToken | null; channelId?: string | null; on?: boolean; renewTo?: string } = {}) {
@@ -66,6 +67,39 @@ describe('post', () => {
     expect(token()).toBeNull();
   });
 
+  it('checks the channel again on the next post when the check failed (it never posts unchecked)', async () => {
+    const { d, h } = deps({ token: EXPIRED, renewTo: 'renewed' });
+    d.fetchChannel.mockRejectedValueOnce(new TypeError('Failed to fetch'));
+    await expect(h.post('vid12345678', '6:09 hi')).resolves.toEqual({ ok: false, reason: 'failed' });
+    // The renewed token is still stored, unchecked. Next time it turns out to be someone else's channel.
+    d.fetchChannel.mockResolvedValueOnce({ id: 'UC_someone_else', title: 'Someone' });
+    await expect(h.post('vid12345678', '6:09 hi')).resolves.toEqual({ ok: false, reason: 'signedOut' });
+    expect(d.postComment).not.toHaveBeenCalled();
+  });
+
+  it('remembers a checked token, so the next post skips the lookup', async () => {
+    const { d, h, token } = deps({ token: EXPIRED, renewTo: 'renewed' });
+    await h.post('vid12345678', '6:09 hi');
+    expect(token()).toMatchObject({ token: 'renewed', channelId: 'UC_kia' });
+    d.fetchChannel.mockClear();
+    await h.post('vid12345678', '6:10 again');
+    expect(d.fetchChannel).not.toHaveBeenCalled();
+    expect(d.postComment).toHaveBeenLastCalledWith('renewed', 'vid12345678', '6:10 again');
+  });
+
+  it('checks a stored token that belongs to another channel', async () => {
+    const { d, h } = deps({ token: { ...FRESH, channelId: 'UC_someone_else' } });
+    d.fetchChannel.mockResolvedValue({ id: 'UC_someone_else', title: 'Someone' });
+    await expect(h.post('vid12345678', '6:09 hi')).resolves.toEqual({ ok: false, reason: 'signedOut' });
+    expect(d.postComment).not.toHaveBeenCalled();
+  });
+
+  it('says the daily limit is reached when the channel lookup runs out of quota', async () => {
+    const { d, h } = deps({ token: EXPIRED, renewTo: 'renewed' });
+    d.fetchChannel.mockRejectedValue(new YouTubeApiError('quotaExceeded', 'quota', 403));
+    await expect(h.post('vid12345678', '6:09 hi')).resolves.toEqual({ ok: false, reason: 'quotaExceeded' });
+  });
+
   it('is signed out when the token cannot be renewed', async () => {
     const { d, h } = deps({ token: EXPIRED });
     await expect(h.post('vid12345678', '6:09 hi')).resolves.toEqual({ ok: false, reason: 'signedOut' });
@@ -78,6 +112,21 @@ describe('signIn', () => {
     const { h, channelId } = deps({ token: null, channelId: null, renewTo: 'new' });
     await expect(h.signIn()).resolves.toEqual({ ok: true, channelTitle: 'Kia Bai' });
     expect(channelId()).toBe('UC_kia');
+  });
+
+  it('keeps the channel with the token, so the first post needs no lookup', async () => {
+    const { d, h, token } = deps({ token: null, channelId: null, renewTo: 'new' });
+    await h.signIn();
+    expect(token()).toMatchObject({ token: 'new', channelId: 'UC_kia' });
+    d.fetchChannel.mockClear();
+    await expect(h.post('vid12345678', '6:09 hi')).resolves.toMatchObject({ ok: true });
+    expect(d.fetchChannel).not.toHaveBeenCalled();
+  });
+
+  it('says the daily limit is reached when sign-in runs out of quota', async () => {
+    const { d, h } = deps({ token: null, channelId: null, renewTo: 'new' });
+    d.fetchChannel.mockRejectedValue(new YouTubeApiError('quotaExceeded', 'quota', 403));
+    await expect(h.signIn()).resolves.toEqual({ ok: false, reason: 'quotaExceeded' });
   });
 
   it('clears the token for an account with no channel', async () => {

@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "Pakia upya"
+  },
+  "commentsPaused": {
+    "message": "Maoni ya YouTube yamesitishwa hadi kesho: kikomo cha leo kimefikiwa"
   }
 }

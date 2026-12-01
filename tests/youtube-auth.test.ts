@@ -54,13 +54,13 @@ describe('parseAuthRedirect', () => {
 describe('validToken', () => {
   it('uses a stored token with more than 60 s left, without launching', async () => {
     const d = deps({ token: 'fresh', expiresAt: NOW + 61_000 }, async () => undefined);
-    await expect(validToken(d)).resolves.toBe('fresh');
+    await expect(validToken(d)).resolves.toMatchObject({ token: 'fresh' });
     expect(d.launch).not.toHaveBeenCalled();
   });
 
   it('renews silently when expired and saves the new token', async () => {
     const d = deps({ token: 'old', expiresAt: NOW + 59_000 }, async () => `${REDIRECT}#access_token=new&expires_in=3600`);
-    await expect(validToken(d)).resolves.toBe('new');
+    await expect(validToken(d)).resolves.toEqual({ token: 'new', expiresAt: NOW + 3_600_000 });
     const [url, interactive] = (d.launch as ReturnType<typeof vi.fn>).mock.calls[0]!;
     expect(new URL(url).searchParams.get('prompt')).toBe('none');
     expect(interactive).toBe(false);

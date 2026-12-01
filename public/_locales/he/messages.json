@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "טעינה מחדש"
+  },
+  "commentsPaused": {
+    "message": "התגובות מ-YouTube מושהות עד מחר: המגבלה היומית הושגה"
   }
 }

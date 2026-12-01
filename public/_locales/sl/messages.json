@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "Znova naloži"
+  },
+  "commentsPaused": {
+    "message": "Komentarji iz storitve YouTube so ustavljeni do jutri: dosežena je današnja omejitev"
   }
 }

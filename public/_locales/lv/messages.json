@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "Pārlādēt"
+  },
+  "commentsPaused": {
+    "message": "YouTube komentāri ir apturēti līdz rītdienai: šodienas limits ir sasniegts"
   }
 }

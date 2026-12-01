@@ -5,7 +5,9 @@ export type PostFailure = 'commentsDisabled' | 'quotaExceeded' | 'signedOut' | '
 
 export type BgRequest = { type: 'signIn' } | { type: 'signOut' } | { type: 'post'; videoId: string; text: string };
 
-export type SignInResult = { ok: true; channelTitle: string } | { ok: false; reason: 'cancelled' | 'noChannel' | 'failed' };
+export type SignInResult =
+  | { ok: true; channelTitle: string }
+  | { ok: false; reason: 'cancelled' | 'noChannel' | 'quotaExceeded' | 'failed' };
 
 /** `off`: the switch is off in storage (turned off in another tab), so nothing was posted. */
 export type PostResult = { ok: true; commentId: string } | { ok: false; reason: PostFailure | 'off' };

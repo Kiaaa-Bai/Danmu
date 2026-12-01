@@ -2,8 +2,11 @@
 
 export const YT_SCOPE = 'https://www.googleapis.com/auth/youtube.force-ssl';
 
-/** An access token and when it stops working (ms since epoch). Google gives no refresh token in this flow. */
-export type StoredToken = { token: string; expiresAt: number };
+/**
+ * An access token and when it stops working (ms since epoch). Google gives no refresh token in this flow.
+ * `channelId` is set once the token has been checked to post as the channel the person picked.
+ */
+export type StoredToken = { token: string; expiresAt: number; channelId?: string };
 
 /** Treat a token as expired this long before Google does, so a post never starts with a dying token. */
 const EXPIRY_MARGIN_MS = 60_000;
@@ -45,13 +48,16 @@ async function launchFor(deps: TokenDeps, interactive: boolean): Promise<StoredT
   }
 }
 
-/** A token that works now: the stored one, or a silent renewal. Null means the person must sign in again. */
-export async function validToken(deps: TokenDeps): Promise<string | null> {
+/**
+ * A token that works now: the stored one, or a silent renewal (saved without a `channelId`: not checked yet).
+ * Null means the person must sign in again.
+ */
+export async function validToken(deps: TokenDeps): Promise<StoredToken | null> {
   const stored = await deps.load();
-  if (stored && stored.expiresAt - EXPIRY_MARGIN_MS > deps.now()) return stored.token;
+  if (stored && stored.expiresAt - EXPIRY_MARGIN_MS > deps.now()) return stored;
   const renewed = await launchFor(deps, false);
   await deps.save(renewed);
-  return renewed?.token ?? null;
+  return renewed;
 }
 
 /** Opens the account picker. Null when the person closes it or says no. */

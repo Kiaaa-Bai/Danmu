@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "Reîncarcă"
+  },
+  "commentsPaused": {
+    "message": "Comentariile YouTube sunt în pauză până mâine: limita de azi a fost atinsă"
   }
 }

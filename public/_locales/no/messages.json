@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "Oppdater"
+  },
+  "commentsPaused": {
+    "message": "YouTube-kommentarer er satt på pause til i morgen: dagens grense er nådd"
   }
 }

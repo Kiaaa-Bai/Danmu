@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "Recarrega"
+  },
+  "commentsPaused": {
+    "message": "Els comentaris de YouTube estan en pausa fins demà: s'ha arribat al límit d'avui"
   }
 }

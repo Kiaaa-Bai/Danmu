@@ -1,5 +1,6 @@
 import { collection, doc, onSnapshot, query, serverTimestamp, setDoc, updateDoc, where } from 'firebase/firestore';
 import { db } from './firebase';
+import { keepListening } from './keep-listening';
 import type { Mode } from './settings';
 
 export type Danmu = {
@@ -16,32 +17,36 @@ export type Danmu = {
 /**
  * Live listener for one video's danmaku. `initial` is true for the first batch only. Modified docs come
  * through too, because `ytCommentId` is added after the YouTube post; callers ignore ids they already have.
+ * After an error it listens again by itself (the new listener's first batch repeats what is known).
  */
 export function subscribeDanmu(videoId: string, onAdded: (items: Danmu[], initial: boolean) => void): () => void {
   let initial = true;
-  return onSnapshot(
-    query(collection(db, 'danmu'), where('videoId', '==', videoId)),
-    (snap) => {
-      const added = snap
-        .docChanges()
-        .filter((c) => c.type !== 'removed')
-        .map((c) => {
-          const d = c.doc.data();
-          return {
-            id: c.doc.id,
-            videoId: d.videoId,
-            t: d.t,
-            text: d.text,
-            source: d.source,
-            color: d.color,
-            mode: d.mode,
-            ytCommentId: d.ytCommentId,
-          } as Danmu;
-        });
-      onAdded(added, initial);
-      initial = false;
-    },
-    (err) => console.error('[danmu] listener failed', err),
+  return keepListening(({ ok, error }) =>
+    onSnapshot(
+      query(collection(db, 'danmu'), where('videoId', '==', videoId)),
+      (snap) => {
+        ok();
+        const added = snap
+          .docChanges()
+          .filter((c) => c.type !== 'removed')
+          .map((c) => {
+            const d = c.doc.data();
+            return {
+              id: c.doc.id,
+              videoId: d.videoId,
+              t: d.t,
+              text: d.text,
+              source: d.source,
+              color: d.color,
+              mode: d.mode,
+              ytCommentId: d.ytCommentId,
+            } as Danmu;
+          });
+        onAdded(added, initial);
+        initial = false;
+      },
+      error,
+    ),
   );
 }
 

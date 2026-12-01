@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "Újratöltés"
+  },
+  "commentsPaused": {
+    "message": "A YouTube-megjegyzések holnapig szünetelnek: a mai korlát betelt"
   }
 }

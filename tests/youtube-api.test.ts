@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { failureFor, fetchChannel, postComment, YouTubeApiError } from '@/lib/youtube-api';
+import { failureFor, fetchChannel, fetchComments, postComment, YouTubeApiError } from '@/lib/youtube-api';
 
 const fetchMock = vi.fn();
 const json = (body: unknown, status = 200) => new Response(JSON.stringify(body), { status });
@@ -53,4 +53,25 @@ describe('failureFor', () => {
   ])('%s %s → %s', (status, reason, out) => expect(failureFor(new YouTubeApiError(reason, 'x', status))).toBe(out));
 
   it('a network error → failed', () => expect(failureFor(new TypeError('Failed to fetch'))).toBe('failed'));
+});
+
+describe('fetchComments', () => {
+  const page = (id: string, next?: string) =>
+    json({ items: [{ id, snippet: { topLevelComment: { id, snippet: { textOriginal: `1:00 ${id}` } } } }], nextPageToken: next });
+
+  it('keeps the pages already read when a later page fails (e.g. the quota runs out)', async () => {
+    fetchMock
+      .mockResolvedValueOnce(page('c1', 'p2'))
+      .mockResolvedValueOnce(page('c2', 'p3'))
+      .mockResolvedValueOnce(json({ error: { message: 'q', errors: [{ reason: 'quotaExceeded' }] } }, 403));
+    await expect(fetchComments('vid12345678', 'key')).resolves.toEqual([
+      { id: 'c1', text: '1:00 c1' },
+      { id: 'c2', text: '1:00 c2' },
+    ]);
+  });
+
+  it('throws when the first page fails, so the caller knows nothing came back', async () => {
+    fetchMock.mockResolvedValueOnce(json({ error: { message: 'q', errors: [{ reason: 'quotaExceeded' }] } }, 403));
+    await expect(fetchComments('vid12345678', 'key')).rejects.toMatchObject({ reason: 'quotaExceeded' });
+  });
 });

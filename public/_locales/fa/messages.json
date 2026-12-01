@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "بارگیری مجدد"
+  },
+  "commentsPaused": {
+    "message": "نظرات YouTube تا فردا متوقف شده‌اند: سقف امروز پر شده است"
   }
 }

@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "Tải lại"
+  },
+  "commentsPaused": {
+    "message": "Bình luận YouTube tạm dừng đến ngày mai: đã đạt giới hạn hôm nay"
   }
 }

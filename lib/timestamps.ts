@@ -55,6 +55,11 @@ function removeTimestamps(line: string, found: Found[]): string {
   return collapse(out).replace(EDGE_PUNCTUATION, '');
 }
 
+/** The words of a text with every timestamp taken out: "6:09 at 3:00 lol" → "at lol". */
+export function withoutTimestamps(text: string): string {
+  return removeTimestamps(text, findTimestamps(text));
+}
+
 const ONLY_PUNCTUATION = /^[\s\-–—|:()[\]•·]*$/;
 
 /** "3:24 so good" → "so good": the danmu already appears at 3:24. Mid-sentence ones stay ("near the 2:45:00 mark"). */

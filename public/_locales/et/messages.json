@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "Laadi uuesti"
+  },
+  "commentsPaused": {
+    "message": "YouTube'i kommentaarid on homseni peatatud: tänane limiit on täis"
   }
 }

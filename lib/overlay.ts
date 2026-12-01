@@ -1,4 +1,14 @@
-import { fittedMode, laneCount, pickFixedLane, pickLane, type LaneItem } from './lanes';
+import {
+  fittedMode,
+  laneCount,
+  laneItem,
+  leastBusyLane,
+  mergeLane,
+  pickFixedLane,
+  pickLane,
+  soonestFixedLane,
+  type LaneItem,
+} from './lanes';
 import { DEFAULT_DISPLAY, DENSITY_LIMITS, SPEED_DURATIONS, type DisplaySettings, type Mode } from './settings';
 
 /** Media seconds a top/bottom danmu stays up. */
@@ -108,24 +118,25 @@ export class Overlay {
 
     let keyframes: Keyframe[];
     if (mode === 'scroll') {
-      let lane = pickLane(this.scrollLanes, start, this.width, w, duration, GAP);
-      if (lane === -1 && overlap) lane = Math.floor(Math.random() * this.scrollLanes.length);
+      let lane = pickLane(this.scrollLanes, start, this.width, w, duration);
+      // Overlap where it hurts least, and keep the lane busy until both danmaku in it have cleared.
+      if (lane === -1 && overlap) lane = leastBusyLane(this.scrollLanes, start, this.width, w, duration);
       if (lane === -1) {
         el.remove();
         return false;
       }
-      this.scrollLanes[lane] = { start, width: w, speed: (this.width + w) / duration };
+      this.scrollLanes[lane] = mergeLane(this.scrollLanes[lane], laneItem(start, w, this.width, duration, GAP));
       el.style.top = `${lane * laneHeight}px`;
       keyframes = [{ transform: `translateX(${this.width}px)` }, { transform: `translateX(${-w}px)` }];
     } else {
       const lanes = mode === 'top' ? this.topLanes : this.bottomLanes;
       let lane = pickFixedLane(lanes, start);
-      if (lane === -1 && overlap) lane = 0;
+      if (lane === -1 && overlap) lane = soonestFixedLane(lanes);
       if (lane === -1) {
         el.remove();
         return false;
       }
-      lanes[lane] = start + duration;
+      lanes[lane] = Math.max(lanes[lane]!, start + duration);
       const top =
         mode === 'top' ? lane * laneHeight : this.height * (1 - BOTTOM_OFFSET) - (lane + 1) * laneHeight;
       el.style.top = `${top}px`;

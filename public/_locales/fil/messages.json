@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "I-reload"
+  },
+  "commentsPaused": {
+    "message": "Naka-pause ang mga komento sa YouTube hanggang bukas: naabot na ang limitasyon ngayong araw"
   }
 }

@@ -216,3 +216,16 @@ describe('Bar YouTube row', () => {
     expect(document.querySelector('.dm-yt-status')!.textContent).toBe("Couldn't post to YouTube");
   });
 });
+
+describe('panel note', () => {
+  const note = () => document.querySelector('.dm-panel-display .dm-panel-note')!;
+
+  it('is empty (hidden) until there is something to say', () => expect(note().textContent).toBe(''));
+
+  it('says why YouTube comments are missing, and clears again', () => {
+    bar.setNote('YouTube comments are paused until tomorrow');
+    expect(note().textContent).toBe('YouTube comments are paused until tomorrow');
+    bar.setNote(null);
+    expect(note().textContent).toBe('');
+  });
+});

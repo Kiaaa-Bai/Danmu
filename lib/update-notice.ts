@@ -4,6 +4,7 @@
  * and the danmaku are taken down, and this one line takes the bar's place until the page is reloaded.
  */
 import { t, uiDirection } from './i18n';
+import { findBelowPlayer } from './page';
 
 const NOTICE_CLASS = 'dm-update-notice';
 
@@ -45,7 +46,7 @@ function place(notice: HTMLElement, button: HTMLButtonElement): void {
     player.append(notice);
     return;
   }
-  const below = document.querySelector('ytd-watch-flexy #below');
+  const below = findBelowPlayer();
   if (below) {
     notice.style.cssText = ROW + UNDER;
     button.style.cssText = BUTTON + BUTTON_LIGHT;

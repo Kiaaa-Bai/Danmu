@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "Reload"
+  },
+  "commentsPaused": {
+    "message": "YouTube comments are paused until tomorrow: today's limit was reached"
   }
 }

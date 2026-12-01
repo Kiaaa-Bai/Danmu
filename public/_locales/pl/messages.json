@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "Odśwież"
+  },
+  "commentsPaused": {
+    "message": "Komentarze z YouTube są wstrzymane do jutra: osiągnięto dzisiejszy limit"
   }
 }

@@ -145,5 +145,8 @@
   },
   "reload": {
     "message": "Päivitä"
+  },
+  "commentsPaused": {
+    "message": "YouTube-kommentit ovat tauolla huomiseen asti: tämän päivän raja on täynnä"
   }
 }
