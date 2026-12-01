@@ -1,5 +1,4 @@
 import type { PostFailure } from './messages';
-import { parseIsoDuration, type Comment } from './timestamps';
 
 const API = 'https://www.googleapis.com/youtube/v3';
 
@@ -11,13 +10,6 @@ export class YouTubeApiError extends Error {
   ) {
     super(message);
   }
-}
-
-async function get(path: string, params: Record<string, string>, key: string): Promise<any> {
-  const url = new URL(`${API}/${path}`);
-  for (const [k, v] of Object.entries(params)) url.searchParams.set(k, v);
-  url.searchParams.set('key', key);
-  return readBody(await fetch(url));
 }
 
 async function readBody(res: Response): Promise<any> {
@@ -77,50 +69,4 @@ export function failureFor(err: unknown): PostFailure {
   if (isOutOfQuota(err)) return 'quotaExceeded';
   if (NO_CHANNEL.has(err.reason)) return 'noChannel';
   return 'failed';
-}
-
-/** The video's real length. Not `<video>.duration`, which is the ad's length while a pre-roll plays. */
-export async function fetchDurationSec(videoId: string, key: string): Promise<number> {
-  const body = await get('videos', { part: 'contentDetails', id: videoId }, key);
-  const iso = body.items?.[0]?.contentDetails?.duration;
-  if (!iso) throw new YouTubeApiError('notFound', `No video ${videoId}`);
-  return parseIsoDuration(iso);
-}
-
-/**
- * Top-level comments, most relevant first, up to 100 per page. Comments turned off → []. A page that fails
- * after the first keeps the pages already read (1 quota unit each) instead of throwing them away.
- */
-export async function fetchComments(videoId: string, key: string, maxPages = 5): Promise<Comment[]> {
-  const comments: Comment[] = [];
-  let pageToken: string | undefined;
-  for (let page = 0; page < maxPages; page++) {
-    let body;
-    try {
-      body = await get(
-        'commentThreads',
-        {
-          part: 'snippet',
-          videoId,
-          order: 'relevance',
-          maxResults: '100',
-          textFormat: 'plainText',
-          ...(pageToken ? { pageToken } : {}),
-        },
-        key,
-      );
-    } catch (err) {
-      if (err instanceof YouTubeApiError && err.reason === 'commentsDisabled') return comments;
-      if (page === 0) throw err;
-      console.warn('[danmu] stopped reading comments after page', page, err);
-      return comments;
-    }
-    for (const thread of body.items ?? []) {
-      const top = thread.snippet.topLevelComment;
-      comments.push({ id: top.id ?? thread.id, text: top.snippet.textOriginal ?? top.snippet.textDisplay ?? '' });
-    }
-    pageToken = body.nextPageToken;
-    if (!pageToken) break;
-  }
-  return comments;
 }

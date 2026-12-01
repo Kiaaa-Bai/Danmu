@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { buildSeeds, commentToDanmu, formatStamp, MAX_SEEDS, parseIsoDuration, parseTimestamps } from '@/lib/timestamps';
+import { parseIsoDuration } from '@/functions/src/youtube';
+import { buildSeeds, commentToDanmu, formatStamp, MAX_SEEDS, parseTimestamps } from '@/lib/timestamps';
 
 describe('parseTimestamps', () => {
   it('reads m:ss', () => expect(parseTimestamps('data types and variables 5:58')).toEqual([358]));

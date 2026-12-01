@@ -1,5 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { failureFor, fetchChannel, fetchComments, postComment, YouTubeApiError } from '@/lib/youtube-api';
+import { fetchComments } from '@/functions/src/youtube';
+import { failureFor, fetchChannel, postComment, YouTubeApiError } from '@/lib/youtube-api';
 
 const fetchMock = vi.fn();
 const json = (body: unknown, status = 200) => new Response(JSON.stringify(body), { status });

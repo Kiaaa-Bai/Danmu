@@ -34,13 +34,6 @@ export function formatStamp(t: number): string {
   return h > 0 ? `${h}:${String(m).padStart(2, '0')}:${s}` : `${m}:${s}`;
 }
 
-export function parseIsoDuration(iso: string): number {
-  const m = /^P(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?)?$/.exec(iso);
-  if (!m) return 0;
-  const [, d = '0', h = '0', min = '0', s = '0'] = m;
-  return Number(d) * 86400 + Number(h) * 3600 + Number(min) * 60 + Number(s);
-}
-
 function collapse(text: string): string {
   return text.replace(/[​-‍﻿]/g, '').replace(/\s+/g, ' ').trim();
 }

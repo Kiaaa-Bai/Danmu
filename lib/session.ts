@@ -1,5 +1,6 @@
 import { Bar } from './bar';
 import { runCleanups } from './cleanup';
+import { callComments } from './backend';
 import { loadCommentDanmu } from './comments';
 import { t } from './i18n';
 import { isLinkedComment, type LinkedDanmu } from './linked';
@@ -108,7 +109,7 @@ export function startSession(videoId: string): () => void {
     const loadComments = () => {
       if (commentsRequested) return;
       commentsRequested = true;
-      void loadCommentDanmu(videoId, import.meta.env.WXT_YOUTUBE_API_KEY).then((r) => {
+      void loadCommentDanmu(videoId, callComments).then((r) => {
         if (stopped) return;
         realDuration = r.durationSec;
         bar.setNote(r.paused ? t('commentsPaused') : null);

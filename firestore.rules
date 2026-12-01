@@ -1,32 +1,91 @@
 rules_version = '2';
 
+// TRANSITIONAL rules (2026-12): accept danmaku from 0.2.4+ (anonymous sign-in, owner tag, one a second) and,
+// for now, unsigned ones from 0.2.3 and older. Once most people run 0.2.4, deploy firestore.strict.rules,
+// which is this file without the `legacy` paths.
 service cloud.firestore {
   match /databases/{database}/documents {
 
-    // One danmaku. Anyone can read; anyone can add a well-formed one; only its YouTube link can be added later; nobody can delete.
-    match /danmu/{id} {
-      allow read: if true;
-      allow create: if request.resource.data.keys().hasOnly(['videoId', 't', 'text', 'source', 'createdAt', 'color', 'mode'])
-        && request.resource.data.keys().hasAll(['videoId', 't', 'text', 'source', 'createdAt'])
-        && request.resource.data.videoId is string
-        && request.resource.data.videoId.matches('^[A-Za-z0-9_-]{11}$')
-        && request.resource.data.t is number
-        && request.resource.data.t >= 0
-        && request.resource.data.t < 86400
-        && request.resource.data.text is string
-        && request.resource.data.text.size() > 0
-        && request.resource.data.text.size() <= 100 // MAX_DANMU_TEXT in lib/timestamps.ts
+    function incoming() {
+      return request.resource.data;
+    }
+
+    // Shape of every danmu, old or new.
+    function wellFormed() {
+      return incoming().videoId is string
+        && incoming().videoId.matches('^[A-Za-z0-9_-]{11}$')
+        && incoming().t is number
+        && incoming().t >= 0
+        && incoming().t < 86400
+        && incoming().text is string
+        && incoming().text.size() > 0
+        && incoming().text.size() <= 100 // MAX_DANMU_TEXT in lib/timestamps.ts
         // Only danmaku sent through the extension are stored; comment danmaku are fetched live.
-        && request.resource.data.source == 'user'
-        && request.resource.data.createdAt == request.time
+        && incoming().source == 'user'
+        && incoming().createdAt == request.time
         // Optional, chosen by the sender: colour as #RRGGBB, and scrolling or fixed at the top/bottom.
-        && (!('color' in request.resource.data) || request.resource.data.color.matches('^#[0-9A-Fa-f]{6}$'))
-        && (!('mode' in request.resource.data) || request.resource.data.mode in ['scroll', 'top', 'bottom']);
-      // The YouTube comment this danmu was also posted as: set once, after posting, and nothing else changes.
-      allow update: if request.resource.data.diff(resource.data).affectedKeys().hasOnly(['ytCommentId'])
+        && (!('color' in incoming()) || incoming().color.matches('^#[0-9A-Fa-f]{6}$'))
+        && (!('mode' in incoming()) || incoming().mode in ['scroll', 'top', 'bottom']);
+    }
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    // sha256("<uid>/<danmu id>"): proves who sent it without letting anyone follow one person across videos.
+    function ownerTagFor(id) {
+      return hashing.sha256(request.auth.uid + '/' + id).toHexString().lower();
+    }
+
+    function senderDoc() {
+      return /databases/$(database)/documents/users/$(request.auth.uid);
+    }
+
+    // 0.2.4+: signed in, tagged, and the sender's users/<uid> moved to this danmu in the same write
+    // (so one danmu per write; users/<uid> itself allows one write a second).
+    function owned(id) {
+      return signedIn()
+        && incoming().keys().hasOnly(['videoId', 't', 'text', 'source', 'createdAt', 'color', 'mode', 'owner'])
+        && incoming().keys().hasAll(['videoId', 't', 'text', 'source', 'createdAt', 'owner'])
+        && incoming().owner == ownerTagFor(id)
+        && getAfter(senderDoc()).data.last == id
+        && getAfter(senderDoc()).data.lastSent == request.time;
+    }
+
+    // 0.2.3 and older: no sign-in. Remove with firestore.strict.rules.
+    function legacy() {
+      return incoming().keys().hasOnly(['videoId', 't', 'text', 'source', 'createdAt', 'color', 'mode'])
+        && incoming().keys().hasAll(['videoId', 't', 'text', 'source', 'createdAt']);
+    }
+
+    // Only the YouTube comment id is ever added, once, by the sender (or by anyone on an old, untagged danmu).
+    function linksToYouTube(id) {
+      return request.resource.data.diff(resource.data).affectedKeys().hasOnly(['ytCommentId'])
         && !('ytCommentId' in resource.data)
         && request.resource.data.ytCommentId is string
-        && request.resource.data.ytCommentId.matches('^[A-Za-z0-9_-]{10,64}$');
+        && request.resource.data.ytCommentId.matches('^[A-Za-z0-9_-]{10,64}$')
+        && (!('owner' in resource.data) || (signedIn() && resource.data.owner == ownerTagFor(id)));
+    }
+
+    // One danmu. Anyone can read; nobody can delete.
+    match /danmu/{id} {
+      allow read: if true;
+      allow create: if wellFormed() && (owned(id) || legacy());
+      allow update: if linksToYouTube(id);
+      allow delete: if false;
+    }
+
+    // Each sender's last danmu and when it was sent: the rate limit. Private to that sender.
+    match /users/{uid} {
+      function stamp() {
+        return request.resource.data.keys().hasOnly(['last', 'lastSent'])
+          && request.resource.data.last is string
+          && request.resource.data.lastSent == request.time;
+      }
+      allow read: if signedIn() && request.auth.uid == uid;
+      allow create: if signedIn() && request.auth.uid == uid && stamp();
+      allow update: if signedIn() && request.auth.uid == uid && stamp()
+        && request.time > resource.data.lastSent + duration.value(1, 's');
       allow delete: if false;
     }
   }

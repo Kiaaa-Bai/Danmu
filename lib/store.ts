@@ -1,4 +1,15 @@
-import { collection, doc, onSnapshot, query, serverTimestamp, setDoc, updateDoc, where } from 'firebase/firestore';
+import {
+  collection,
+  doc,
+  onSnapshot,
+  query,
+  serverTimestamp,
+  setDoc,
+  updateDoc,
+  where,
+  writeBatch,
+} from 'firebase/firestore';
+import { userId } from './backend';
 import { db } from './firebase';
 import { keepListening } from './keep-listening';
 import type { Mode } from './settings';
@@ -55,8 +66,21 @@ export function newDanmuId(): string {
   return doc(collection(db, 'danmu')).id;
 }
 
+/**
+ * Who sent a danmu, as only the sender can prove it: sha256 of "<anonymous uid>/<danmu id>". Different for
+ * every danmu, so the public collection can't be used to follow one person across videos.
+ */
+export async function ownerTag(uid: string, danmuId: string): Promise<string> {
+  const hash = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`${uid}/${danmuId}`));
+  return [...new Uint8Array(hash)].map((b) => b.toString(16).padStart(2, '0')).join('');
+}
+
+/**
+ * Writes a danmu as this browser's anonymous user. The same write moves `users/<uid>` (last danmu, time), which
+ * is how firestore.rules allows one danmu per write and at most one a second per person.
+ */
 export async function sendDanmu(d: Omit<Danmu, 'source'>): Promise<void> {
-  await setDoc(doc(db, 'danmu', d.id), {
+  const fields = {
     videoId: d.videoId,
     t: Math.round(d.t * 10) / 10,
     text: d.text,
@@ -64,7 +88,17 @@ export async function sendDanmu(d: Omit<Danmu, 'source'>): Promise<void> {
     color: d.color ?? '#FFFFFF',
     mode: d.mode ?? 'scroll',
     createdAt: serverTimestamp(),
+  };
+  const uid = await userId().catch((err: unknown) => {
+    console.warn('[danmu] anonymous sign-in failed', err);
+    return null;
   });
+  // Unsigned, the old way: accepted only until firestore.strict.rules is deployed.
+  if (!uid) return setDoc(doc(db, 'danmu', d.id), fields);
+  const batch = writeBatch(db);
+  batch.set(doc(db, 'users', uid), { last: d.id, lastSent: serverTimestamp() });
+  batch.set(doc(db, 'danmu', d.id), { ...fields, owner: await ownerTag(uid, d.id) });
+  await batch.commit();
 }
 
 /** Records which YouTube comment a danmu was posted as, so viewers don't see that comment a second time. */
