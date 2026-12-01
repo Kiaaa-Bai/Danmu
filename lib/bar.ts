@@ -8,9 +8,10 @@ import {
 } from './settings';
 import { t, uiDirection, uiLanguage, type MessageKey } from './i18n';
 import type { YouTubeState } from './messages';
-import { findBelowPlayer } from './page';
+import { MAX_DANMU_TEXT } from './timestamps';
+import { findBelowPlayer, keepClicksFromPlayer } from './page';
 
-const MAX_LENGTH = 100;
+
 const SEND_COOLDOWN_MS = 2000;
 
 export type BarHandlers = {
@@ -258,7 +259,7 @@ export class Bar {
     this.settingsButton.title = t('settingsTitle');
     this.settingsButton.append(icon(GEAR_PATH));
     this.toggle.append(danmuIcon(), this.count);
-    this.input.maxLength = MAX_LENGTH;
+    this.input.maxLength = MAX_DANMU_TEXT;
     this.input.placeholder = t('inputPlaceholder');
 
     // Send style: mode + Bilibili's palette.
@@ -320,10 +321,7 @@ export class Bar {
     this.root.addEventListener('mousedown', (e) => {
       if ((e.target as Element).closest('button')) e.preventDefault();
     });
-    // Inside the player (fullscreen), clicks must not reach it: a click pauses, a double-click exits fullscreen.
-    for (const type of ['click', 'dblclick', 'mousedown', 'mouseup', 'pointerdown', 'pointerup'] as const) {
-      this.root.addEventListener(type, (e) => e.stopPropagation());
-    }
+    keepClicksFromPlayer(this.root);
     document.addEventListener('click', this.onDocumentClick, true);
     this.setEnabled(true);
     this.setYouTube({ on: false, channelTitle: null, error: null });

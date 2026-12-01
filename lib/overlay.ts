@@ -9,6 +9,7 @@ import {
   soonestFixedLane,
   type LaneItem,
 } from './lanes';
+import { videoContainerOf } from './page';
 import { DEFAULT_DISPLAY, DENSITY_LIMITS, SPEED_DURATIONS, type DisplaySettings, type Mode } from './settings';
 
 /** Media seconds a top/bottom danmu stays up. */
@@ -49,7 +50,7 @@ export class Overlay {
   ) {
     this.layer = document.createElement('div');
     this.layer.className = 'dm-layer';
-    const videoContainer = player.querySelector('.html5-video-container');
+    const videoContainer = videoContainerOf(player);
     if (videoContainer) videoContainer.after(this.layer);
     else player.prepend(this.layer);
     this.resizeObserver = new ResizeObserver(() => this.measure());

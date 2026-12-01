@@ -5,7 +5,7 @@ import { t } from './i18n';
 import { isLinkedComment, type LinkedDanmu } from './linked';
 import type { PostResult, SignInResult } from './messages';
 import { FIXED_DURATION, Overlay } from './overlay';
-import { currentVideoId, findBelowPlayer, isAdShowing } from './page';
+import { controlsHeight, currentVideoId, findBelowPlayer, findPlayer, isAdShowing } from './page';
 import { ask, postDanmu, YouTubeSwitch } from './post-to-youtube';
 import {
   displaySetting,
@@ -42,7 +42,7 @@ export function startSession(videoId: string): () => void {
 
   (async () => {
     const found = await waitFor(() => {
-      const player = document.querySelector<HTMLElement>('#movie_player');
+      const player = findPlayer();
       const video = player?.querySelector('video');
       return player && video ? { player, video } : null;
     }, () => stopped);
@@ -255,8 +255,7 @@ export function startSession(videoId: string): () => void {
         const inPlayer = fullscreen || (belowMissingSince > 0 && now - belowMissingSince > BELOW_GRACE_MS);
         if (!bar.isMounted || bar.inPlayer !== inPlayer) bar.mount(inPlayer ? player : undefined);
         if (inPlayer) {
-          const controls = player.querySelector<HTMLElement>('.ytp-chrome-bottom');
-          bar.setBottomOffset((controls?.offsetHeight ?? 60) + 12);
+          bar.setBottomOffset(controlsHeight(player) + 12);
         }
       }
       raf = requestAnimationFrame(frame);

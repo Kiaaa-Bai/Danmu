@@ -4,7 +4,7 @@
  * and the danmaku are taken down, and this one line takes the bar's place until the page is reloaded.
  */
 import { t, uiDirection } from './i18n';
-import { findBelowPlayer } from './page';
+import { findBelowPlayer, findPlayer, keepClicksFromPlayer } from './page';
 
 const NOTICE_CLASS = 'dm-update-notice';
 
@@ -39,7 +39,7 @@ const BUTTON_DARK = 'background:rgba(255,255,255,0.2);';
 
 /** Under the player like the bar; inside the player in fullscreen; the page corner if neither spot exists. */
 function place(notice: HTMLElement, button: HTMLButtonElement): void {
-  const player = document.querySelector<HTMLElement>('#movie_player');
+  const player = findPlayer();
   if (player && document.fullscreenElement?.contains(player)) {
     notice.style.cssText = ROW + PILL + FLOATING;
     button.style.cssText = BUTTON + BUTTON_DARK;
@@ -78,9 +78,7 @@ export function showUpdateNotice(reload: () => void, words: UpdateNoticeText = u
   // Same rules as the bar: a button must not keep focus (space would press it again instead of pausing),
   // and inside the player a click must not reach it (a click pauses, a double-click leaves fullscreen).
   notice.addEventListener('mousedown', (e) => e.preventDefault());
-  for (const type of ['click', 'dblclick', 'mousedown', 'mouseup', 'pointerdown', 'pointerup'] as const) {
-    notice.addEventListener(type, (e) => e.stopPropagation());
-  }
+  keepClicksFromPlayer(notice);
 
   place(notice, button);
   const onFullscreen = () => {

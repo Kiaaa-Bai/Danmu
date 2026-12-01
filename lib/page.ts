@@ -3,6 +3,31 @@
  * so each lookup has a fallback, and they all live here.
  */
 
+/** YouTube's player element: the box the video, its controls and our overlay live in. */
+export function findPlayer(): HTMLElement | null {
+  return document.querySelector<HTMLElement>('#movie_player');
+}
+
+/** The element the video sits in, so the danmaku layer can go right above it (under the controls). */
+export function videoContainerOf(player: HTMLElement): Element | null {
+  return player.querySelector('.html5-video-container');
+}
+
+/** Height of the player's control bar, or a typical 60 px if YouTube renamed it. */
+export function controlsHeight(player: HTMLElement): number {
+  return player.querySelector<HTMLElement>('.ytp-chrome-bottom')?.offsetHeight ?? 60;
+}
+
+/**
+ * Inside the player (fullscreen), clicks must not reach it: a click pauses, a double-click leaves fullscreen.
+ * Used by the bar and the update notice.
+ */
+export function keepClicksFromPlayer(el: HTMLElement): void {
+  for (const type of ['click', 'dblclick', 'mousedown', 'mouseup', 'pointerdown', 'pointerup'] as const) {
+    el.addEventListener(type, (e) => e.stopPropagation());
+  }
+}
+
 /** The video in the address bar, on a watch page. */
 export function currentVideoId(): string | null {
   return location.pathname === '/watch' ? new URLSearchParams(location.search).get('v') : null;

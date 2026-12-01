@@ -89,3 +89,13 @@ describe('Timeline.removeWhere', () => {
     expect(tl.between(0, 10).map((x) => x.id)).toEqual(['b']);
   });
 });
+
+describe('add (batches)', () => {
+  it('merges a batch in time order, keeps items already there first at equal times, and skips repeats in the batch', () => {
+    const tl = new Timeline<{ id: string; t: number }>();
+    tl.add([{ id: 'a', t: 5 }, { id: 'b', t: 1 }]);
+    const fresh = tl.add([{ id: 'c', t: 5 }, { id: 'd', t: 0 }, { id: 'c', t: 5 }, { id: 'a', t: 5 }]);
+    expect(fresh.map((x) => x.id)).toEqual(['c', 'd']);
+    expect(tl.between(-1, 10).map((x) => x.id)).toEqual(['d', 'b', 'a', 'c']);
+  });
+});

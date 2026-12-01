@@ -15,7 +15,7 @@ service cloud.firestore {
         && request.resource.data.t < 86400
         && request.resource.data.text is string
         && request.resource.data.text.size() > 0
-        && request.resource.data.text.size() <= 100
+        && request.resource.data.text.size() <= 100 // MAX_DANMU_TEXT in lib/timestamps.ts
         // Only danmaku sent through the extension are stored; comment danmaku are fetched live.
         && request.resource.data.source == 'user'
         && request.resource.data.createdAt == request.time
@@ -28,12 +28,6 @@ service cloud.firestore {
         && request.resource.data.ytCommentId is string
         && request.resource.data.ytCommentId.matches('^[A-Za-z0-9_-]{10,64}$');
       allow delete: if false;
-    }
-
-    // Old seeding claims (comment danmaku are no longer stored). Read-only.
-    match /videos/{videoId} {
-      allow read: if true;
-      allow write: if false;
     }
   }
 }

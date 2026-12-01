@@ -18,12 +18,25 @@ export class Timeline<T extends { id: string; t: number }> {
     return this.ids.has(id);
   }
 
+  /** Adds the items not seen before and returns them. A whole batch is merged in one pass (a video can have thousands). */
   add(items: T[]): T[] {
-    const fresh = items.filter((x) => !this.ids.has(x.id));
-    for (const x of fresh) {
+    const fresh: T[] = [];
+    for (const x of items) {
+      if (this.ids.has(x.id)) continue;
       this.ids.add(x.id);
-      this.items.splice(this.firstAfter(x.t), 0, x);
+      fresh.push(x);
     }
+    if (fresh.length === 0) return fresh;
+    const incoming = [...fresh].sort((a, b) => a.t - b.t);
+    const merged: T[] = [];
+    let i = 0;
+    for (const x of incoming) {
+      // Items already here at the same time stay first, as before.
+      while (i < this.items.length && this.items[i]!.t <= x.t) merged.push(this.items[i++]!);
+      merged.push(x);
+    }
+    while (i < this.items.length) merged.push(this.items[i++]!);
+    this.items = merged;
     return fresh;
   }
 

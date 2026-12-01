@@ -1,6 +1,7 @@
 export type SeedDanmu = { t: number; text: string };
 
-export const MAX_SEED_TEXT = 100;
+/** Longest danmu, in characters: the input's limit, comment danmaku are cut to it, and firestore.rules checks it. */
+export const MAX_DANMU_TEXT = 100;
 
 // m:ss or h:mm:ss, not glued to other digits, colons or a decimal point ("16:9", "v1.2:30", "12:345").
 const TIMESTAMP = /(?<![\d:.])(?:(\d{1,2}):)?(\d{1,3}):(\d{2})(?![\d:])/g;
@@ -46,7 +47,7 @@ function collapse(text: string): string {
 
 function truncate(text: string): string {
   const chars = Array.from(text);
-  return chars.length > MAX_SEED_TEXT ? chars.slice(0, MAX_SEED_TEXT - 1).join('') + '…' : text;
+  return chars.length > MAX_DANMU_TEXT ? chars.slice(0, MAX_DANMU_TEXT - 1).join('') + '…' : text;
 }
 
 function removeTimestamps(line: string, found: Found[]): string {
