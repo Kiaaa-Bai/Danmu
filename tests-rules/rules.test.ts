@@ -23,7 +23,8 @@ function send(db: Firestore, uid: string, id: string, over: Record<string, unkno
   return batch.commit();
 }
 
-for (const [file, strict] of [['firestore.rules', false], ['firestore.strict.rules', true]] as const) {
+// The deployed rules (strict since 2026-12-03: every danmu signed). The transitional cases stay as `strict` checks.
+for (const [file, strict] of [['firestore.rules', true]] as const) {
   describe(file, () => {
     let env: RulesTestEnvironment;
     // The test contexts hand out the compat Firestore type; at run time it works with the modular functions.

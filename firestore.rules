@@ -1,8 +1,9 @@
 rules_version = '2';
 
-// TRANSITIONAL rules (2026-12): accept danmaku from 0.2.4+ (anonymous sign-in, owner tag, one a second) and,
-// for now, unsigned ones from 0.2.3 and older. Once most people run 0.2.4, deploy firestore.strict.rules,
-// which is this file without the `legacy` paths.
+// Every danmu is signed (anonymous Firebase sign-in, 0.2.4+), tagged with its owner, one per write and at most
+// one a second per sender; only the sender can link it to its YouTube copy. Old untagged danmaku stay readable
+// but can't be linked. (The transitional version that also took unsigned danmaku from 0.2.3 is in git history,
+// 4049fe9.)
 service cloud.firestore {
   match /databases/{database}/documents {
 
@@ -52,25 +53,21 @@ service cloud.firestore {
         && getAfter(senderDoc()).data.lastSent == request.time;
     }
 
-    // 0.2.3 and older: no sign-in. Remove with firestore.strict.rules.
-    function legacy() {
-      return incoming().keys().hasOnly(['videoId', 't', 'text', 'source', 'createdAt', 'color', 'mode'])
-        && incoming().keys().hasAll(['videoId', 't', 'text', 'source', 'createdAt']);
-    }
-
-    // Only the YouTube comment id is ever added, once, by the sender (or by anyone on an old, untagged danmu).
+    // Only the YouTube comment id is ever added, once, and only by the sender.
     function linksToYouTube(id) {
       return request.resource.data.diff(resource.data).affectedKeys().hasOnly(['ytCommentId'])
         && !('ytCommentId' in resource.data)
         && request.resource.data.ytCommentId is string
         && request.resource.data.ytCommentId.matches('^[A-Za-z0-9_-]{10,64}$')
-        && (!('owner' in resource.data) || (signedIn() && resource.data.owner == ownerTagFor(id)));
+        && 'owner' in resource.data
+        && signedIn()
+        && resource.data.owner == ownerTagFor(id);
     }
 
     // One danmu. Anyone can read; nobody can delete.
     match /danmu/{id} {
       allow read: if true;
-      allow create: if wellFormed() && (owned(id) || legacy());
+      allow create: if wellFormed() && owned(id);
       allow update: if linksToYouTube(id);
       allow delete: if false;
     }

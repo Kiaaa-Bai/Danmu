@@ -4,7 +4,6 @@ import {
   onSnapshot,
   query,
   serverTimestamp,
-  setDoc,
   updateDoc,
   where,
   writeBatch,
@@ -89,12 +88,8 @@ export async function sendDanmu(d: Omit<Danmu, 'source'>): Promise<void> {
     mode: d.mode ?? 'scroll',
     createdAt: serverTimestamp(),
   };
-  const uid = await userId().catch((err: unknown) => {
-    console.warn('[danmu] anonymous sign-in failed', err);
-    return null;
-  });
-  // Unsigned, the old way: accepted only until firestore.strict.rules is deployed.
-  if (!uid) return setDoc(doc(db, 'danmu', d.id), fields);
+  // Without a sign-in the rules refuse the write; the bar puts the text back.
+  const uid = await userId();
   const batch = writeBatch(db);
   batch.set(doc(db, 'users', uid), { last: d.id, lastSent: serverTimestamp() });
   batch.set(doc(db, 'danmu', d.id), { ...fields, owner: await ownerTag(uid, d.id) });
