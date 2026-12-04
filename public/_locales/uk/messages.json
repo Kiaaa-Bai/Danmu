@@ -1,9 +1,9 @@
 {
   "extName": {
-    "message": "Bullet Comments"
+    "message": "Bullet Comments – Danmaku та коментарі з прив’язкою до часу"
   },
   "extDescription": {
-    "message": "Коментарі пролітають над відео на YouTube саме в ту секунду, коли їх написали."
+    "message": "Danmaku для YouTube: коментарі пролітають над відео на YouTube саме в ту секунду, коли їх написали. Безкоштовно, без реклами."
   },
   "send": {
     "message": "Надіслати"

@@ -1,9 +1,9 @@
 {
   "extName": {
-    "message": "Bullet Comments"
+    "message": "Bullet Comments – 탄막(Danmaku) & 시간 동기화 댓글"
   },
   "extDescription": {
-    "message": "댓글이 작성된 바로 그 초에 YouTube 동영상 위를 가로질러 날아갑니다."
+    "message": "YouTube용 탄막: 댓글이 작성된 바로 그 초에 YouTube 동영상 위를 가로질러 날아갑니다. 무료, 광고 없음."
   },
   "send": {
     "message": "보내기"

@@ -1,9 +1,9 @@
 {
   "extName": {
-    "message": "Bullet Comments"
+    "message": "Bullet Comments – Danmaku ve zamana bağlı yorumlar"
   },
   "extDescription": {
-    "message": "YouTube videolarının üzerinden, yazıldıkları saniyede uçarak geçen yorumlar."
+    "message": "YouTube için Danmaku: YouTube videolarının üzerinden, yazıldıkları saniyede uçarak geçen yorumlar. Ücretsiz, reklamsız."
   },
   "send": {
     "message": "Gönder"

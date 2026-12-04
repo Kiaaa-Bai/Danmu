@@ -1,9 +1,9 @@
 {
   "extName": {
-    "message": "Bullet Comments"
+    "message": "Bullet Comments – Danmaku ja ajaga sünkroonitud kommentaarid"
   },
   "extDescription": {
-    "message": "Kommentaarid lendavad üle YouTube'i videote täpselt sel sekundil, mil need kirjutati."
+    "message": "Danmaku YouTube'i jaoks: kommentaarid lendavad üle YouTube'i videote täpselt sel sekundil, mil need kirjutati. Tasuta, reklaamivaba."
   },
   "send": {
     "message": "Saada"

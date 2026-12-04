@@ -1,9 +1,9 @@
 {
   "extName": {
-    "message": "Bullet Comments"
+    "message": "Bullet Comments – Danmaku ও সময়ের সঙ্গে মেলানো মন্তব্য"
   },
   "extDescription": {
-    "message": "মন্তব্যগুলো যে সেকেন্ডে লেখা হয়েছিল, ঠিক সেই সেকেন্ডে YouTube ভিডিওর উপর দিয়ে উড়ে যায়।"
+    "message": "YouTube-এর জন্য Danmaku: মন্তব্যগুলো যে সেকেন্ডে লেখা হয়েছিল, ঠিক সেই সেকেন্ডে YouTube ভিডিওর উপর দিয়ে উড়ে যায়। বিনামূল্যে।"
   },
   "send": {
     "message": "পাঠান"

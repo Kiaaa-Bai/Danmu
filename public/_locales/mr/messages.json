@@ -1,9 +1,9 @@
 {
   "extName": {
-    "message": "Bullet Comments"
+    "message": "Bullet Comments – Danmaku आणि वेळेशी जुळणाऱ्या टिप्पण्या"
   },
   "extDescription": {
-    "message": "YouTube व्हिडिओंवरून उडत जाणाऱ्या टिप्पण्या — ज्या सेकंदाला लिहिल्या, त्याच सेकंदाला."
+    "message": "YouTube साठी Danmaku: YouTube व्हिडिओंवरून उडत जाणाऱ्या टिप्पण्या — ज्या सेकंदाला लिहिल्या, त्याच सेकंदाला. मोफत, जाहिराती नाहीत."
   },
   "send": {
     "message": "पाठवा"

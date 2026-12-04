@@ -1,9 +1,9 @@
 {
   "extName": {
-    "message": "Bullet Comments"
+    "message": "Bullet Comments – Danmaku és időhöz kötött megjegyzések"
   },
   "extDescription": {
-    "message": "Megjegyzések, amelyek pontosan abban a másodpercben repülnek át a YouTube-videókon, amikor írták őket."
+    "message": "Danmaku a YouTube-hoz: megjegyzések, amelyek pontosan abban a másodpercben repülnek át a YouTube-videókon, amikor írták őket."
   },
   "send": {
     "message": "Küldés"

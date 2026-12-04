@@ -1,6 +1,9 @@
-Bullet Comments shows comments on top of YouTube videos, flying across the picture at the second they were written. Also known as danmaku (弹幕).
+Bullet Comments brings danmaku to YouTube: time-synced comments that fly across the video at the second they were written. It's the style people know from Bilibili and Niconico, also called danmu, 弹幕 or bullet screen.
 
-• Send a bullet comment: type under the player and press Enter. It is pinned to the current second and appears for everyone using Bullet Comments when they reach that moment, and live for anyone watching now.
-• Timestamped YouTube comments, like "5:58 data types", fly across at their time.
-• Optional: also post your bullet comments to YouTube as timestamped comments. Off by default; needs Google sign-in.
-• Adjust colour, position, opacity, display area, speed, font size and density.
+• Each comment shows up at the moment it's about, so you see what others think as you watch.
+• Type under the player and press Enter to add your own. Everyone who reaches that second sees it.
+• YouTube comments that mention a time, like "5:58", fly by at that time too, so videos don't start empty.
+• Change the colour, position, speed, size and opacity, or hide the comments when you want a clean view.
+• Optional: also post your comment to YouTube as a timestamped comment. Off by default; needs Google sign-in.
+
+Free, no ads, and no account needed to watch or write.

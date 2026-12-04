@@ -1,9 +1,9 @@
 {
   "extName": {
-    "message": "Bullet Comments 弾幕"
+    "message": "Bullet Comments 弾幕 – 時間同期コメント"
   },
   "extDescription": {
-    "message": "コメントが、書き込まれたその秒に YouTube 動画の上を流れていきます。"
+    "message": "YouTube 用の弾幕：コメントが、書き込まれたその秒に YouTube 動画の上を流れていきます。無料・広告なし。"
   },
   "send": {
     "message": "送信"

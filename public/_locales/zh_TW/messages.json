@@ -1,9 +1,9 @@
 {
   "extName": {
-    "message": "Bullet Comments 彈幕"
+    "message": "Bullet Comments 彈幕 – 時間軸同步留言"
   },
   "extDescription": {
-    "message": "在 YouTube 影片上發彈幕：每則留言都會在寫下它的那一秒飛過畫面。"
+    "message": "YouTube 彈幕擴充功能：留言會在寫下的那一秒飛過影片，帶時間的留言也會出現。免費，無廣告。"
   },
   "send": {
     "message": "傳送"

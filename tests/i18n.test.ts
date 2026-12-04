@@ -61,12 +61,19 @@ describe('locale files', () => {
   it.each(locales)('%s keeps the brand name and a store summary of at most 132 characters', (l) => {
     const loc = read(l);
     expect(loc.extName!.message.startsWith('Bullet Comments'), l).toBe(true);
+    expect(loc.extName!.message.length, l).toBeLessThanOrEqual(75);
     expect(loc.extDescription!.message.length, l).toBeLessThanOrEqual(132);
   });
 
-  it('names the extension "Bullet Comments 弹幕" in Simplified Chinese', () => {
-    expect(EN.extName!.message).toBe('Bullet Comments');
-    expect(read('zh_CN').extName!.message).toBe('Bullet Comments 弹幕');
+  // YouTube API Services Branding Guidelines: "YouTube" (or YT, You-Tube) never goes in the app's name.
+  // Saying the app is "for YouTube" in the summary is allowed. Kia, 2026-12-03: 「那就不加youtube」.
+  it.each(locales)('%s keeps "YouTube" out of the name', (l) => {
+    expect(read(l).extName!.message, l).not.toMatch(/you\s*-?\s*tube|\bYT\b/i);
+  });
+
+  it('uses the store-keyword names in English and Simplified Chinese', () => {
+    expect(EN.extName!.message).toBe('Bullet Comments – Danmaku & Time-Synced Comments');
+    expect(read('zh_CN').extName!.message).toBe('Bullet Comments 弹幕 – 时间轴同步评论');
   });
 
   it.each(locales)('%s has a store description that keeps the name Bullet Comments', (l) => {
