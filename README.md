@@ -10,9 +10,10 @@ danmaku keep you company and point out mistakes right where they happen ("p5.js 
 1. **Send a danmu at this moment.** Type under the player and press Enter. It is pinned to the current
    second and flies across for everyone who watches that second, live for anyone watching right now.
 2. **Comments become danmaku.** An empty danmaku platform is useless, so YouTube comments that
-   contain timestamps ("5:58 data types and variables") fly at those seconds too. They are fetched
-   live for each viewer and never stored (YouTube's API policy); only danmaku sent through the
-   extension are saved. Chapter lists are split into one danmu per line.
+   contain timestamps ("5:58 data types and variables") fly at those seconds too. They are read by a
+   small server (`functions/`, a Firebase Cloud Function holding the YouTube API key) and never
+   written to a database (YouTube's API policy); only danmaku sent through the extension are saved.
+   Chapter lists are split into one danmu per line.
 
 Bilibili-style controls: on/off (chat-bubble button), sender colour and Normal / Top / Bottom ("A"), and viewer settings
 (⚙) for opacity, display area, speed, font size and density. Danmaku pause, seek, change speed and go
@@ -22,20 +23,24 @@ fullscreen with the video, and hide during ads.
 
 ```bash
 pnpm install
-echo "WXT_YOUTUBE_API_KEY=<your YouTube Data API v3 key>" > .env.local
 pnpm build
 ```
 
 Chrome → `chrome://extensions` → Developer mode → **Load unpacked** → choose `.output/chrome-mv3`
 (press `Cmd+Shift+G` and paste the path; `.output` is hidden). Open any `youtube.com/watch` page.
 
-Without a key everything works except danmaku from comments.
+`.env.local` holds `WXT_GOOGLE_OAUTH_CLIENT_ID` (only needed for "Also post to YouTube comments"). The YouTube
+Data API key is not in the extension: it lives in Secret Manager as `YOUTUBE_API_KEY` for the `comments`
+function (`firebase functions:secrets:set YOUTUBE_API_KEY`, then `firebase deploy --only functions`).
 
 ## How it works
 
 - WXT + TypeScript, Manifest V3, one content script on youtube.com, no UI framework.
-- Firestore (project `kia-danmu`) stores sent danmaku `{ videoId, t, text, source, color, mode, createdAt }`;
-  security rules only allow well-formed creates of user danmaku, no edits or deletes.
+- Firestore (project `kia-danmu`) stores sent danmaku `{ videoId, t, text, source, color, mode, createdAt, owner }`.
+  Each browser signs in anonymously (Firebase Auth); `owner` is sha256("<uid>/<id>"). `firestore.rules` allows one
+  signed danmu per write, at most one a second per sender, only the sender may add `ytCommentId`, and nothing is
+  edited or deleted. Rules are tested in the emulator: `pnpm test:rules`.
+- `functions/` is the `comments` callable function: a video's timestamped comments, cached in memory for an hour.
 - A `requestAnimationFrame` loop reads `video.currentTime` and hands out danmaku whose time has just
   passed; seeks, resizes and the end of an ad re-lay the ones that should be mid-flight.
 - Each danmu is a `<span>` animated with the Web Animations API, so pause and playback speed map
