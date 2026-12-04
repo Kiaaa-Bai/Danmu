@@ -1,6 +1,9 @@
-Bullet Comments muestra comentarios sobre los vídeos de YouTube, que cruzan la imagen en el segundo exacto en que se escribieron. También se conocen como danmaku (弹幕).
+Bullet Comments lleva el danmaku a YouTube: comentarios sincronizados con el vídeo que cruzan la pantalla en el segundo exacto en que se escribieron. Es el estilo que se conoce por Bilibili y Niconico, también llamado danmu, 弹幕 o bullet screen.
 
-• Envía un comentario flotante: escribe debajo del reproductor y pulsa Intro. Queda fijado en el segundo actual y aparece para todos los que usan Bullet Comments cuando llegan a ese momento, y en directo para quienes están viendo el vídeo ahora.
-• Los comentarios de YouTube con marca de tiempo, como «5:58 tipos de datos», cruzan la pantalla en su momento.
-• Opcional: publica también tus comentarios flotantes en YouTube como comentarios con marca de tiempo. Desactivado de forma predeterminada; requiere iniciar sesión con Google.
-• Ajusta el color, la posición, la opacidad, el área de visualización, la velocidad, el tamaño de fuente y la densidad.
+• Cada comentario aparece en el momento del que habla, así ves lo que piensan los demás mientras miras.
+• Escribe debajo del reproductor y pulsa Intro para añadir el tuyo. Todos los que lleguen a ese segundo lo verán.
+• Los comentarios de YouTube que mencionan un tiempo, como «5:58», también pasan en ese momento, así que los vídeos no empiezan vacíos.
+• Cambia el color, la posición, la velocidad, el tamaño y la opacidad, u oculta los comentarios cuando quieras ver la imagen limpia.
+• Opcional: publica también tu comentario en YouTube como comentario con marca de tiempo. Desactivado por defecto; requiere iniciar sesión con Google.
+
+Gratis, sin anuncios y sin necesidad de cuenta para ver o escribir.

@@ -1,6 +1,9 @@
-Bullet Comments zeigt Kommentare direkt auf YouTube-Videos an: Sie fliegen genau in der Sekunde durchs Bild, in der sie geschrieben wurden. Auch bekannt als Danmaku (弹幕).
+Bullet Comments bringt Danmaku zu YouTube: zeitsynchrone Kommentare, die genau in der Sekunde über das Video fliegen, in der sie geschrieben wurden. Das ist der Stil, den man von Bilibili und Niconico kennt, auch Danmu, 弹幕 oder Bullet Screen genannt.
 
-• Fliegenden Kommentar senden: unter dem Player tippen und Enter drücken. Er wird an die aktuelle Sekunde geheftet und erscheint bei allen, die Bullet Comments nutzen, sobald sie diese Stelle erreichen, und live bei allen, die gerade zuschauen.
-• YouTube-Kommentare mit Zeitstempel wie „5:58 Datentypen“ fliegen zu ihrem Zeitpunkt durchs Bild.
-• Optional: Deine fliegenden Kommentare auch als YouTube-Kommentare mit Zeitstempel posten. Standardmäßig aus; erfordert eine Google-Anmeldung.
-• Farbe, Position, Deckkraft, Anzeigebereich, Tempo, Schriftgröße und Dichte anpassen.
+• Jeder Kommentar erscheint genau in dem Moment, um den es geht. So siehst du beim Zuschauen, was andere denken.
+• Tippe unter dem Player und drück Enter, um deinen eigenen zu schreiben. Alle, die diese Sekunde erreichen, sehen ihn.
+• YouTube-Kommentare mit einer Zeitangabe wie „5:58“ fliegen ebenfalls zu dieser Zeit vorbei, damit Videos nicht leer starten.
+• Ändere Farbe, Position, Geschwindigkeit, Größe und Deckkraft oder blende die Kommentare aus, wenn du ein freies Bild willst.
+• Optional: Poste deinen Kommentar zusätzlich als YouTube-Kommentar mit Zeitstempel. Standardmäßig aus; erfordert eine Google-Anmeldung.
+
+Kostenlos, ohne Werbung und ohne Konto zum Ansehen oder Schreiben.
